@@ -2,23 +2,261 @@
  "date": "2026-11-30",
  "window": {
   "from": "2026-11-30T00:00+05:00",
-  "to": "2026-11-30T01:24+05:00"
+  "to": "2026-11-30T01:37+05:00"
  },
- "updated": "2026-11-30T01:24+05:00",
- "count": 110,
+ "updated": "2026-11-30T01:37+05:00",
+ "count": 130,
  "by_region": {
-  "МИР": 19,
-  "США": 14,
-  "ЕВ": 19,
-  "УКР": 2,
-  "БВ": 24,
+  "МИР": 20,
+  "США": 18,
+  "ЕВ": 23,
+  "УКР": 3,
+  "БВ": 30,
   "ЦА": 0,
   "ЮА": 3,
-  "АТР": 16,
+  "АТР": 20,
   "АФР": 5,
   "РЫН": 8
  },
  "items": [
+  {
+   "hash": "f229b82fb6930677efae2fc1def8497d",
+   "published": "2026-11-30T01:32+05:00",
+   "time_tashkent": "01:32",
+   "region": "АТР",
+   "type": "gos",
+   "source": "Xinhua",
+   "feed": "GNews/Китай: власть и госСМИ",
+   "paywall": false,
+   "title": "China's Shenzhou-23 orbital capsule separates from return capsule",
+   "summary": "China's Shenzhou-23 orbital capsule separates from return capsule&nbsp;&nbsp;Xinhua",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0tVDlab05YUmxKOFl3S25CR3UwemdLME94dGpzSDZQX2NKNHZERW1fZlptRTFrQnQ5S0lQNHdvLTlvVGkwemFwOWlpQlpyd2pGN2xsWllQVkdpaGdyOTh4X1hTc25Cakd3eDl0VGhkeEMwY0h3eFZtVGpkWTE?oc=5",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": false
+  },
+  {
+   "hash": "e3ab2e65e9e71a82301fbd39116f6020",
+   "published": "2026-11-30T01:30+05:00",
+   "time_tashkent": "01:30",
+   "region": "США",
+   "type": "pay",
+   "source": "NYT World",
+   "feed": "NYT World",
+   "paywall": true,
+   "title": "What to Know About Rodrigo Duterte’s Trial at the I.C.C.",
+   "summary": "Rodrigo Duterte faces charges of crimes against humanity at an international court for his brutal crackdown on drugs in the Philippines. But he remains popular at home.",
+   "link": "https://www.nytimes.com/2026/11/29/world/asia/rodrigo-duterte-drug-war-icc-trial.html",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": false
+  },
+  {
+   "hash": "7c415e47274fa2411d58d7426f37a6f5",
+   "published": "2026-11-30T01:29+05:00",
+   "time_tashkent": "01:29",
+   "region": "БВ",
+   "type": "gos",
+   "source": "GNews/Госагентства Ближнего Востока",
+   "feed": "GNews/Госагентства Ближнего Востока",
+   "paywall": false,
+   "title": "High turnout in Spanish general election amid tight right-left race - سانا",
+   "summary": "High turnout in Spanish general election amid tight right-left race&nbsp;&nbsp;سانا",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBxNWZ6NUVhcnAyS1ZwWHdzcFliN2F1aTlYT0hhREFZWC0zc3hVdE1sLUo0RVBKbEtoa25aenhRb2tDZHU4eUUxcWZ5TFNER1NQZEVR?oc=5",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": false
+  },
+  {
+   "hash": "be9dc3d4391ea6afcf6ed42bff17b02c",
+   "published": "2026-11-30T01:28+05:00",
+   "time_tashkent": "01:28",
+   "region": "ЕВ",
+   "type": "ofic",
+   "source": "GNews/Правительства Европы 2",
+   "feed": "GNews/Правительства Европы 2",
+   "paywall": false,
+   "title": "Amendment to the War Materiel Act - admin.ch",
+   "summary": "Amendment to the War Materiel Act&nbsp;&nbsp;admin.ch",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1DaE9xNXJxODBZeXd6ZGktaE1LenpvUWNVWm45d1o0RmRPQjEtTmpRdl94T3FWdGhDOGRjOWtEMGRpUi1wMjJlcVZCQ0JiX04yRklMWG51azRXSmF6MGhsRFlobzR5cjRE?oc=5",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": true
+  },
+  {
+   "hash": "6b5803b79288e763957778919a93265f",
+   "published": "2026-11-30T01:27+05:00",
+   "time_tashkent": "01:27",
+   "region": "АТР",
+   "type": "smi",
+   "source": "The Straits Times",
+   "feed": "GNews/ЮВА, Австралия, Океания",
+   "paywall": false,
+   "title": "Israel says it will allow an initial pilot of International Stabilization Force into Gaza",
+   "summary": "Israel says it will allow an initial pilot of International Stabilization Force into Gaza&nbsp;&nbsp;The Straits Times",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxObW9JQmtFRWN1WHZuZHhBcVdBUGhlS1RiWHROaktQQ1ZGS1V6cVlac1JEandfZ3VTMzN4bUF5VjNLLXFKSmRYQjJUVzR3eHNwbTQ1WnRqZ3FNcWN6QkRzakxnQlNpU3V0Z0FicGdfRjB5MVNtWGZGaFBtNVdNaE9nc3Z1UTVTZy1SOUZjVFhrbXhXelA0eGdJdEFPWEF3elRocDdHZ0J3T08zSWZDZ2pkRnJRaHE4NjRuU1cwZXdBcUJtMzU1VFNfVDZTMDQ1aGkwcHc?oc=5",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": false
+  },
+  {
+   "hash": "7d97442cd4e4019ea6b404fd4fe51783",
+   "published": "2026-11-30T01:27+05:00",
+   "time_tashkent": "01:27",
+   "region": "БВ",
+   "type": "gos",
+   "source": "GNews/Иран, Ирак, Сирия, Йемен: госСМИ",
+   "feed": "GNews/Иран, Ирак, Сирия, Йемен: госСМИ",
+   "paywall": false,
+   "title": "Saudi aggression on Amran - وكالة سبأ",
+   "summary": "Saudi aggression on Amran&nbsp;&nbsp;وكالة سبأ",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE45dU5QQlllbEdhM3VfT0xDV2VwUGJxakNvVE8xcmxCNzd3aW52V1ZjeHRzSmhCY2E5ZXY0TUxEV1FvdUNCRnZtQzRLNExkMlU?oc=5",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": false
+  },
+  {
+   "hash": "167f074ea7b7412baab4c03f7eaa86de",
+   "published": "2026-11-30T01:26+05:00",
+   "time_tashkent": "01:26",
+   "region": "ЕВ",
+   "type": "smi",
+   "source": "Euronews",
+   "feed": "Euronews",
+   "paywall": false,
+   "title": "Protests continue in Tirana as violent clashes broke out between police and protesters",
+   "summary": "Thousands protested in Tirana demanding Prime Minister Edi Rama’s resignation, with clashes leaving 61 people needing medical treatment.",
+   "link": "https://www.euronews.com/2026/11/29/protests-continue-in-tirana-as-violent-clashes-broke-out-between-police-and-protesters",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": false
+  },
+  {
+   "hash": "36e0eb68b77cf04a5d3eb79ad1639057",
+   "published": "2026-11-30T01:26+05:00",
+   "time_tashkent": "01:26",
+   "region": "США",
+   "type": "pay",
+   "source": "WSJ",
+   "feed": "WSJ",
+   "paywall": true,
+   "title": "Opinion | Is Mexico Serious About Fighting Cartels?",
+   "summary": "President Sheinbaum has yet to extradite high-value criminal syndicate targets.",
+   "link": "https://www.wsj.com/opinion/is-mexico-serious-about-fighting-cartels-ef1245b2?mod=rss_worldnews",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": false
+  },
+  {
+   "hash": "67fd22a9d6995959c5da271b52b8f9ef",
+   "published": "2026-11-30T01:23+05:00",
+   "time_tashkent": "01:23",
+   "region": "ЕВ",
+   "type": "ofic",
+   "source": "Anadolu Ajansı",
+   "feed": "GNews/Турция и Кавказ",
+   "paywall": false,
+   "title": "Saudi-led coalition says it destroyed 24 Houthi targets in Yemen",
+   "summary": "Saudi-led coalition says it destroyed 24 Houthi targets in Yemen&nbsp;&nbsp;Anadolu Ajansı",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRUhOVmJuYUswYWltSjB3UGlEN1kwUkJUVkJnTHBTUllYTzVVa2lHLTcwazJSMHc0MFNLUXV3cm1NcDRkRUFuZkZqVnJFR1ZWT3p2WTlDU294LWFPZ1NQei1NT05Dd1ZHRW1CRk5xcjY4TlhudUVSZmJkeFhzV2FWUVcyWVN3cTF0RWpjeVRKcXlUTmZINEVaRU0zTWE3Vk5PcUk5NlF4LVVKeHg4ZGc?oc=5",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": true
+  },
+  {
+   "hash": "e15b7137eb15ec8b63f18b416f50240a",
+   "published": "2026-11-30T01:21+05:00",
+   "time_tashkent": "01:21",
+   "region": "АТР",
+   "type": "smi",
+   "source": "ABC News AU",
+   "feed": "ABC News AU",
+   "paywall": false,
+   "title": "'Jinxed' Russell suffers more bad luck as Antonelli offers to let him win",
+   "summary": "George Russell's disappointing 2026 F1 season is encapsulated by the Qatar Grand Prix, where bad luck left him watching his teammate win another race.",
+   "link": "https://www.abc.net.au/news/2026-11-30/george-russell-loses-to-kimi-antonelli-in-qatar/107441060",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": false
+  },
+  {
+   "hash": "7af541b48421e6967b6b475f0991a82a",
+   "published": "2026-11-30T01:20+05:00",
+   "time_tashkent": "01:20",
+   "region": "МИР",
+   "type": "smi",
+   "source": "France24",
+   "feed": "France24",
+   "paywall": false,
+   "title": "Estonia - Closing the Russian Border: Fair or Folly?",
+   "summary": "Reports of chaotic scenes at the Russian border with Estonia, as queues of people line up to leave before the Tallinn closes the border in 72 hours. Estonia triggered the move after suspected Russian sabatage acts, including attempts to destroy an Es",
+   "link": "https://www.france24.com/en/tv-shows/spotlight/20261129-estonia-closing-the-russian-border-fair-or-folly",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": false
+  },
+  {
+   "hash": "47a29d40dff9876f4a25221f2e1ffa0e",
+   "published": "2026-11-30T01:18+05:00",
+   "time_tashkent": "01:18",
+   "region": "США",
+   "type": "smi",
+   "source": "The Hill",
+   "feed": "The Hill",
+   "paywall": false,
+   "title": "Van Hollen says voters are hungry for change, haven't fully 'hired' Democrats",
+   "summary": "Sen. Chris Van Hollen (D-Md.), who is running for Senate minority leader, said Sunday that American voters desire change deeply, but aren’t fully backing Democrats after casting their ballots for them in the midterms. “Well, there's a hunger for chan",
+   "link": "https://thehill.com/the-120/6247266-democrats-voters-hunger-change/",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": false
+  },
+  {
+   "hash": "af798cda7a4e621b913a341b637e0064",
+   "published": "2026-11-30T01:17+05:00",
+   "time_tashkent": "01:17",
+   "region": "БВ",
+   "type": "smi",
+   "source": "Al Jazeera",
+   "feed": "Al Jazeera",
+   "paywall": false,
+   "title": "Gunmen kill 11 coal miners in southwestern Pakistan",
+   "summary": "The killings in Balochistan province come amid a wave of violence against workers in the resource-rich region.",
+   "link": "https://www.aljazeera.com/news/2026/11/29/gunmen-kill-11-coal-miners-in-southwestern-pakistan?traffic_source=rss",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": false
+  },
+  {
+   "hash": "2690d914ef61543c80d547e02a3fa684",
+   "published": "2026-11-30T01:15+05:00",
+   "time_tashkent": "01:15",
+   "region": "БВ",
+   "type": "smi",
+   "source": "GNews/СМИ Ближнего Востока 2",
+   "feed": "GNews/СМИ Ближнего Востока 2",
+   "paywall": false,
+   "title": "Saudi Stock Market Closes 0.9% Higher, Above 10,000 Points - ASHARQ AL-AWSAT English",
+   "summary": "Saudi Stock Market Closes 0.9% Higher, Above 10,000 Points&nbsp;&nbsp;ASHARQ AL-AWSAT English",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZ0pnMGtEQW5tWnNCeEFCSlFBcXVWelVjOGEwemJ2ZU1QTmYwZUgwSXdsUkpobl9HNnFNQ3NSVWVJUy1WTW9zOUozdnBwVldpMXJGejV3THFzMUF3Si1zRGxOZUQtLTUtdS1CTW1uZnZMX2xhNDJnS3pwNlEwX0dqVWozaXFEM0lTVTJpcVhZTzRkOC1DNkt6YkJZU002cWc?oc=5",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": false
+  },
   {
    "hash": "c2e724323db37b3b6188ca110566c32a",
    "published": "2026-11-30T01:14+05:00",
@@ -31,6 +269,23 @@
    "title": "Live: Plibersek defends Labor's record after backbench senator takes aim at tax changes",
    "summary": "Labor frontbencher Tanya Plibersek has dismissed criticism from a backbench senator over the government's tax changes. Follow live.",
    "link": "https://www.abc.net.au/news/2026-11-30/federal-politics-live-blog-november-30/107435324",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": false
+  },
+  {
+   "hash": "bc3cb5c35524eaef5868d88c24027728",
+   "published": "2026-11-30T01:12+05:00",
+   "time_tashkent": "01:12",
+   "region": "АТР",
+   "type": "gos",
+   "source": "CGTN",
+   "feed": "GNews/Китай: власть и госСМИ",
+   "paywall": false,
+   "title": "China Advances in Medicine: Chinese neurological expert: China's progress in medical innovation significant over past decade",
+   "summary": "China Advances in Medicine: Chinese neurological expert: China's progress in medical innovation significant over past decade&nbsp;&nbsp;CGTN",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5HYldQNll0ekQ4TnJzcXFPN0dNNms4TmlRZENyM1VTYjZwNVpJRVZkZnJFbEVhaG52aGk5N0RZbFMwUnZua3pIVFRJZUtZR2xCV1JZY0tORzZlRDNUV0R0MVdIaWhkZmJxQ3FQTmVwX3dlR0wyaXlmMA?oc=5",
    "also": [],
    "also_links": [],
    "sources_count": 1,
@@ -50,13 +305,15 @@
    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9yM18wdlVBbzRvV0VUN011aUUtMzR4N0o3NnJvZFhTQmswTDlqb2FJOG5RUWtyTVRLZDNaaHRZSUdlYURuZjhPRU9qenhqeHg4VS03RFJBdHRBWWJ5enNRc2hoUHdOSlRDU1BlUTFKdjlTcnRWdlJvVEdB?oc=5",
    "also": [
     "France24",
-    "Times of Malta"
+    "Times of Malta",
+    "AP"
    ],
    "also_links": [
     "https://www.france24.com/en/spain-holds-breath-as-polls-close-in-vote-on-sanchez-era",
-    "https://news.google.com/rss/articles/CBMikgFBVV95cUxQc1NZaW9HYVVDZ2E4MFJaLWZ6OHVRcWFrZXF4c2dZcWNQX1NaeXFOM2w0bDNHM3UxVVFTczJPSkpXdGRRRFlOVF9pamtQYWxsUElZWWpNQmh3UVpJZGNOQzc5U2ZXRkJBbXZIYThoem4xc1cxZ0tabno5R2tqMjgydHQtajU4Rk5vSFo4dzBtQzlGdw?oc=5"
+    "https://news.google.com/rss/articles/CBMikgFBVV95cUxQc1NZaW9HYVVDZ2E4MFJaLWZ6OHVRcWFrZXF4c2dZcWNQX1NaeXFOM2w0bDNHM3UxVVFTczJPSkpXdGRRRFlOVF9pamtQYWxsUElZWWpNQmh3UVpJZGNOQzc5U2ZXRkJBbXZIYThoem4xc1cxZ0tabno5R2tqMjgydHQtajU4Rk5vSFo4dzBtQzlGdw?oc=5",
+    "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5oXy1JdWhtQnFROUl1WTVsTTlGM0cxRmFBc1BSYWVJdlIzZVFGRXRaWERmbWVSb2czazliOXFjYmZ6QQ?oc=5"
    ],
-   "sources_count": 3,
+   "sources_count": 4,
    "confirmed": true
   },
   {
@@ -111,23 +368,6 @@
    "confirmed": false
   },
   {
-   "hash": "4b620e1fd651584f6d746da973c6a5d8",
-   "published": "2026-11-30T01:04+05:00",
-   "time_tashkent": "01:04",
-   "region": "МИР",
-   "type": "pay",
-   "source": "The New York Times",
-   "feed": "GNews/Платные мировые",
-   "paywall": true,
-   "title": "Spain’s Election Could Oust Sánchez, a Left-Wing Hero Abroad",
-   "summary": "Spain’s Election Could Oust Sánchez, a Left-Wing Hero Abroad&nbsp;&nbsp;The New York Times",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNEx4ZFJtQ29abU82T0JRdzZncVpsZWE5ZmJnbFJsR0otLWJqUXJhdlJqelAyM191ZzJ0ZnQtMkh6SmJycTk1M2ptSzNxSTZDekl0OW12bHF5bXNPbGhlMVd0aTBEaFdTTjF4a3ZzNlJuZFg2Rmo4MXo0V1pFN3dyeXpzd0xpeEx1V2VaTmwxZ2lJWTU4azg1WFluaw?oc=5",
-   "also": [],
-   "also_links": [],
-   "sources_count": 1,
-   "confirmed": false
-  },
-  {
    "hash": "691cc7119515d8b05d4ddd7e0e935ec9",
    "published": "2026-11-30T01:04+05:00",
    "time_tashkent": "01:04",
@@ -139,6 +379,23 @@
    "title": "Israel to Allow First Foreign Peacekeepers to Operate in Gaza",
    "summary": "Israel will admit a first contingent of the International Stabilization Force to Gaza, Israel’s Foreign Ministry said Sunday, a move that followed pressure to unblock progress in US President Donald Trump’s peace plan.",
    "link": "https://www.bloomberg.com/news/articles/2026-11-29/israel-to-allow-first-foreign-peacekeepers-to-operate-in-gaza",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": false
+  },
+  {
+   "hash": "4b620e1fd651584f6d746da973c6a5d8",
+   "published": "2026-11-30T01:04+05:00",
+   "time_tashkent": "01:04",
+   "region": "МИР",
+   "type": "pay",
+   "source": "The New York Times",
+   "feed": "GNews/Платные мировые",
+   "paywall": true,
+   "title": "Spain’s Election Could Oust Sánchez, a Left-Wing Hero Abroad",
+   "summary": "Spain’s Election Could Oust Sánchez, a Left-Wing Hero Abroad&nbsp;&nbsp;The New York Times",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNEx4ZFJtQ29abU82T0JRdzZncVpsZWE5ZmJnbFJsR0otLWJqUXJhdlJqelAyM191ZzJ0ZnQtMkh6SmJycTk1M2ptSzNxSTZDekl0OW12bHF5bXNPbGhlMVd0aTBEaFdTTjF4a3ZzNlJuZFg2Rmo4MXo0V1pFN3dyeXpzd0xpeEx1V2VaTmwxZ2lJWTU4azg1WFluaw?oc=5",
    "also": [],
    "also_links": [],
    "sources_count": 1,
@@ -190,9 +447,13 @@
    "title": "Trump targets Fox’s Shannon Bream over AI terminology; host continues using it Sunday",
    "summary": "Trump targets Fox’s Shannon Bream over AI terminology; host continues using it Sunday&nbsp;&nbsp;Editor and Publisher",
    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOV0pPcmxFb0V4NnJlRVVsUDdDbjc4alNjMHF2OURsMnlFbFJweTJuVE5LVWZDSW1oYk9XNGk2cG5ZckhTUEpDOUIwRWxycXcxZ3RNZVQ4cXdhNWFfWlMyZ09yeGdtdXlXNkFoNGhPNlJQaURjcmJNb01uU0d5MFUtYVpKR0RMX2phSmoxZkRrQUVOZlBRZjZUY0ZNNV9jUXk4N0NQazFNT0JnRVhuSF9SYWFrLUIxd2hBc2xkSTRUNjhheHphTDJ3NURIOEYzUQ?oc=5",
-   "also": [],
-   "also_links": [],
-   "sources_count": 1,
+   "also": [
+    "GNews/TruthSocial"
+   ],
+   "also_links": [
+    "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBJZk5MM285d2VFMGZqVnFESEZfeUdIVEtzV29TWUEwTjRuU0trRlJ4VDh3Z2Y3T1UtMlJQN0ZjZlVTQ2Rha0xFbjVaX0dkampIcGVwRlhqS0sxd0JRUExFOFFR?oc=5"
+   ],
+   "sources_count": 2,
    "confirmed": true
   },
   {
@@ -211,6 +472,23 @@
    "also_links": [],
    "sources_count": 1,
    "confirmed": false
+  },
+  {
+   "hash": "6ae3427d3754312b02844d40a61a9850",
+   "published": "2026-11-30T01:00+05:00",
+   "time_tashkent": "01:00",
+   "region": "УКР",
+   "type": "ofic",
+   "source": "Ukrinform",
+   "feed": "GNews/Украина: власть и СМИ",
+   "paywall": false,
+   "title": "Russian strike on apartment building in Dnipro kills one, injures two",
+   "summary": "Russian strike on apartment building in Dnipro kills one, injures two&nbsp;&nbsp;Ukrinform",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPdU1yRXkyNGt2UWZoQ0RxMkp5ODgyNnRGWGpZQ3lSVWFHWG1hOVNIczF1eF9Bb2Z3NDkwTW5nVnZtbnQ0LV9jSXZwSlY0MmpOdC0xZFFnNUhfQldabFA5ZGtGa19rc0ZoNUJVOWdjUFZsUnNBeHpxNmtOUVpNYTctLUw0SDdBWXlCMkdTSFRFX3h6clBFdjVsVTRuSERsZmJ2RkJvMkF0YWV5OTlpSG1LVXBZTnhNckZfWHfSAb8BQVVfeXFMT1psOWs2OVVxM090UDd3UEYydFdnVGdiY1dzei1NZ3VETXRLNTlEMVNWd2NaaEtMdm5iQmhzdUhGdnNxOVN3TTdRWDZMZFY2V29uQlQ0TWEtdEJ2ci01ZkRzWnl5N0IwQ1lkYWZQRFB2T0pYQ29vLUdlZHBSQnFxR3JfcXFuYTJLWXNMZ1BiSFN3X21OSjdsX05EZ2VxbWo2UXdYcm83eXVmZTRkNkt5WG5sWnZfU25vMWtzeVh2S1E?oc=5",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": true
   },
   {
    "hash": "c4b97cda901e5dcde4d6dfea727d1202",
@@ -298,23 +576,6 @@
    "confirmed": false
   },
   {
-   "hash": "d28049701646608fe38bac1b1ac0a562",
-   "published": "2026-11-30T00:56+05:00",
-   "time_tashkent": "00:56",
-   "region": "МИР",
-   "type": "smi",
-   "source": "France24",
-   "feed": "France24",
-   "paywall": false,
-   "title": "Economy: S&P revises France's outlook from 'stable' to 'negative'",
-   "summary": "Renaud Foucart, Senior Lecturer in Economics at Lancaster University Management School, is our guest.",
-   "link": "https://www.france24.com/en/economy-s-p-revises-france-s-outlook-from-stable-to-negative",
-   "also": [],
-   "also_links": [],
-   "sources_count": 1,
-   "confirmed": false
-  },
-  {
    "hash": "6f1f64f50b4564ba99f6c73b4b31bea3",
    "published": "2026-11-30T00:56+05:00",
    "time_tashkent": "00:56",
@@ -332,6 +593,23 @@
    "confirmed": false
   },
   {
+   "hash": "d28049701646608fe38bac1b1ac0a562",
+   "published": "2026-11-30T00:56+05:00",
+   "time_tashkent": "00:56",
+   "region": "МИР",
+   "type": "smi",
+   "source": "France24",
+   "feed": "France24",
+   "paywall": false,
+   "title": "Economy: S&P revises France's outlook from 'stable' to 'negative'",
+   "summary": "Renaud Foucart, Senior Lecturer in Economics at Lancaster University Management School, is our guest.",
+   "link": "https://www.france24.com/en/economy-s-p-revises-france-s-outlook-from-stable-to-negative",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": false
+  },
+  {
    "hash": "f760295423179e98093dce1161f2c86d",
    "published": "2026-11-30T00:56+05:00",
    "time_tashkent": "00:56",
@@ -343,10 +621,14 @@
    "title": "Oil Ministry: OPEC Meeting Discussed Crude Oil Supplies and Prices » Iraqi News Agency - وكالة الانباء العراقية (واع)",
    "summary": "Oil Ministry: OPEC Meeting Discussed Crude Oil Supplies and Prices » Iraqi News Agency&nbsp;&nbsp;وكالة الانباء العراقية (واع)",
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdGdsS2poOFl6Rnk0QkJuTjl3VFlyWmRnZ0RRdEhIZDFITW5iQ2lKZHhzV2lIMU1zalhLNHZvbFBncDZQTTc4aWdHZFM3dUNSa1JTaHdtMHYtdkE3MHMtaWc0UGJacktqbmhIeDE3dmRHQ3ViQjY0U1p2cDA0NjZhYWpfUzJUWkcxa0EtZnRfT1VOYWpEQmxNWktGT3ZFc0pvWG12Yg?oc=5",
-   "also": [],
-   "also_links": [],
-   "sources_count": 1,
-   "confirmed": false
+   "also": [
+    "AP"
+   ],
+   "also_links": [
+    "https://news.google.com/rss/articles/CBMiQkFVX3lxTE14cmpvQUJHVjlsSjVVdzJUM0J1eXhnTU1ZLVRkS1IzOGRsOGRwaG5ER2ZITExjOTJ2MjI3Qk94V3J5QQ?oc=5"
+   ],
+   "sources_count": 2,
+   "confirmed": true
   },
   {
    "hash": "7ff69a41cf51ab282e15d273a5a2d3b2",
@@ -487,15 +769,21 @@
     "SBS",
     "AFR",
     "Guardian",
-    "Premium Times Nigeria"
+    "Premium Times Nigeria",
+    "Politico EU",
+    "POLITICO.eu",
+    "The New York Times"
    ],
    "also_links": [
     "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNcF9SSktxdzc3RVhYQi0yTXFOS1hEbi03UnVMRlNST0J6d3I4X2lOcmlpTTZVekViMUpIVWd0WVc4d1Rod3AzT3VobGFZQXdqWlAtY08wYnFKMEZqbEJjcTZlbkN3b01Ta0c1WjJ1V2xzS3Q2MXpqanNzNk1uVnFWdUxOcHRKM1piX241aUZEamw0LWVycVhQckxFaGd2empIdWRrMGtfQmthaV9FdVl1WERURWpVRjdxanhFZWEyeFc?oc=5",
     "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1aMlZNTFJZUjRTN3EwMk93V1RURzB3NUJJQXVOT0lzeGoxd3plVjdVbFgzcTcxMWVPQTVQZ0p1RHEzZUFYcHltSFRpOXFFbThwdU9oUGZWeXluUF9DYVlKLWtDRVQ?oc=5",
     "https://www.theguardian.com/world/ng-interactive/2026/nov/29/spanish-general-election-2026-live-results",
-    "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNenU2a09MYnBmN0xYWkdhY1duMmhDdFFEWEFQcDZwQndJNWdZWkR5TmNUUUZMenpUNm9ON3VYaTZ6QldyUHpHYXZDa2phdnpZRzdmRlU5QnNSNElqYWx4T1czZ1R6VWZXSktGVXoxN3RZaG81NVNRSEI1aXdPU3JxRGc4eVBlc1lWR2dDb3JkNjNHSDFtNGtlNjNWcVBHMWhBQjNxczhCNW1faUJsNXJBZEM4Y1FveS1aYXZtVWpkRktmUQ?oc=5"
+    "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNenU2a09MYnBmN0xYWkdhY1duMmhDdFFEWEFQcDZwQndJNWdZWkR5TmNUUUZMenpUNm9ON3VYaTZ6QldyUHpHYXZDa2phdnpZRzdmRlU5QnNSNElqYWx4T1czZ1R6VWZXSktGVXoxN3RZaG81NVNRSEI1aXdPU3JxRGc4eVBlc1lWR2dDb3JkNjNHSDFtNGtlNjNWcVBHMWhBQjNxczhCNW1faUJsNXJBZEM4Y1FveS1aYXZtVWpkRktmUQ?oc=5",
+    "https://www.politico.eu/article/spain-swings-right-in-election-early-results-suggest/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+    "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZVNmaTBmS19ac1d1VUNuRWo3NHNGWjBuLThzR29FWnBjMzA5Qno5ZS1jX3phRFp4M0xILUplM2x5N0Q4aGNVSlZvLW5LSlZwQUVPdVpMYWN1SzFRNm92MmNSbE15TFk0cThMVm9adnZEN1I3UXplZlJqVk5FeWRzbl9PeWF5UkJRZDJvS1d3?oc=5",
+    "https://news.google.com/rss/articles/CBMid0FVX3lxTE1obm5idE84MnZhcEo2ZjhPWkZLMDNWSDMtSVRQVmZwQ2lFbTRueTZCT3VQdm9EaExaaXNKTDV1WWJuLTcwWFJaQWJXZHExT0JHX2JrN1Ryem42bG5ZcmhZMWppVDVQbjIteXRRVlVJS3BaZ1c0NWtF?oc=5"
    ],
-   "sources_count": 5,
+   "sources_count": 8,
    "confirmed": true
   },
   {
@@ -624,23 +912,6 @@
    "confirmed": false
   },
   {
-   "hash": "6fc5a9a4551cc3b3ec047167aa2d1ddb",
-   "published": "2026-11-30T00:34+05:00",
-   "time_tashkent": "00:34",
-   "region": "США",
-   "type": "pay",
-   "source": "WSJ",
-   "feed": "WSJ",
-   "paywall": true,
-   "title": "Venezuelans Sour on Trump’s Post-Maduro Strategy",
-   "summary": "A new poll shows growing frustration with the U.S.-backed government in Caracas as Venezuelans clamor for economic relief and elections.",
-   "link": "https://www.wsj.com/world/americas/venezuelans-sour-on-trumps-post-maduro-strategy-208de8a5?mod=rss_worldnews",
-   "also": [],
-   "also_links": [],
-   "sources_count": 1,
-   "confirmed": false
-  },
-  {
    "hash": "aa4722cff1c5862d5b7f2010e3aafa31",
    "published": "2026-11-30T00:34+05:00",
    "time_tashkent": "00:34",
@@ -658,6 +929,23 @@
    "confirmed": false
   },
   {
+   "hash": "6fc5a9a4551cc3b3ec047167aa2d1ddb",
+   "published": "2026-11-30T00:34+05:00",
+   "time_tashkent": "00:34",
+   "region": "США",
+   "type": "pay",
+   "source": "WSJ",
+   "feed": "WSJ",
+   "paywall": true,
+   "title": "Venezuelans Sour on Trump’s Post-Maduro Strategy",
+   "summary": "A new poll shows growing frustration with the U.S.-backed government in Caracas as Venezuelans clamor for economic relief and elections.",
+   "link": "https://www.wsj.com/world/americas/venezuelans-sour-on-trumps-post-maduro-strategy-208de8a5?mod=rss_worldnews",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": false
+  },
+  {
    "hash": "169e863e6ec7b1427047516fc87cd98e",
    "published": "2026-11-30T00:34+05:00",
    "time_tashkent": "00:34",
@@ -669,10 +957,14 @@
    "title": "Taiz University & Institute Staff hold rally to mark Independence Day, express solidarity with Gaza - وكالة سبأ",
    "summary": "Taiz University & Institute Staff hold rally to mark Independence Day, express solidarity with Gaza&nbsp;&nbsp;وكالة سبأ",
    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9jMUczSlRwb3JTU192ZER0ell2R2dCVlB1X1hRRS1YbkRiaHFSaFc3aW0zcjJVQS1aeHhZWDhOelZOWFZXMnNhTHhPRi1wNkk?oc=5",
-   "also": [],
-   "also_links": [],
-   "sources_count": 1,
-   "confirmed": false
+   "also": [
+    "GNews/Афганистан, Пакистан, Индия"
+   ],
+   "also_links": [
+    "https://news.google.com/rss/articles/CBMiigFBVV95cUxOQnZRYzFpZVUwU0d2ZTFEMmRLN3oweU9xNVpwRjdZdXdjMm1CU0loTmVsdUtuVFhoLWU3Q3hNMlJFVTMtMTdTam5zQVI1dTA2UGIxVF8zME80LVgySDdLWENIUU1xYTF5dG5RNEhSTjNMd1dscWFBUjVldS1tMS1yVzNHSnc2cjlnaUE?oc=5"
+   ],
+   "sources_count": 2,
+   "confirmed": true
   },
   {
    "hash": "618589c0da56d878b768ccfaf13f9d43",
@@ -711,40 +1003,6 @@
    ],
    "sources_count": 2,
    "confirmed": true
-  },
-  {
-   "hash": "63c8a4a5031f6e20b2ad1e4a5ad6c55e",
-   "published": "2026-11-30T00:31+05:00",
-   "time_tashkent": "00:31",
-   "region": "МИР",
-   "type": "pay",
-   "source": "The Washington Post",
-   "feed": "GNews/Платные: Bloomberg/WaPo/Economist",
-   "paywall": true,
-   "title": "Trump-backed crypto token plunges by more than 50 percent overnight",
-   "summary": "Trump-backed crypto token plunges by more than 50 percent overnight&nbsp;&nbsp;The Washington Post",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdU96THdybEJpRXJYeDZrZHpsOUMzSW1EQ19FdEFXdlIwZ0hkRFY5RHllM0ZHOEh1Zk1OQXdfNDNEZWZoSVJERUdvWGdqdFNuX2Z4Uzc3dUFJSVlZRm5kamYwUFEyWUo5VEhhWXk3Q1dCdl9qd2JLeDFZRG5xdzFPUkxFWjM5bS1SVTY4dU5JX2M0b2xkdkFVZTdPSHd1OE1ZYXZHTGFjNlp6Ni1GNEM5MTFMT3hpdk9LTkVJ?oc=5",
-   "also": [],
-   "also_links": [],
-   "sources_count": 1,
-   "confirmed": false
-  },
-  {
-   "hash": "395e7ba19b703986659b491ca3f56fa0",
-   "published": "2026-11-30T00:31+05:00",
-   "time_tashkent": "00:31",
-   "region": "АТР",
-   "type": "gos",
-   "source": "Xinhua",
-   "feed": "GNews/Китай: власть и госСМИ",
-   "paywall": false,
-   "title": "Yemen's Houthis outline terms for ceasefire with Saudi Arabia",
-   "summary": "Yemen's Houthis outline terms for ceasefire with Saudi Arabia&nbsp;&nbsp;Xinhua",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE16YmUtYWJDQmszVGZDU0NqTTBjVWZLWnJnX1NIRW4wYnhVV3ZHalpYdGRla1BDM0M4MlQzZnhTVWF2ZXY4Skx3NWZnYTkwNjc2Z2kweElqNVBFeHZJZFdhU2VycTY0QXV0VUpoYWh6MFRqNktDN0ktc3k0cU0?oc=5",
-   "also": [],
-   "also_links": [],
-   "sources_count": 1,
-   "confirmed": false
   },
   {
    "hash": "ebb631127702a6167e4cd0dc0338e5a1",
@@ -798,6 +1056,44 @@
    "confirmed": false
   },
   {
+   "hash": "63c8a4a5031f6e20b2ad1e4a5ad6c55e",
+   "published": "2026-11-30T00:31+05:00",
+   "time_tashkent": "00:31",
+   "region": "МИР",
+   "type": "pay",
+   "source": "The Washington Post",
+   "feed": "GNews/Платные: Bloomberg/WaPo/Economist",
+   "paywall": true,
+   "title": "Trump-backed crypto token plunges by more than 50 percent overnight",
+   "summary": "Trump-backed crypto token plunges by more than 50 percent overnight&nbsp;&nbsp;The Washington Post",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdU96THdybEJpRXJYeDZrZHpsOUMzSW1EQ19FdEFXdlIwZ0hkRFY5RHllM0ZHOEh1Zk1OQXdfNDNEZWZoSVJERUdvWGdqdFNuX2Z4Uzc3dUFJSVlZRm5kamYwUFEyWUo5VEhhWXk3Q1dCdl9qd2JLeDFZRG5xdzFPUkxFWjM5bS1SVTY4dU5JX2M0b2xkdkFVZTdPSHd1OE1ZYXZHTGFjNlp6Ni1GNEM5MTFMT3hpdk9LTkVJ?oc=5",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": false
+  },
+  {
+   "hash": "395e7ba19b703986659b491ca3f56fa0",
+   "published": "2026-11-30T00:31+05:00",
+   "time_tashkent": "00:31",
+   "region": "АТР",
+   "type": "gos",
+   "source": "Xinhua",
+   "feed": "GNews/Китай: власть и госСМИ",
+   "paywall": false,
+   "title": "Yemen's Houthis outline terms for ceasefire with Saudi Arabia",
+   "summary": "Yemen's Houthis outline terms for ceasefire with Saudi Arabia&nbsp;&nbsp;Xinhua",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE16YmUtYWJDQmszVGZDU0NqTTBjVWZLWnJnX1NIRW4wYnhVV3ZHalpYdGRla1BDM0M4MlQzZnhTVWF2ZXY4Skx3NWZnYTkwNjc2Z2kweElqNVBFeHZJZFdhU2VycTY0QXV0VUpoYWh6MFRqNktDN0ktc3k0cU0?oc=5",
+   "also": [
+    "Reuters"
+   ],
+   "also_links": [
+    "https://news.google.com/rss/articles/CBMiywFBVV95cUxOTlZHa0o4YTdXZkgwYlJwQ2lmQ3ZvQ3FGOHZxcVZ5T281WGl5YUI1RE83NExhSmxEOVM2UEpjakoxWDhhMkdFY205VjNycnZuSGVKTlhJcjFsTXpvblVWRnJVVmF0ankyQXFQY0NiNU13aVU1cks5WFZNS2x4clpxZ1VzRmVuWVhUSElHT1JqZV94MjMwcGpwaF9QamRXRWtKRE41T19yQnVRZzVsR292NUZTbFl0NjNsMzItS0N0QWlVQUoxc3dJeFJRSQ?oc=5"
+   ],
+   "sources_count": 2,
+   "confirmed": true
+  },
+  {
    "hash": "11d8eb839bcff4c7a2ea3bb92b9243a1",
    "published": "2026-11-30T00:30+05:00",
    "time_tashkent": "00:30",
@@ -830,23 +1126,6 @@
    "title": "Rial plummets to unprecedented low as Iranians struggle for necessities",
    "summary": "",
    "link": "https://www.jpost.com/middle-east/iran-news/article-916465",
-   "also": [],
-   "also_links": [],
-   "sources_count": 1,
-   "confirmed": false
-  },
-  {
-   "hash": "c0459d720fe1069b1aa828879982ce3a",
-   "published": "2026-11-30T00:29+05:00",
-   "time_tashkent": "00:29",
-   "region": "АФР",
-   "type": "smi",
-   "source": "Premium Times Nigeria",
-   "feed": "GNews/Африка: СМИ",
-   "paywall": false,
-   "title": "World Para Powerlifting Championships: Nigeria tops medal table as Mark sets world record in Bahrain",
-   "summary": "World Para Powerlifting Championships: Nigeria tops medal table as Mark sets world record in Bahrain&nbsp;&nbsp;Premium Times Nigeria",
-   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQZldNbml5MDBBaHpETk8xT0F6dTF0Y28xdEJkVmhXY0xyTkVGNTNDa09CS3pITTE0UFFNZ0U5RGhtcWpmTy10dndTampKRVpSenJsdHljYTZVRzdkMnhUSzVzRThHOWktMnEzYm1oMURPMXVZRVRaV2ROMm1obUNXWkpxZjg2b18ySXphaUZUa3ZfWWlZNXBXaUpEWmJnNklPU1N6Q21TaGpEYnNZc1ZZUkwwNkFqWmw0enJtTWtaTUZ0NXJDc09zSXB3MXNDOUFvVWo1eGd0bzJiaDhuOEl6ZnRUUzhDZklFRFZVS0E0VmctOWJoZXVJc3JjcEQxdw?oc=5",
    "also": [],
    "also_links": [],
    "sources_count": 1,
@@ -891,6 +1170,27 @@
    "title": "PP and Vox projected to secure narrow parliamentary majority in poll as schools close in Spain",
    "summary": "A poll projects Spain's right-wing PP and far-right Vox could secure a parliamentary majority, potentially ending eight years of Socialist rule under Pedro Sánchez. Official results are expected shortly.",
    "link": "https://www.euronews.com/2026/11/29/pp-and-vox-projected-to-secure-narrow-parliamentary-majority-in-poll-as-schools-close-in-s",
+   "also": [
+    "France24"
+   ],
+   "also_links": [
+    "https://www.france24.com/en/the-pp-and-the-far-right-vox-appear-likely-to-secure-a-parliamentary-majority"
+   ],
+   "sources_count": 2,
+   "confirmed": true
+  },
+  {
+   "hash": "c0459d720fe1069b1aa828879982ce3a",
+   "published": "2026-11-30T00:29+05:00",
+   "time_tashkent": "00:29",
+   "region": "АФР",
+   "type": "smi",
+   "source": "Premium Times Nigeria",
+   "feed": "GNews/Африка: СМИ",
+   "paywall": false,
+   "title": "World Para Powerlifting Championships: Nigeria tops medal table as Mark sets world record in Bahrain",
+   "summary": "World Para Powerlifting Championships: Nigeria tops medal table as Mark sets world record in Bahrain&nbsp;&nbsp;Premium Times Nigeria",
+   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQZldNbml5MDBBaHpETk8xT0F6dTF0Y28xdEJkVmhXY0xyTkVGNTNDa09CS3pITTE0UFFNZ0U5RGhtcWpmTy10dndTampKRVpSenJsdHljYTZVRzdkMnhUSzVzRThHOWktMnEzYm1oMURPMXVZRVRaV2ROMm1obUNXWkpxZjg2b18ySXphaUZUa3ZfWWlZNXBXaUpEWmJnNklPU1N6Q21TaGpEYnNZc1ZZUkwwNkFqWmw0enJtTWtaTUZ0NXJDc09zSXB3MXNDOUFvVWo1eGd0bzJiaDhuOEl6ZnRUUzhDZklFRFZVS0E0VmctOWJoZXVJc3JjcEQxdw?oc=5",
    "also": [],
    "also_links": [],
    "sources_count": 1,
@@ -914,17 +1214,17 @@
    "confirmed": true
   },
   {
-   "hash": "882d81de91d09cc16dc4b168ef3d1f2a",
-   "published": "2026-11-30T00:27+05:00",
-   "time_tashkent": "00:27",
-   "region": "АФР",
+   "hash": "1df2738d5bb7c024d157a553846b3da9",
+   "published": "2026-11-30T00:28+05:00",
+   "time_tashkent": "00:28",
+   "region": "БВ",
    "type": "smi",
-   "source": "Premium Times Nigeria",
-   "feed": "GNews/Африка: СМИ",
+   "source": "The Times of Israel",
+   "feed": "GNews/СМИ Ближнего Востока",
    "paywall": false,
-   "title": "ADC questions INEC over 37,712 mock result sheets, demands independent audit",
-   "summary": "ADC questions INEC over 37,712 mock result sheets, demands independent audit&nbsp;&nbsp;Premium Times Nigeria",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNWDA2eWJLaGZaX1ZtUTByMVRtdDQ2dXlWOW9wWlZGeEs1X0FWd1YyTXpRNkk2RktUekNCTno1azdqalhkNnFKZ1NYUTdMMC02anFqTjQyVGtCVjFBa0dxZENNam8wZ0NEZHkzN1piYWpINVlIUjFvR0F6NVE3Y1hXdjJpRHNkcVNhRXViS0pDR0lTTkdqRkV2T3paUjJRdnZvekFEdk1lOHVZQWtldTdMM1NwYWNaV2xmOFVYSWM2cldWMXBsRjgwSlJHcw?oc=5",
+   "title": "IDF chief: Settler attacks a ‘breakdown in state governance’; soldiers involved to be discharged",
+   "summary": "IDF chief: Settler attacks a ‘breakdown in state governance’; soldiers involved to be discharged&nbsp;&nbsp;The Times of Israel",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQcWNLbzRuM3phQ0h2cFZXeW8zaEI0bXE5Z0VHQWJYel9vWmVXazdRa1JBQ3BzU2x4WjJnMVlEMkNMaFdWaTFNRGRYQTAtUG54eXdJck4yQ1hhRmZaTV9Ka3ZmaFU5QWdhNU5CajZ0ZnNJMDRNTnd4WVRXb25vcGNIVFhmQ3hVMHpjeEduaXBuRXBvbDVnNE9zcnRUUjdwWUs4LUtLd3VuWkhoUGRwNURHNDRMUEx2X1M0SW1OUlB3RF_SAcYBQVVfeXFMTmVEZzFic1FSSlFVc2dQeHlZaDFZQnlVeE1YMGl1dVJrU1F2cWo0RnlMamtRa2FHbHNlZHprZ08xSFp4OFVWNGNRZnpTX2VLOEE2SE5DZVNvM29iNDAzdF84UkxGendobDFZaU5aV3llbElRYWk5a1pTMEVBMGxaT2c2aEFTbVZRQ2dsRXZfOE1KT1VwdEJHS2NtRUQtZTZGU2ZHQmJxSTBMbG1uQjkzZzl1dGJOMFFaMUJTZGQySmZkTnFWbmNR?oc=5",
    "also": [],
    "also_links": [],
    "sources_count": 1,
@@ -969,6 +1269,23 @@
    "confirmed": true
   },
   {
+   "hash": "882d81de91d09cc16dc4b168ef3d1f2a",
+   "published": "2026-11-30T00:27+05:00",
+   "time_tashkent": "00:27",
+   "region": "АФР",
+   "type": "smi",
+   "source": "Premium Times Nigeria",
+   "feed": "GNews/Африка: СМИ",
+   "paywall": false,
+   "title": "ADC questions INEC over 37,712 mock result sheets, demands independent audit",
+   "summary": "ADC questions INEC over 37,712 mock result sheets, demands independent audit&nbsp;&nbsp;Premium Times Nigeria",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNWDA2eWJLaGZaX1ZtUTByMVRtdDQ2dXlWOW9wWlZGeEs1X0FWd1YyTXpRNkk2RktUekNCTno1azdqalhkNnFKZ1NYUTdMMC02anFqTjQyVGtCVjFBa0dxZENNam8wZ0NEZHkzN1piYWpINVlIUjFvR0F6NVE3Y1hXdjJpRHNkcVNhRXViS0pDR0lTTkdqRkV2T3paUjJRdnZvekFEdk1lOHVZQWtldTdMM1NwYWNaV2xmOFVYSWM2cldWMXBsRjgwSlJHcw?oc=5",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": false
+  },
+  {
    "hash": "ed1cd4ec71ec01b85a97ccb1f43a7cee",
    "published": "2026-11-30T00:26+05:00",
    "time_tashkent": "00:26",
@@ -980,9 +1297,13 @@
    "title": "- European Parliament",
    "summary": "&nbsp;&nbsp;European Parliament",
    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA1Ull3ZjlNZmJpNmFabGU2RjN6dUxaR1pqZUhmX1NLOF9XUjEwQ1lmWjFkNi00QkR3WEtsaklKVzFfc3pXOEVDMnotZWFiRXNHMlRzNXNIZWpSbXlDR1ZOVXJCS0hXdW9fbXFxT3NEU2dtd0VtOGt4a013?oc=5",
-   "also": [],
-   "also_links": [],
-   "sources_count": 1,
+   "also": [
+    "The Globe and Mail"
+   ],
+   "also_links": [
+    "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTzg0WFFuVWc5Nmc2RTk4T2RkMTNaSHJLbGRVdFVvTnN0dVA0UGJqdGxlTDFyT21ISTBaa0k5T2V3YnIwMFBrX2xNa09nRjNqaWFfb0MyMjdMbVByaEo3QzhIek5keFE2Q0tpWVFzajBGSzFyTGdJYWVTVDFtN2dvZ1BUSlNLdU5udS1TSmozQnhhRUpVbTUyMnZNeVdiejdpSDEzWVJmYy1JVGxEbDNTU2dBS0h2ZzBMd0FtWDFPLWtKYjQ?oc=5"
+   ],
+   "sources_count": 2,
    "confirmed": true
   },
   {
@@ -1071,6 +1392,46 @@
    "confirmed": false
   },
   {
+   "hash": "078e0df49b8e88f5a0378b2ce83552df",
+   "published": "2026-11-30T00:23+05:00",
+   "time_tashkent": "00:23",
+   "region": "ЕВ",
+   "type": "smi",
+   "source": "RTL Today",
+   "feed": "GNews/СМИ Бенилюкса, Ирландии, Австрии, Швейцарии",
+   "paywall": false,
+   "title": "France edge Springboks in Nations Championship final thriller",
+   "summary": "France edge Springboks in Nations Championship final thriller&nbsp;&nbsp;RTL Today",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSnMyZUp2NFRSYnhDMTNnc2dTNEZGSGEtZjh6cEY5VnAzNzc1M21sbE9xdnVESFEwbHZ6bG05aVVGdFlueUhRbDNraTRVWEtrUzNuZnV1SU1LUzR1UXA5bFRoOWxnZElnMExXX0h4RG93dDNlSFhjOUliMmoxSUE1QWdLVFg1WE5rbmwxbXdUWlR3a29VRzZiS2ttUExoRko1WTM1TDd3?oc=5",
+   "also": [
+    "AFP.com",
+    "BBC"
+   ],
+   "also_links": [
+    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQeV9WMzlMa0dsdHVnYW1sbjc1RmRnN19DUGVhcWhQaFdRV2ZHTTdHTnd6X3dpeG4xQk1qME1mcEFjMHQ4QUpwX3RCVjRkeFBnVzVtb1JoT2RVVmdMSFdFMzlibEpkcFZBaXRiZFdZSWxldVBzMkdtck80eUo3cFZhekNvQUFSOGVC?oc=5",
+    "https://news.google.com/rss/articles/CBMibEFVX3lxTE5rYzU5SndUVnFoSUc1dExCNzQ0UEM2UWJzalBtanpzbHVRZjNHcnNuQnVRckMybVc4VVJ5QUVMRFVQMVBaMDZuLU9oN2NqQ3IzQlMzdkhHNmhJMENpdjdnR0FsNU5Kb0U2Nm43Ug?oc=5"
+   ],
+   "sources_count": 3,
+   "confirmed": true
+  },
+  {
+   "hash": "9ca3a808af5a7208d9f97ed9d0a28610",
+   "published": "2026-11-30T00:23+05:00",
+   "time_tashkent": "00:23",
+   "region": "ЕВ",
+   "type": "pay",
+   "source": "The Telegraph",
+   "feed": "Telegraph",
+   "paywall": true,
+   "title": "South Africa v France player ratings: Ramos and Dupont sparkle to help see-off Boks comeback",
+   "summary": "South Africa v France player ratings: Ramos and Dupont sparkle to help see-off Boks comeback&nbsp;&nbsp;The Telegraph",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZkh6MXdnRDloWjZscmgzeURqdTRxeV83aV9QdTBZLUljQWFRSW10OFVKQnhCczVNSm9MWUxRcnBLZ0FkSE1HNDZHMV9jRUgzczNmbG1lQ2dDMTg2RU9RSUJjMnNFTFhHWUlFaENUY1dDam5ONGpLYjI1TldvSXNrX19QY1hBNzFjdWFBaG1mMk9QVlZqd3BmdEJmbzlHcmFzUk5v?oc=5",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": false
+  },
+  {
    "hash": "4daca2c42a527af10d4498abe6f87d60",
    "published": "2026-11-30T00:23+05:00",
    "time_tashkent": "00:23",
@@ -1103,27 +1464,6 @@
    "also_links": [],
    "sources_count": 1,
    "confirmed": false
-  },
-  {
-   "hash": "078e0df49b8e88f5a0378b2ce83552df",
-   "published": "2026-11-30T00:23+05:00",
-   "time_tashkent": "00:23",
-   "region": "ЕВ",
-   "type": "smi",
-   "source": "RTL Today",
-   "feed": "GNews/СМИ Бенилюкса, Ирландии, Австрии, Швейцарии",
-   "paywall": false,
-   "title": "France edge Springboks in Nations Championship final thriller",
-   "summary": "France edge Springboks in Nations Championship final thriller&nbsp;&nbsp;RTL Today",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSnMyZUp2NFRSYnhDMTNnc2dTNEZGSGEtZjh6cEY5VnAzNzc1M21sbE9xdnVESFEwbHZ6bG05aVVGdFlueUhRbDNraTRVWEtrUzNuZnV1SU1LUzR1UXA5bFRoOWxnZElnMExXX0h4RG93dDNlSFhjOUliMmoxSUE1QWdLVFg1WE5rbmwxbXdUWlR3a29VRzZiS2ttUExoRko1WTM1TDd3?oc=5",
-   "also": [
-    "AFP.com"
-   ],
-   "also_links": [
-    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQeV9WMzlMa0dsdHVnYW1sbjc1RmRnN19DUGVhcWhQaFdRV2ZHTTdHTnd6X3dpeG4xQk1qME1mcEFjMHQ4QUpwX3RCVjRkeFBnVzVtb1JoT2RVVmdMSFdFMzlibEpkcFZBaXRiZFdZSWxldVBzMkdtck80eUo3cFZhekNvQUFSOGVC?oc=5"
-   ],
-   "sources_count": 2,
-   "confirmed": true
   },
   {
    "hash": "218d5bacc5d4382725972274a902f18f",
@@ -1198,23 +1538,6 @@
    "confirmed": false
   },
   {
-   "hash": "01edf5610310daae8a40711f77c38959",
-   "published": "2026-11-30T00:17+05:00",
-   "time_tashkent": "00:17",
-   "region": "МИР",
-   "type": "smi",
-   "source": "France24",
-   "feed": "France24",
-   "paywall": false,
-   "title": "France beat Sout Africa to win rugby’s inaugural Nations Championship",
-   "summary": "France held off a remarkable second-half comeback from South Africa to win the Nations Championships on Sunday. Les Bleus fought off the Springboks 40-34 in a nail-biting final of the inaugural tournament.",
-   "link": "https://www.france24.com/en/sport/20261129-france-beat-sout-africa-to-win-rugby-s-inaugural-nations-championship",
-   "also": [],
-   "also_links": [],
-   "sources_count": 1,
-   "confirmed": false
-  },
-  {
    "hash": "acdc86db8a5d068f94b8722d005e0974",
    "published": "2026-11-30T00:17+05:00",
    "time_tashkent": "00:17",
@@ -1226,6 +1549,23 @@
    "title": "Nikki Haley says GOP does not 'want to go back to the days before Trump'",
    "summary": "Nikki Haley, former U.S. ambassador to the United Nations, on Sunday said the Republican Party does not \"want to go back to the days before\" President Trump's MAGA movement following the party's sweeping losses in the 2026 midterm elections. NBC News",
    "link": "https://thehill.com/homenews/campaign/6246595-haley-magas-future-after-midterms/",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": false
+  },
+  {
+   "hash": "01edf5610310daae8a40711f77c38959",
+   "published": "2026-11-30T00:17+05:00",
+   "time_tashkent": "00:17",
+   "region": "МИР",
+   "type": "smi",
+   "source": "France24",
+   "feed": "France24",
+   "paywall": false,
+   "title": "France beat Sout Africa to win rugby’s inaugural Nations Championship",
+   "summary": "France held off a remarkable second-half comeback from South Africa to win the Nations Championships on Sunday. Les Bleus fought off the Springboks 40-34 in a nail-biting final of the inaugural tournament.",
+   "link": "https://www.france24.com/en/sport/20261129-france-beat-sout-africa-to-win-rugby-s-inaugural-nations-championship",
    "also": [],
    "also_links": [],
    "sources_count": 1,
@@ -1317,35 +1657,6 @@
    "confirmed": false
   },
   {
-   "hash": "89bcc5a9337ad2bd9c99bb6b1a01dd1c",
-   "published": "2026-11-30T00:14+05:00",
-   "time_tashkent": "00:14",
-   "region": "АТР",
-   "type": "smi",
-   "source": "ABC AU Politics",
-   "feed": "ABC AU Politics",
-   "paywall": false,
-   "title": "Israeli 'unity government' doubtful after Netanyahu and Eisenkot meet",
-   "summary": "Gadi Eisenkot appears to reject the idea of sharing the prime ministership with Benjamin Netanyahu after a two-hour meeting, as negotiations to form a new government in Israel continue.",
-   "link": "https://www.abc.net.au/news/2026-11-30/netanyahu-eisenkot-meeting-israel/107440948",
-   "also": [
-    "Australian Broadcasting Corporation",
-    "SCMP",
-    "The Daily Star",
-    "The Washington Post",
-    "CNA"
-   ],
-   "also_links": [
-    "https://news.google.com/rss/articles/CBMiigFBVV95cUxQcjFvc2x5YWMwZmVMTXBzSHZ1SkJ1ZFRBUHNPbzloX0JXTlk2MnZDQld0bV9SYk9Oek9jc3ptVmI0Vjgtc3diOFk4WlhheV9yVHZwZXE1cTlzakVyR04wcXRYR2hGUDdHMlRSRlo3YVhpQ0RaX1BscnVKUXk5RzROSWwtaTNaUjB0Y2c?oc=5",
-    "https://www.scmp.com/news/world/middle-east/article/3376212/israels-eisenkot-plays-down-unity-government-option-after-meeting-netanyahu",
-    "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWDh5YWpuVUpWMXA5OWtxNTJwSkZRMjE4cHB6bTMySllqQVlTekd3TldJN21zOWxlaWp6d1VCYnpuMmNQRXVSeElVT3hqd1hoNlN2bmFHVTUtV21oUGJvMlVobTBCMFhuTUplNkVQQjJiaGg1TU9tV2NQbDJlX0dFdkJYVDhNSkN2OS1ndWRZVTZaWWtoT1cwMERyZlVsTHFENWlFUjdRUQ?oc=5",
-    "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZjBHUnhRZzNHSU5IMmcxMWpmMktGU3lhSXVpLVhNRDdYc21mS2VlUjdRU1JhTmdMYk1EMEZqNTBZV2ExOVJqYXM1YzdPWTBkLUk1LTBvVFRUMTRsT0gyRzltNmFOcFJCR2MyYkVyQzNYeHBOeDZEZ0haenNnWnBoSDJLaFljZkZ1OGo1cTZzYVVuWmxXX3RfRmhIb2I1VEFfQndOZW12RzhTUjlldHNDS080Wlo?oc=5",
-    "https://www.channelnewsasia.com/world/israels-eisenkot-downplays-unity-government-option-after-meeting-netanyahu-6590766"
-   ],
-   "sources_count": 6,
-   "confirmed": true
-  },
-  {
    "hash": "7734f3bf4ed4562a32875c6bf5eeef90",
    "published": "2026-11-30T00:14+05:00",
    "time_tashkent": "00:14",
@@ -1401,6 +1712,73 @@
    "confirmed": false
   },
   {
+   "hash": "89bcc5a9337ad2bd9c99bb6b1a01dd1c",
+   "published": "2026-11-30T00:14+05:00",
+   "time_tashkent": "00:14",
+   "region": "АТР",
+   "type": "smi",
+   "source": "ABC AU Politics",
+   "feed": "ABC AU Politics",
+   "paywall": false,
+   "title": "Israeli 'unity government' doubtful after Netanyahu and Eisenkot meet",
+   "summary": "Gadi Eisenkot appears to reject the idea of sharing the prime ministership with Benjamin Netanyahu after a two-hour meeting, as negotiations to form a new government in Israel continue.",
+   "link": "https://www.abc.net.au/news/2026-11-30/netanyahu-eisenkot-meeting-israel/107440948",
+   "also": [
+    "Australian Broadcasting Corporation",
+    "SCMP",
+    "The Daily Star",
+    "The Washington Post",
+    "CNA",
+    "Al Jazeera",
+    "AP News"
+   ],
+   "also_links": [
+    "https://news.google.com/rss/articles/CBMiigFBVV95cUxQcjFvc2x5YWMwZmVMTXBzSHZ1SkJ1ZFRBUHNPbzloX0JXTlk2MnZDQld0bV9SYk9Oek9jc3ptVmI0Vjgtc3diOFk4WlhheV9yVHZwZXE1cTlzakVyR04wcXRYR2hGUDdHMlRSRlo3YVhpQ0RaX1BscnVKUXk5RzROSWwtaTNaUjB0Y2c?oc=5",
+    "https://www.scmp.com/news/world/middle-east/article/3376212/israels-eisenkot-plays-down-unity-government-option-after-meeting-netanyahu",
+    "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWDh5YWpuVUpWMXA5OWtxNTJwSkZRMjE4cHB6bTMySllqQVlTekd3TldJN21zOWxlaWp6d1VCYnpuMmNQRXVSeElVT3hqd1hoNlN2bmFHVTUtV21oUGJvMlVobTBCMFhuTUplNkVQQjJiaGg1TU9tV2NQbDJlX0dFdkJYVDhNSkN2OS1ndWRZVTZaWWtoT1cwMERyZlVsTHFENWlFUjdRUQ?oc=5",
+    "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZjBHUnhRZzNHSU5IMmcxMWpmMktGU3lhSXVpLVhNRDdYc21mS2VlUjdRU1JhTmdMYk1EMEZqNTBZV2ExOVJqYXM1YzdPWTBkLUk1LTBvVFRUMTRsT0gyRzltNmFOcFJCR2MyYkVyQzNYeHBOeDZEZ0haenNnWnBoSDJLaFljZkZ1OGo1cTZzYVVuWmxXX3RfRmhIb2I1VEFfQndOZW12RzhTUjlldHNDS080Wlo?oc=5",
+    "https://www.channelnewsasia.com/world/israels-eisenkot-downplays-unity-government-option-after-meeting-netanyahu-6590766",
+    "https://www.aljazeera.com/news/2026/11/29/eisenkot-plays-down-prospect-of-forming-unity-government-with-netanyahu?traffic_source=rss",
+    "https://news.google.com/rss/articles/CBMimwFBVV95cUxPeU40SW9paDl3QkZ4dldVNHJFVW1SRFo3N195cUJzQlFuYXRqWGU0eW1LSFNENmgydmZWZ3g2QWhpbnNtcU81ZE9JeG5uWEl3aEktNGFScE1kX0NKMlhnWFBucmJjT0RGS1JzUTRwVzQxMVNwcUVxR05saG9rSjlLQWo4d3FlZHFUNlVJTU41QlpLc0RYQ2EzMHo4bw?oc=5"
+   ],
+   "sources_count": 8,
+   "confirmed": true
+  },
+  {
+   "hash": "a68a9acef529530b1e319864ac3132f2",
+   "published": "2026-11-30T00:13+05:00",
+   "time_tashkent": "00:13",
+   "region": "ЕВ",
+   "type": "ofic",
+   "source": "Anadolu Ajansı",
+   "feed": "GNews/Турция и Кавказ",
+   "paywall": false,
+   "title": "Netanyahu proposes 1-year rotation as prime minister with Eisenkot: Israeli media",
+   "summary": "Netanyahu proposes 1-year rotation as prime minister with Eisenkot: Israeli media&nbsp;&nbsp;Anadolu Ajansı",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSGFvbVRNMzRRUUo5V2Y3TjRId2Rrc2JxalNLQjN0OE5ubVJhVldVLWM3T0lEeWRMeVE5ZDVjOUtZc2FiNVIzWDBQeVk4WGRLNDRnbU9PREQwaUVDeTRFTzJnMldKRjVxVHRuX1NlZi0zWTNXbmZ4MnRtSkZ5T0JHOG9qVl9maGRwZnpNWVMxNHNJNDFBbWxNbmk4cWtxU0ZXZmoteTMzYVE5WW9FQndEUFVXZXRjRlctMDlOUWlwbml2TFk?oc=5",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": true
+  },
+  {
+   "hash": "1922c2c0626f5da64db03b4191796688",
+   "published": "2026-11-30T00:13+05:00",
+   "time_tashkent": "00:13",
+   "region": "ЕВ",
+   "type": "smi",
+   "source": "RTE.ie",
+   "feed": "GNews/СМИ Европы",
+   "paywall": false,
+   "title": "Attissogbe the hero as France beat Boks in thriller",
+   "summary": "Attissogbe the hero as France beat Boks in thriller&nbsp;&nbsp;RTE.ie",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZURfbFc2cUtOY3lxQ1NtWks2dGlDTXBSN1hXQ0d6QTJvc09SQ0l6RVdlampFV3BuZ3VteENVNTB1NWk5dWhwS0IyYUpBUzRTTDdUTlFZejI1TXF6alZVdmExWG9XWEpWcUlUcGMzZjhkRFNMREdpeHctUDE5NS1IcFJlYWZ5QlEyTGd2VDdaM0VBQ0NZWXYzSzlqR2JON2dZZ2Vj?oc=5",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": false
+  },
+  {
    "hash": "5b101f201fb7c93dedfd63eb212e0646",
    "published": "2026-11-30T00:13+05:00",
    "time_tashkent": "00:13",
@@ -1437,40 +1815,6 @@
    ],
    "sources_count": 2,
    "confirmed": true
-  },
-  {
-   "hash": "a68a9acef529530b1e319864ac3132f2",
-   "published": "2026-11-30T00:13+05:00",
-   "time_tashkent": "00:13",
-   "region": "ЕВ",
-   "type": "ofic",
-   "source": "Anadolu Ajansı",
-   "feed": "GNews/Турция и Кавказ",
-   "paywall": false,
-   "title": "Netanyahu proposes 1-year rotation as prime minister with Eisenkot: Israeli media",
-   "summary": "Netanyahu proposes 1-year rotation as prime minister with Eisenkot: Israeli media&nbsp;&nbsp;Anadolu Ajansı",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSGFvbVRNMzRRUUo5V2Y3TjRId2Rrc2JxalNLQjN0OE5ubVJhVldVLWM3T0lEeWRMeVE5ZDVjOUtZc2FiNVIzWDBQeVk4WGRLNDRnbU9PREQwaUVDeTRFTzJnMldKRjVxVHRuX1NlZi0zWTNXbmZ4MnRtSkZ5T0JHOG9qVl9maGRwZnpNWVMxNHNJNDFBbWxNbmk4cWtxU0ZXZmoteTMzYVE5WW9FQndEUFVXZXRjRlctMDlOUWlwbml2TFk?oc=5",
-   "also": [],
-   "also_links": [],
-   "sources_count": 1,
-   "confirmed": true
-  },
-  {
-   "hash": "1922c2c0626f5da64db03b4191796688",
-   "published": "2026-11-30T00:13+05:00",
-   "time_tashkent": "00:13",
-   "region": "ЕВ",
-   "type": "smi",
-   "source": "RTE.ie",
-   "feed": "GNews/СМИ Европы",
-   "paywall": false,
-   "title": "Attissogbe the hero as France beat Boks in thriller",
-   "summary": "Attissogbe the hero as France beat Boks in thriller&nbsp;&nbsp;RTE.ie",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZURfbFc2cUtOY3lxQ1NtWks2dGlDTXBSN1hXQ0d6QTJvc09SQ0l6RVdlampFV3BuZ3VteENVNTB1NWk5dWhwS0IyYUpBUzRTTDdUTlFZejI1TXF6alZVdmExWG9XWEpWcUlUcGMzZjhkRFNMREdpeHctUDE5NS1IcFJlYWZ5QlEyTGd2VDdaM0VBQ0NZWXYzSzlqR2JON2dZZ2Vj?oc=5",
-   "also": [],
-   "also_links": [],
-   "sources_count": 1,
-   "confirmed": false
   },
   {
    "hash": "2d7f866b9ed8eb9048e07a38bd7828da",
@@ -1576,12 +1920,14 @@
    "summary": "OPEC+ to set oil production targets for 2027 amid internal divisions&nbsp;&nbsp;The Washington Post",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWmdPakZVS3VUZXlheU5NMHpkclFBenI3MkJDN0poNDdSX29SS0laaUc1ZHpoYUQ0UjlQOWJCRElXNDlSNERBYlZqZFBIcl96NVJna25YYW9vc1VJZE5OOE9LRTFObTdFNmE5LS1mTXpadUVqZ1BtSDk1UzI0U3Z6RmlOaDM5NjdZck1kbjJZem5qNkh6QWpiR2FreTl4b1Z3QTY4OFA3VHJXeWh3X3c?oc=5",
    "also": [
-    "Alton Telegraph"
+    "Alton Telegraph",
+    "WSLS"
    ],
    "also_links": [
-    "https://news.google.com/rss/articles/CBMingFBVV95cUxPSUs3aUJ0QXQyTmNOdElIbHQ1WWxiWFZqTHpvVVVsVXJ2UzRMdHB4QTd3M0pSX0M2VFJ4eVJma3lYRWM4UHZsYWdVRlUyX0ZXcTZ5S2Zma0g0eEg4aEhNMnczRzZLVURZeHV1LTV1R2RST3lycUZKXy1PaDRKZ1hDblhMb2RNcEowZ0ZJQ1ZQNlh4d0x1VWhTcE4tQVR3Zw?oc=5"
+    "https://news.google.com/rss/articles/CBMingFBVV95cUxPSUs3aUJ0QXQyTmNOdElIbHQ1WWxiWFZqTHpvVVVsVXJ2UzRMdHB4QTd3M0pSX0M2VFJ4eVJma3lYRWM4UHZsYWdVRlUyX0ZXcTZ5S2Zma0g0eEg4aEhNMnczRzZLVURZeHV1LTV1R2RST3lycUZKXy1PaDRKZ1hDblhMb2RNcEowZ0ZJQ1ZQNlh4d0x1VWhTcE4tQVR3Zw?oc=5",
+    "https://news.google.com/rss/articles/CBMitgFBVV95cUxQLXJXdGJvcGdxWTZrS0ZBNjZmSDQtZmd2Q3ZNd0dyb0JqcW1vd0xYbnVSZWdIYlBQLTUwWExaLXA1ZlFHQ0hlMHdNeTQzNkxtaTlKSXVBaG1nQnZfeTZReE5UMWU1RjJEREwxWmJZQVFyblVNaGx3eDg2MVQ2WEgtSnBTdkY2TUcxYUx4bFBsTVZGeFU2QkhxN1hvYzNqSXBFWExWLWtOSERrM3BJRzJheXhmYmVmdw?oc=5"
    ],
-   "sources_count": 2,
+   "sources_count": 3,
    "confirmed": true
   },
   {
@@ -1602,23 +1948,6 @@
    "confirmed": false
   },
   {
-   "hash": "2d6ee439f0ce21f1c446660d33c34d98",
-   "published": "2026-11-30T00:09+05:00",
-   "time_tashkent": "00:09",
-   "region": "МИР",
-   "type": "smi",
-   "source": "France24",
-   "feed": "France24",
-   "paywall": false,
-   "title": "🔴 Spain live: vote count under way in pivotal election that could see right unseat Sanchez",
-   "summary": "",
-   "link": "https://www.france24.com/en/europe/20261129-live-results-spain-snap-election-mass-turnout-far-right-sight-power-sanchez",
-   "also": [],
-   "also_links": [],
-   "sources_count": 1,
-   "confirmed": false
-  },
-  {
    "hash": "4ef37a3ff2685ace78c67f8882cf2d9f",
    "published": "2026-11-30T00:09+05:00",
    "time_tashkent": "00:09",
@@ -1630,6 +1959,23 @@
    "title": "Mike Love, a Beach Boys founder who kept surf vibes alive for decades, dies at 85",
    "summary": "Mike Love, a Beach Boys founder who kept surf vibes alive for decades, dies at 85&nbsp;&nbsp;The Washington PostBeach Boys Frontman Mike Love, the Voice of California Cool, Dies at 85&nbsp;&nbsp;WSJBeach Boys’ Mike Love Went into Cardiac Arrest Befor",
    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZXZIdEpnTmVVQlFUWHJwTXZodWVhYzd5WFdiX1FyaWY1Snd1Z1lDNE1LRFlSdzhDYXhKTXpQc3RQc1pCWWkwRTYxQ3V3V0lLMy11Z3phQWpFOU1BcVBHWERPN0ZJdlN4bUp4WS15bjYxd0J0cXQ0cnhCaXpsZGpveHVWRUZvZmhMTy04blR0dndlMnF3QU1maEtFR3NRWk9iNUdmZmItSE04VVlSdzlBRWd4eDJRSktucDMwaWpwcE53UQ?oc=5",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": false
+  },
+  {
+   "hash": "2d6ee439f0ce21f1c446660d33c34d98",
+   "published": "2026-11-30T00:09+05:00",
+   "time_tashkent": "00:09",
+   "region": "МИР",
+   "type": "smi",
+   "source": "France24",
+   "feed": "France24",
+   "paywall": false,
+   "title": "🔴 Spain live: vote count under way in pivotal election that could see right unseat Sanchez",
+   "summary": "",
+   "link": "https://www.france24.com/en/europe/20261129-live-results-spain-snap-election-mass-turnout-far-right-sight-power-sanchez",
    "also": [],
    "also_links": [],
    "sources_count": 1,
@@ -1687,6 +2033,23 @@
    "confirmed": false
   },
   {
+   "hash": "a686e4c486d2c0d504dff0f8087e4eda",
+   "published": "2026-11-30T00:07+05:00",
+   "time_tashkent": "00:07",
+   "region": "ЕВ",
+   "type": "smi",
+   "source": "RTE.ie",
+   "feed": "GNews/СМИ Европы",
+   "paywall": false,
+   "title": "Israel seek death penalty for Palestinian in amended law",
+   "summary": "Israel seek death penalty for Palestinian in amended law&nbsp;&nbsp;RTE.ie",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNRm1wbjN6MzFsU0tUOWFiWC1sdG50d3lCMUZWMWxRRXVwYkhJU29Ca3NVR1pzd2xFeDdXQnB1SzJWNEVEWDZ1MXlIX1VvUVlWMVY5dHBmc2tlMjdDY2dZZkhfWXkyUmRQdjJ3MUxrdVV1ME5qOUZxMU8xZmhrMTAxVVBaVQ?oc=5",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": false
+  },
+  {
    "hash": "5bb0e53b36dd746d65daf5645b94ec4f",
    "published": "2026-11-30T00:07+05:00",
    "time_tashkent": "00:07",
@@ -1706,23 +2069,6 @@
    ],
    "sources_count": 2,
    "confirmed": true
-  },
-  {
-   "hash": "a686e4c486d2c0d504dff0f8087e4eda",
-   "published": "2026-11-30T00:07+05:00",
-   "time_tashkent": "00:07",
-   "region": "ЕВ",
-   "type": "smi",
-   "source": "RTE.ie",
-   "feed": "GNews/СМИ Европы",
-   "paywall": false,
-   "title": "Israel seek death penalty for Palestinian in amended law",
-   "summary": "Israel seek death penalty for Palestinian in amended law&nbsp;&nbsp;RTE.ie",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNRm1wbjN6MzFsU0tUOWFiWC1sdG50d3lCMUZWMWxRRXVwYkhJU29Ca3NVR1pzd2xFeDdXQnB1SzJWNEVEWDZ1MXlIX1VvUVlWMVY5dHBmc2tlMjdDY2dZZkhfWXkyUmRQdjJ3MUxrdVV1ME5qOUZxMU8xZmhrMTAxVVBaVQ?oc=5",
-   "also": [],
-   "also_links": [],
-   "sources_count": 1,
-   "confirmed": false
   },
   {
    "hash": "34b7f3ecf6b0c6c2a3b461581bd32281",
@@ -1776,6 +2122,23 @@
    "confirmed": false
   },
   {
+   "hash": "08206012407284c946b3aa41eea8dd21",
+   "published": "2026-11-30T00:05+05:00",
+   "time_tashkent": "00:05",
+   "region": "БВ",
+   "type": "pay",
+   "source": "Haaretz",
+   "feed": "GNews/СМИ Ближнего Востока",
+   "paywall": true,
+   "title": "'Extreme Provocateur': Israel Moves to Revoke Activist Andrey X's Passport",
+   "summary": "'Extreme Provocateur': Israel Moves to Revoke Activist Andrey X's Passport&nbsp;&nbsp;Haaretz",
+   "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOcGJqckUzRGl0WV9weWFjMEpKZE5jYjZwRjRTQ3VBN1Q5ZVJKdm5YWGM5MU1BQ05jemFESnpWZHE3YWNuQ3VIZnVVYnZsMEQzTFh3cTdZd3VJZTYwaVR1a0NPUVUxRktSdW5JRm1TeFJEWmpmNU4wRWpGTkJ0NDNRdXFPb2k1QkhRcUdxc0p3N2ZXc1g5QzE0a0JaSHBSVjBPUUZCOThlbGxiN01XV2ZkMzBuczE1UTVDT19uU2pJRWNDZEpqUnBJRl8xeFRrcFlzR0xTb3hsZTF2NV9Qb2pWRTV5Nm8ydnNSazJvWno1MzVlTFM1VmJ1QlV5empJc0w1anc?oc=5",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": false
+  },
+  {
    "hash": "961331012327323a72f987a7c9965c76",
    "published": "2026-11-30T00:02+05:00",
    "time_tashkent": "00:02",
@@ -1819,6 +2182,27 @@
     "https://news.google.com/rss/articles/CBMinwFBVV95cUxQOFRXVHNIQ1pIMlJzak1ld3Y1QmR6TTZsR0RBN0RFeC1pZ3gwQUVxYmV4eU5Ham9XNGREb1pvZXl3bEd3NzE4N29GLU9HaXFZQm04dzhZVWx2ZEkxVU9lSG52dkxZMEhFeXhNdzd0QkxZemNiZFdlcTlMSGtHQ0ZfTGlsTFRuaXFrd3FqNzRKRUVHWTBqMWphTUdIT19nTG8?oc=5"
    ],
    "sources_count": 3,
+   "confirmed": true
+  },
+  {
+   "hash": "05686b6e72cce36b704b77a5f928ed63",
+   "published": "2026-11-30T00:01+05:00",
+   "time_tashkent": "00:01",
+   "region": "ЕВ",
+   "type": "pay",
+   "source": "The Telegraph",
+   "feed": "Telegraph",
+   "paywall": true,
+   "title": "Elon Musk denies Starlink was used by Iran in deadly attack on US soldiers’",
+   "summary": "Elon Musk denies Starlink was used by Iran in deadly attack on US soldiers’&nbsp;&nbsp;The Telegraph",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQVzZIMjBMLWE1XzRQbHA4TDdtMXB3eGM1MzBlbDBlaDlTZE1ONzIydWpuUjNTM1ZzRHp3Ujl4VV9LLTBkUzItVmNaTE9HbUQ1YWlNVDgxY0hTd0RlV082VEQwNzVJbHZLTVZMdHBwS1BHODRYUTRCOVV6TWcwdDZ0eW02NjVkYTRJWldyWjNyLUxtR3RYTnQyUDZDUUVzaXpON0tkVQ?oc=5",
+   "also": [
+    "CNBC World"
+   ],
+   "also_links": [
+    "https://www.cnbc.com/2026/11/29/elon-musk-spacex-starlink-iran-us-military.html"
+   ],
+   "sources_count": 2,
    "confirmed": true
   },
   {
@@ -1881,24 +2265,77 @@
    "confirmed": false
   },
   {
-   "hash": "05686b6e72cce36b704b77a5f928ed63",
-   "published": "2026-11-30T00:01+05:00",
-   "time_tashkent": "00:01",
+   "hash": "13e51a9f45fb8dd21046d44d9726f208",
+   "published": "2026-11-30T00:00+05:00",
+   "time_tashkent": "00:00",
    "region": "ЕВ",
+   "type": "ofic",
+   "source": "Anadolu Ajansı",
+   "feed": "GNews/Турция и Кавказ",
+   "paywall": false,
+   "title": "Yemen’s army says 123 Houthi fighters ‘neutralized’ in 723 strikes",
+   "summary": "Yemen’s army says 123 Houthi fighters ‘neutralized’ in 723 strikes&nbsp;&nbsp;Anadolu Ajansı",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNUZPYmt5dkVlYTBPaEhOQk5GbUdsRnhqNUhPX2oxY1l6ZEJ5eGdBUVViQzlLdnBEajhhd21WZFpjOGlBODl6b3NobjAyVi1zY0ZVWk9MMzVQR1R5SjBaZXdjS3NVSUQyb255SHdVVGJIejFLZ0M4bjZVeElfZjRRcTNiRi1SZTlGZjVMalN5Tm1QTkpKSWRBXzZtSlc5MmJFTk0yZUFzSW9odWlaMVE?oc=5",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": true
+  },
+  {
+   "hash": "9a76f15013963cc54fb0caa08051a389",
+   "published": "2026-11-30T00:00+05:00",
+   "time_tashkent": "00:00",
+   "region": "США",
    "type": "pay",
-   "source": "The Telegraph",
-   "feed": "Telegraph",
+   "source": "Bloomberg Politics",
+   "feed": "Bloomberg Politics",
    "paywall": true,
-   "title": "Elon Musk denies Starlink was used by Iran in deadly attack on US soldiers’",
-   "summary": "Elon Musk denies Starlink was used by Iran in deadly attack on US soldiers’&nbsp;&nbsp;The Telegraph",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQVzZIMjBMLWE1XzRQbHA4TDdtMXB3eGM1MzBlbDBlaDlTZE1ONzIydWpuUjNTM1ZzRHp3Ujl4VV9LLTBkUzItVmNaTE9HbUQ1YWlNVDgxY0hTd0RlV082VEQwNzVJbHZLTVZMdHBwS1BHODRYUTRCOVV6TWcwdDZ0eW02NjVkYTRJWldyWjNyLUxtR3RYTnQyUDZDUUVzaXpON0tkVQ?oc=5",
+   "title": "Supreme Court Mulls ‘Assault Weapon’ Bans Sought by Shooting Victims",
+   "summary": "Connecticut lawmakers swiftly banned semiautomatic “assault weapons” after a gunman with a Bushmaster XM15 rifle massacred 20 first-graders and six adults at Sandy Hook Elementary School in December 2012.",
+   "link": "https://www.bloomberg.com/news/articles/2026-11-29/supreme-court-mulls-assault-weapon-bans-sought-by-shooting-victims",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": false
+  },
+  {
+   "hash": "a2e7917c0a1fe25a1d6abe18418036db",
+   "published": "2026-11-30T00:00+05:00",
+   "time_tashkent": "00:00",
+   "region": "США",
+   "type": "smi",
+   "source": "CBS News",
+   "feed": "GNews/СМИ США",
+   "paywall": false,
+   "title": "Van Hollen says there's not \"big disagreement on the first 100 days\" between him and Schumer",
+   "summary": "Van Hollen says there's not \"big disagreement on the first 100 days\" between him and Schumer&nbsp;&nbsp;CBS News",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOc0dDWnRuZXhVRml5LVFFLUk4SElSWGF3dHdRZUt4MzF3d0JLS3VzNVRpZ0VOaGY3bFFaSGpqVUE2YkFPQmpZSGFVRk4ybTRVQnJDbDM1QU5KejRRVlQ1RlAxQmJLa014c0dIVF9fMDRpTTJ3UEc2djBrZnQyVHlwNUhLZkZjSDNjZ3pYMFRGOE5Gdw?oc=5",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": false
+  },
+  {
+   "hash": "2f495cad3ed205b018d31c9f1fd78aba",
+   "published": "2026-11-30T00:00+05:00",
+   "time_tashkent": "00:00",
+   "region": "РЫН",
+   "type": "smi",
+   "source": "Investing.com",
+   "feed": "Investing.com",
+   "paywall": false,
+   "title": "SpaceX says Washington Post reporting Iran used Starlink to attacks US forces is ’patently false’",
+   "summary": "",
+   "link": "https://www.investing.com/news/stock-market-news/iran-used-starlink-in-attacks-on-us-forces-washington-post-reports-5054432",
    "also": [
-    "CNBC World"
+    "CNA",
+    "The Straits Times"
    ],
    "also_links": [
-    "https://www.cnbc.com/2026/11/29/elon-musk-spacex-starlink-iran-us-military.html"
+    "https://www.channelnewsasia.com/world/sapcex-says-washington-post-reporting-iran-used-starlink-attacks-us-forces-patently-false-6591071",
+    "https://news.google.com/rss/articles/CBMiygFBVV95cUxNdnFsSzRUczU2MDdwVFVlVUNVT1A3Vm1kVmVmcVRiaUlOVjA3RzJackQtMmZON3BmNGdtR2x6Mm1uQ0czZUt6emdGZDJkUGtYUHFfOGxsX1pRSGtyU080aHJMQXdvQ013ZjZDd1VMekVLYjNVNF9ZRGx6cy0yV3I3cGFzLU9RZ1lBbWhkcE9Xa1BJYlUzd0hZck96d2pnaDJhdm9ZUVA5eDdKaF9EdGFSOUhya204bXBUTzJkbjBUc0xuQ2VlMFVTQS1n?oc=5"
    ],
-   "sources_count": 2,
+   "sources_count": 3,
    "confirmed": true
   },
   {
@@ -1955,63 +2392,6 @@
    "also_links": [],
    "sources_count": 1,
    "confirmed": false
-  },
-  {
-   "hash": "9a76f15013963cc54fb0caa08051a389",
-   "published": "2026-11-30T00:00+05:00",
-   "time_tashkent": "00:00",
-   "region": "США",
-   "type": "pay",
-   "source": "Bloomberg Politics",
-   "feed": "Bloomberg Politics",
-   "paywall": true,
-   "title": "Supreme Court Mulls ‘Assault Weapon’ Bans Sought by Shooting Victims",
-   "summary": "Connecticut lawmakers swiftly banned semiautomatic “assault weapons” after a gunman with a Bushmaster XM15 rifle massacred 20 first-graders and six adults at Sandy Hook Elementary School in December 2012.",
-   "link": "https://www.bloomberg.com/news/articles/2026-11-29/supreme-court-mulls-assault-weapon-bans-sought-by-shooting-victims",
-   "also": [],
-   "also_links": [],
-   "sources_count": 1,
-   "confirmed": false
-  },
-  {
-   "hash": "13e51a9f45fb8dd21046d44d9726f208",
-   "published": "2026-11-30T00:00+05:00",
-   "time_tashkent": "00:00",
-   "region": "ЕВ",
-   "type": "ofic",
-   "source": "Anadolu Ajansı",
-   "feed": "GNews/Турция и Кавказ",
-   "paywall": false,
-   "title": "Yemen’s army says 123 Houthi fighters ‘neutralized’ in 723 strikes",
-   "summary": "Yemen’s army says 123 Houthi fighters ‘neutralized’ in 723 strikes&nbsp;&nbsp;Anadolu Ajansı",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNUZPYmt5dkVlYTBPaEhOQk5GbUdsRnhqNUhPX2oxY1l6ZEJ5eGdBUVViQzlLdnBEajhhd21WZFpjOGlBODl6b3NobjAyVi1zY0ZVWk9MMzVQR1R5SjBaZXdjS3NVSUQyb255SHdVVGJIejFLZ0M4bjZVeElfZjRRcTNiRi1SZTlGZjVMalN5Tm1QTkpKSWRBXzZtSlc5MmJFTk0yZUFzSW9odWlaMVE?oc=5",
-   "also": [],
-   "also_links": [],
-   "sources_count": 1,
-   "confirmed": true
-  },
-  {
-   "hash": "2f495cad3ed205b018d31c9f1fd78aba",
-   "published": "2026-11-30T00:00+05:00",
-   "time_tashkent": "00:00",
-   "region": "РЫН",
-   "type": "smi",
-   "source": "Investing.com",
-   "feed": "Investing.com",
-   "paywall": false,
-   "title": "SpaceX says Washington Post reporting Iran used Starlink to attacks US forces is ’patently false’",
-   "summary": "",
-   "link": "https://www.investing.com/news/stock-market-news/iran-used-starlink-in-attacks-on-us-forces-washington-post-reports-5054432",
-   "also": [
-    "CNA",
-    "The Straits Times"
-   ],
-   "also_links": [
-    "https://www.channelnewsasia.com/world/sapcex-says-washington-post-reporting-iran-used-starlink-attacks-us-forces-patently-false-6591071",
-    "https://news.google.com/rss/articles/CBMiygFBVV95cUxNdnFsSzRUczU2MDdwVFVlVUNVT1A3Vm1kVmVmcVRiaUlOVjA3RzJackQtMmZON3BmNGdtR2x6Mm1uQ0czZUt6emdGZDJkUGtYUHFfOGxsX1pRSGtyU080aHJMQXdvQ013ZjZDd1VMekVLYjNVNF9ZRGx6cy0yV3I3cGFzLU9RZ1lBbWhkcE9Xa1BJYlUzd0hZck96d2pnaDJhdm9ZUVA5eDdKaF9EdGFSOUhya204bXBUTzJkbjBUc0xuQ2VlMFVTQS1n?oc=5"
-   ],
-   "sources_count": 3,
-   "confirmed": true
   }
  ]
 }
