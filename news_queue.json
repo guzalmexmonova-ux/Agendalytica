@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T20:07:41.053187+05:00",
+  "updated": "2026-11-29T20:24:32.551566+05:00",
   "items": [
     {
       "hash": "04f75a2c57b2e93b75f3d47f1cc5560b",
@@ -243,6 +243,20 @@
       "sources_count": 1
     },
     {
+      "hash": "52343990850309f84a4280e491c622bc",
+      "title": "После несостоявшегося ухода Дженсена Хуанга из Nvidia чиповая война между США и Китаем ожесточается ( Le Monde , Франция )",
+      "original_title": "После несостоявшегося ухода Дженсена Хуанга из Nvidia чиповая война между США и Китаем ожесточается ( Le Monde , Франция )",
+      "link": "https://inosmi.ru/20261129/nvidia-281454597.html",
+      "source": "GDELT/ASIA_TECH",
+      "score": 5,
+      "score_raw": 8,
+      "weight": 4,
+      "status": "new",
+      "ts": "2026-11-29T20:19:05.639750+05:00",
+      "age_min": 49.1,
+      "sources_count": 1
+    },
+    {
       "hash": "264f6963b17bcd09b5daad9d78e4dafd",
       "title": "Сумма COLA в 2027 году, вызванная Трампом, исторически высока, но имеет непредвиденные последствия",
       "original_title": "Social Security's Trump Bump-Driven 2027 COLA Is Historically High, but It Comes With Unintended Consequences",
@@ -469,61 +483,18 @@
       "sources_count": 1
     },
     {
-      "hash": "43ac772bd4a038da9b30606bb3c80005",
-      "title": "Республиканская партия и Трамп готовы к конфликту из-за контроля над экспортом чипов",
-      "original_title": "GOP, Trump on course to clash over chip export controls",
-      "rss_summary": "President Trump’s extraordinary alliance with Nvidia CEO Jensen Huang is setting the stage for a lame-duck clash between Republicans in the Capitol and the White House over China policy, executive trade authority, and the global battle for AI dominance. Huang was reinstated as Nvidia’s CEO last week after Trump intervened on his behalf. But the...",
-      "link": "https://thehill.com/homenews/house/6243925-trump-nvidia-ai-policy-clash/",
-      "source": "The Hill",
-      "score": 5,
-      "score_raw": 7,
-      "weight": 4,
+      "hash": "2a698fa2c0f1b6572be6e723786924e1",
+      "title": "Россия продолжает наносить по Украине смертельные удары, Киев продолжает атаковать беспилотники",
+      "original_title": "Russia continues to hammer Ukraine with deadly strikes, Kyiv presses on with drone attacks",
+      "rss_summary": "At least four people have been killed on both sides of the Russia-Ukraine border over the weekend, authorities said on Sunday, as Moscow continues to hammer Ukraine with missiles and Kyiv presses on with its drone attack strategy.",
+      "link": "https://www.france24.com/en/europe/20261129-russia-continues-to-hammer-ukraine-with-deadly-strikes-kyiv-presses-on-with-drone-attacks",
+      "source": "France24",
+      "score": 6,
+      "score_raw": 9,
+      "weight": 3,
       "status": "new",
-      "ts": "2026-11-29T16:18:57.073100+05:00",
-      "age_min": 19.0,
-      "sources_count": 1
-    },
-    {
-      "hash": "e165456537d102885ce2780b414bede1",
-      "title": "Шестеро членов кабинета Трампа оказались под пристальным вниманием, когда демократы взяли под свой контроль",
-      "original_title": "6 Trump Cabinet members facing intense scrutiny when Democrats take control",
-      "rss_summary": "Democrats have signaled they plan to call Trump officials, including members of his Cabinet, up to testify on Capitol Hill next year as a part of the incoming congressional majority’s investigations into the administration. “Subpoenas,” Sen. Ron Wyden (D-Ore.) wrote on election day, as the blue wave swept across the country. “LAWYER UP,” wrote Rep....",
-      "link": "https://thehill.com/homenews/administration/6243137-democrats-target-trump-cabinet-new-congress/",
-      "source": "The Hill",
-      "score": 5,
-      "score_raw": 7,
-      "weight": 4,
-      "status": "new",
-      "ts": "2026-11-29T16:18:57.070128+05:00",
-      "age_min": 19.0,
-      "sources_count": 1
-    },
-    {
-      "hash": "418a7ca5e9e6a6043feb401b1469f03e",
-      "title": "От миллиардеров до сторонников Кремля... Как Россия захватывает частные компании для финансирования войны на Украине? - как Россия берет под свой контроль частные компании для финансирования войны в Украине",
-      "original_title": "अरबपतियों से क्रेमलिन के वफादारों तक ... यूक्रेन युद्ध का खर्च निकालने के लिए कैसे निजी कंपनियों पर कब्जा कर रहा रूस ? - how is russia taking control of private companies to fund the war in ukraine",
-      "link": "https://www.jagran.com/world/russia-how-is-russia-taking-control-of-private-companies-to-fund-the-war-in-ukraine-40452305.html",
-      "source": "GDELT/HOTSPOTS",
-      "score": 5,
-      "score_raw": 8,
-      "weight": 4,
-      "status": "new",
-      "ts": "2026-11-29T16:16:28.229448+05:00",
-      "age_min": 31.5,
-      "sources_count": 1
-    },
-    {
-      "hash": "f309af30d6a712a5467bf130049a80a8",
-      "title": "СМИ : Ирану удавалось использовать Starlink для атак на войска США",
-      "original_title": "СМИ : Ирану удавалось использовать Starlink для атак на войска США",
-      "link": "https://rus.delfi.lv/57862/v-mire/120144420/smi-iranu-udavalos-ispolzovat-starlink-dlya-atak-na-voyska-ssha",
-      "source": "GDELT/HOTSPOTS",
-      "score": 5,
-      "score_raw": 8,
-      "weight": 4,
-      "status": "new",
-      "ts": "2026-11-29T16:16:28.222127+05:00",
-      "age_min": 46.5,
+      "ts": "2026-11-29T20:19:34.711174+05:00",
+      "age_min": 8.6,
       "sources_count": 1
     },
     {
@@ -662,6 +633,35 @@
       "status": "new",
       "ts": "2026-11-29T16:34:56.762848+05:00",
       "age_min": 19.9,
+      "sources_count": 1
+    },
+    {
+      "hash": "942cff31a9a2b1011f80fb219d18e6f5",
+      "title": "Франция впадает в рецессию на фоне роста стоимости заимствований",
+      "original_title": "France falls into recession amid rising borrowing costs",
+      "rss_summary": "France falls into recession amid rising borrowing costs&nbsp;&nbsp;Anadolu Ajansı",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQUE1JSG5GTEdEa0NNU2Zfc1g5SzRCY2ZoQVhIWloyak50TFJycGh3SC1sLWROaVpCNnZPalZpcllvVTBacEFwSGdRbmVib3dEWXgwLUJ4RGxuZXpybXpqbWtIcWZwUGxJUzg4NVlVdy11M1dlN09ZTGl2X01tVEJGNjBXSmlVTGJnWGpGT3ROUnk1R0FiZDNDYjdBWUY?oc=5",
+      "source": "Anadolu Ajansı",
+      "score": 4,
+      "score_raw": 6,
+      "weight": 4,
+      "status": "new",
+      "ts": "2026-11-29T20:20:19.704378+05:00",
+      "age_min": 17.7,
+      "sources_count": 1
+    },
+    {
+      "hash": "968b015c0848efa68ae908be9188ba42",
+      "title": "Япония и Китай возобновляют переговоры аналитических центров в Шанхае через несколько месяцев после скандала на Тайване",
+      "original_title": "Japan , China resume think tank talks in Shanghai months after Taiwan row",
+      "link": "https://www.moneycontrol.com/world/japan-china-resume-think-tank-talks-in-shanghai-months-after-taiwan-row-article-14091266.html",
+      "source": "GDELT/ASIA_TECH",
+      "score": 4,
+      "score_raw": 4,
+      "weight": 4,
+      "status": "new",
+      "ts": "2026-11-29T20:19:05.636974+05:00",
+      "age_min": 49.1,
       "sources_count": 1
     },
     {
