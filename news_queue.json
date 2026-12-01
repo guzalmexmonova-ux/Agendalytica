@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T10:22:14.680215+05:00",
+  "updated": "2026-12-01T10:37:58.222292+05:00",
   "items": [
     {
       "hash": "1348823c6970d6822c0646c34bf3fb50",
@@ -14,6 +14,37 @@
       "status": "new",
       "ts": "2026-12-01T06:48:39.225846+05:00",
       "age_min": 66.7,
+      "sources_count": 1
+    },
+    {
+      "hash": "68a0bfe752a5f360a453501dd2576d23",
+      "title": "Багаи сравнивает финансовую военную гордость Бессента с Ираном с военно-морской блокадой Гитлера и обвиняет США в",
+      "original_title": "Baghaei likens Bessent Iran financial war pride to Hitler naval blockade , accuses US of",
+      "link": "http://www.batonrougepost.com/news/279476365/baghaei-likens-bessent-iran-financial-war-pride-to-hitler-naval-blockade-accuses-us-of-economic-terrorism",
+      "source": "GDELT/GEOPOLITICS",
+      "score": 8,
+      "score_raw": 10,
+      "weight": 4,
+      "status": "new",
+      "ts": "2026-12-01T10:31:09.013038+05:00",
+      "age_min": 61.2,
+      "also": [
+        "China Leadership Monitor"
+      ],
+      "sources_count": 2
+    },
+    {
+      "hash": "4357cdb46a8d08dddc178cbbc6d59974",
+      "title": "Новейшая российская атомная подводная лодка  Пермь  будет направлена на Дальний Восток : она оснащена гиперзвуковыми ракетами  Циркон",
+      "original_title": "Новейшая российская атомная подводная лодка  Пермь  будет направлена на Дальний Восток : она оснащена гиперзвуковыми ракетами  Циркон",
+      "link": "https://inosmi.ru/20261201/perm-281470522.html",
+      "source": "GDELT/GEOPOLITICS",
+      "score": 6,
+      "score_raw": 10,
+      "weight": 4,
+      "status": "new",
+      "ts": "2026-12-01T10:31:09.009641+05:00",
+      "age_min": 61.2,
       "sources_count": 1
     },
     {
@@ -145,21 +176,6 @@
       "sources_count": 1
     },
     {
-      "hash": "eec2762ad72bcd57e6762bfc794182ba",
-      "title": "Американские военные взорвали еще одно предполагаемое судно, перевозившее наркотики, в результате чего число погибших достигло 250 человек",
-      "original_title": "US military blows up another alleged drug trafficking boat, raising death toll to 250",
-      "rss_summary": "The U.S. military blew up another alleged drug trafficking speedboat in the Caribbean on Monday, raising the total death toll to 250.  The U.S. Southern Command (Southcom) said the go-fast vessel was operating along “established narco-trafficking routes” and intelligence revealed the vessel's “active involvement in narco-trafficking.”  The Monday attack - executed by the Joint Task...",
-      "link": "https://thehill.com/policy/defense/6250040-us-military-destroys-drug-speedboat/",
-      "source": "The Hill",
-      "score": 6,
-      "score_raw": 10,
-      "weight": 4,
-      "status": "new",
-      "ts": "2026-12-01T06:35:11.992125+05:00",
-      "age_min": 36.0,
-      "sources_count": 1
-    },
-    {
       "hash": "913add13267aa7ef081a25bc55e27ee8",
       "title": "Хуанг из Nvidia предстанет перед Конгрессом США, раскритиковавшим шпионский скандал",
       "original_title": "Nvidia’s Huang faces U.S. Congress grilling over spy scandal",
@@ -176,6 +192,50 @@
         "RTL Today"
       ],
       "sources_count": 2
+    },
+    {
+      "hash": "30f7618f9f55adbd6f3ef4d193db5e92",
+      "title": "Демократы взвешивают возможность возврата тарифов Трампа, но сигнализируют, что некоторые останутся",
+      "original_title": "Democrats Weigh Trump Tariff Clawback But Signal Some Will Stay",
+      "rss_summary": "Democrats have bold plans to rein in President Donald Trump’s tariff powers, but any full-scale rollback is far from certain as the party debates ditching some import taxes and preserving others over the long term.",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-01/democrats-weigh-trump-tariff-clawback-but-signal-some-will-stay",
+      "source": "Bloomberg Politics",
+      "score": 5,
+      "score_raw": 8,
+      "weight": 4,
+      "status": "new",
+      "ts": "2026-12-01T10:33:14.701535+05:00",
+      "age_min": 32.2,
+      "sources_count": 1
+    },
+    {
+      "hash": "22ba40297e042417ab89501d70f18260",
+      "title": "Европа приближается к закрытию границы с Россией",
+      "original_title": "Europe Moves Closer to Shutting Its Border With Russia",
+      "rss_summary": "The Friendship Bridge connecting Estonia and Russia over the Narva River closed on Tuesday, a testament to a relationship that never was.",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-01/europe-moves-closer-to-shutting-its-border-with-russia",
+      "source": "Bloomberg Politics",
+      "score": 5,
+      "score_raw": 7,
+      "weight": 4,
+      "status": "new",
+      "ts": "2026-12-01T10:33:14.696443+05:00",
+      "age_min": 18.2,
+      "sources_count": 1
+    },
+    {
+      "hash": "9f099f4c77e81feb3610736bd3fe4e32",
+      "title": "Вооруженный конфликт на Украине : динамика и риски военной эскалации ( Pravda , Словакия )",
+      "original_title": "Вооруженный конфликт на Украине : динамика и риски военной эскалации ( Pravda , Словакия )",
+      "link": "https://inosmi.ru/20261201/ukraina-281471264.html",
+      "source": "GDELT/GEOPOLITICS",
+      "score": 5,
+      "score_raw": 8,
+      "weight": 4,
+      "status": "new",
+      "ts": "2026-12-01T10:31:09.010839+05:00",
+      "age_min": 61.2,
+      "sources_count": 1
     },
     {
       "hash": "347dcb4a2187ac8b9ffe3e940bc71f14",
@@ -703,65 +763,6 @@
       "status": "new",
       "ts": "2026-12-01T09:18:33.977629+05:00",
       "age_min": 6.6,
-      "sources_count": 1
-    },
-    {
-      "hash": "fa87a407b05bd6eb046f9f3882c707b5",
-      "title": "Зеленский предупредил, что Россия готовит новые масштабные удары по Украине",
-      "original_title": "Zelensky warns Russia preparing new large-scale strikes against Ukraine",
-      "rss_summary": "Zelensky warns Russia preparing new large-scale strikes against Ukraine&nbsp;&nbsp;The Kyiv Independent",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUDRYb3NfT2JPMmFTbVkxckIxYTR0eTFaVHJvTEw2a0dvVW5tRzhUTmM4WTNSdE5PU1ZvUWJ2QUhfWFo3U0VNOTdLZnoybHJQbm5LTzZNNDdEcFMtYTBQRnNpXzFQd0J6ZzUxYzV2OXFZQ0ZhMElYeklaS0lyY1pDS0ExQzk0bWxCc0NQazVwaDJMekJpNmhmWUJtOEhaeUZ5TFE?oc=5",
-      "source": "The Kyiv Independent",
-      "score": 4,
-      "score_raw": 6,
-      "weight": 4,
-      "status": "new",
-      "ts": "2026-12-01T09:04:19.768422+05:00",
-      "age_min": 18.4,
-      "sources_count": 1
-    },
-    {
-      "hash": "7bcfb14f4841bd945e54f12cb503bb6f",
-      "title": "Генеральный директор Nvidia избежит проверки со стороны комитета по разведке на слушаниях",
-      "original_title": "Nvidia CEO to Avoid Intelligence Committee Scrutiny in Hearing",
-      "rss_summary": "Nvidia CEO to Avoid Intelligence Committee Scrutiny in Hearing&nbsp;&nbsp;Bloomberg.comTop Democrat angrily claims Republican excluded key committee from Jensen Huang testimony&nbsp;&nbsp;CNNWe have to get answers from Nvidia's Jensen Huang: GOP lawmaker&nbsp;&nbsp;Fox NewsNvidia CEO testimony and shutdown fight highlight busy week for Congress&nbsp;&nbsp;PBSHouse Intel Committee removed from Jensen Huang hearing&nbsp;&nbsp;Politico",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOT1RNVG1UY0JXMTlUYTVKSTRBeXNFME9jS3RNeVFhSUR6cldiaVFHeWhlVnlvSXo5c3c1MkJUUUFCZnMta1FTdEd4MmpBOURfTjdDRG9VYmw0Q1JqcWRzUmN4RmlROFdQYzNHV2t5M0J1TF9RN2pVaVFRX0pLYjZJMERQdUdZZ2hpY1QtVlJyR1FqVlpDUVhZaGRabGVEY1ViNjV0ZWN2YWdnSHYwNjZfSkJxdw?oc=5",
-      "source": "Bloomberg.com",
-      "score": 4,
-      "score_raw": 4,
-      "weight": 4,
-      "status": "new",
-      "ts": "2026-12-01T09:03:24.299163+05:00",
-      "age_min": 100.4,
-      "sources_count": 1
-    },
-    {
-      "hash": "2aca6aac9714486c273fa19747021d54",
-      "title": "Трамп и президент Азербайджана подпишут Хартию стратегического партнёрства в Белом доме",
-      "original_title": "Trump, Azerbaijan’s president to sign strategic partnership charter at White House",
-      "rss_summary": "Trump, Azerbaijan’s president to sign strategic partnership charter at White House&nbsp;&nbsp;Anadolu Ajansı",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPd1JaVmc0dl9lSEVhbHU4NjhVMDlwT0VVWXJkazA1TFJqOFI5amZBbjRlbTVFYzdiTFhySm9GUjk5dUFGd0N1SV85bWFHSGt0YXJNSmdfcjJpM25kRGQ3aFdsQnJUSmdqWldCSmZSb0VYWVpvRTc1TlJudkdHemRObnRCaVRqRFhBMldzNUlIY2RDb3p5YXVVemxQSUdFcXViaXhkSTlVX3VoMnlGQU9XWWg0ZEtrMDIwOU8tMndKeWE?oc=5",
-      "source": "Anadolu Ajansı",
-      "score": 4,
-      "score_raw": 6,
-      "weight": 4,
-      "status": "new",
-      "ts": "2026-12-01T08:34:41.220299+05:00",
-      "age_min": 15.8,
-      "sources_count": 1
-    },
-    {
-      "hash": "99d3866532ec4b32c82cf5e1a1bf2d70",
-      "title": "Кушнер заявил о сближении США и Украины в вопросе безопасности после конфликта",
-      "original_title": "Кушнер заявил о сближении США и Украины в вопросе безопасности после конфликта",
-      "link": "https://www.vesti.ru/ns/kushner-zayavil-o-sblizhenii-ssha-i-ukrainy-v-voprose-bezopasnosti-posle-konflikta",
-      "source": "GDELT/GEOPOLITICS",
-      "score": 4,
-      "score_raw": 4,
-      "weight": 4,
-      "status": "new",
-      "ts": "2026-12-01T08:01:25.050126+05:00",
-      "age_min": 31.4,
       "sources_count": 1
     }
   ]
