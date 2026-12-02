@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T11:21:58.633182+05:00",
+  "updated": "2026-12-02T11:39:10.047870+05:00",
   "items": [
     {
       "hash": "ef9369d398a551c532790a14027bba0c",
@@ -158,6 +158,21 @@
       "status": "new",
       "ts": "2026-12-02T08:47:44.226628+05:00",
       "age_min": 13.1,
+      "sources_count": 1
+    },
+    {
+      "hash": "d09479a421e4b4fb2fc10074857931f1",
+      "title": "Всемирный банк понизил прогноз роста экономики Филиппин до 2,5% на 2026 год",
+      "original_title": "World Bank lowers Philippine growth forecast to 2.5% for 2026",
+      "rss_summary": "Fallout from the flood control corruption scandal, soaring energy costs, and an El Niño-stricken agriculture sector are dragging down Philippine economic growth to its lowest point since the pandemic",
+      "link": "https://www.rappler.com/business/economy/world-bank-philippines-economic-update-december-2026-edition/",
+      "source": "Rappler",
+      "score": 5,
+      "score_raw": 10,
+      "weight": 4,
+      "status": "new",
+      "ts": "2026-12-02T11:34:54.871366+05:00",
+      "age_min": 14.2,
       "sources_count": 1
     },
     {
@@ -728,33 +743,18 @@
       "sources_count": 1
     },
     {
-      "hash": "23e318c3d9c2fd012d13aaa781cd60cf",
-      "title": "Декларации времен Второй мировой войны и цель воссоединения Тайваня: как Пекин продвигает свой принцип одного Китая",
-      "original_title": "World War 2 Era Declarations And A Goal To Reunite Taiwan: How Beijing Is Pushing Its One China Principle",
-      "rss_summary": "World War 2 Era Declarations And A Goal To Reunite Taiwan: How Beijing Is Pushing Its One China Principle&nbsp;&nbsp;Free Press Journal",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNTnF5amRKTVN4WEhwSWJWOWpsbjhwb25DUUhzYzQydEl6MjYzem1SZlptREhZSGNQb2xvdzNrQTlDWlRJTmNxa09NVEV0NFd6bHFxelRKUjFmajQwRWxvNUlad3NROFZxb29PZjdhejNBSk5fMm16MGE0RGRrRHhwQ0p0N2RDeTFMT3hrT05RQjJqbGU4NTRYVXg3bHN5VTVFRWRmT21sM0F6UzJEV1NQQjNhdjBQdmRUSGpqU2l2RWN4cFpHcGNwZklsOFpBazNFdHdSZlNVM2ctZ9IB3wFBVV95cUxNdEY1QUw4NjNLM1JjUVRJZExEbUJBeTNDOTZKSHdPU014SHBjSm1HSUUxWklZS0hJTnlzUXRlUVhyVWRIV0NSS3A2R0sxVER0bnJRZmtSUjZoR01SdzNrUFpUSWg2dGZtREYxTFZPZXQzNzJwWFl0MDcyODRhMFlEZEt4NUlGblBweGpHTklINUNSem82T3ZjdDdQYnhVdkJrcnJiTUViMlduN2NDdDZ5YnBzUVBwZjVwR25UX2tKa1dEVTFfV29LdGNsOXJLMkh4V3kwcmU0ZVVQQThoR2dz?oc=5",
-      "source": "Free Press Journal",
+      "hash": "73c846cc5e282d0b96da769ac4cb86e5",
+      "title": "Министерство Великобритании выполнит миллионы платежей, несмотря на кибератаку",
+      "original_title": "UK ministry to make millions of payments despite cyberattack",
+      "rss_summary": "UK ministry to make millions of payments despite cyberattack&nbsp;&nbsp;The Daily Star",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVHdvYk5OS19OZjJqZVlQYTB0Y0ttR2l0SHdDaXJIUVEzMnoxS0VKc0RUQS1xbmFFaVhWUDdEaXJRZ2hlcklpekNzclBwNk0xUmkzZ2x1QVU2eEJPb0RXTlViYkZlazFIYllxSlB4REZkZ1o4X3ZTTFZJUUZsTUV6amVvX1IyYXBzeHhfRnRBbURTQkJxNDFIYkRyNzV4bnNtS2tRQW56LTRZZFpYeUZlOU1n?oc=5",
+      "source": "The Daily Star",
       "score": 5,
-      "score_raw": 8,
+      "score_raw": 7,
       "weight": 3,
       "status": "new",
-      "ts": "2026-12-02T11:17:59.986177+05:00",
-      "age_min": 23.5,
-      "sources_count": 1
-    },
-    {
-      "hash": "b6bf000703127bcddad19da2cf4dd2e1",
-      "title": "Верховный суд пытается разобраться в спорах по поводу конфискации самолета пилота Аляски",
-      "original_title": "Supreme Court wrestles with arguments over seizure of Alaska pilot’s airplane",
-      "rss_summary": "Supreme Court wrestles with arguments over seizure of Alaska pilot’s airplane&nbsp;&nbsp;The Washington Post",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNa1VveGVzVGZYcHM2WF83SmY4RHY3UE5WcnZXbTh1WmhrM1ZKb19mdG9EQjhfRF81MHA3OV8xTDdEcE9VZ2VCc0FXVEFzUHBHWnJfM0JieDZoOEhiYkZTYld0aVFpUkdaamt6dElDQXFlUi1yc2pPbGpQc1FhY2piOXpWQ0J6bzdsSFhSc3NIbmZ6dkxLNmZPRGYzOVNkMjNKX2FXOV9WcWtuWFVGTGIzNDB6NDhiUmZEWktTMFZzUHB0STg?oc=5",
-      "source": "The Washington Post",
-      "score": 5,
-      "score_raw": 5,
-      "weight": 3,
-      "status": "new",
-      "ts": "2026-12-02T11:04:22.288576+05:00",
-      "age_min": 106.6,
+      "ts": "2026-12-02T11:37:31.292783+05:00",
+      "age_min": 25.0,
       "sources_count": 1
     }
   ]
