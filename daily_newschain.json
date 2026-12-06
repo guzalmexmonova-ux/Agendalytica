@@ -2,23 +2,125 @@
  "date": "2026-12-07",
  "window": {
   "from": "2026-12-07T00:00+05:00",
-  "to": "2026-12-07T02:09+05:00"
+  "to": "2026-12-07T02:23+05:00"
  },
- "updated": "2026-12-07T02:09+05:00",
- "count": 201,
+ "updated": "2026-12-07T02:23+05:00",
+ "count": 215,
  "by_region": {
-  "МИР": 32,
-  "США": 32,
-  "ЕВ": 32,
-  "УКР": 4,
-  "БВ": 35,
+  "МИР": 35,
+  "США": 35,
+  "ЕВ": 34,
+  "УКР": 5,
+  "БВ": 36,
   "ЦА": 0,
   "ЮА": 1,
-  "АТР": 40,
+  "АТР": 43,
   "АФР": 9,
-  "РЫН": 16
+  "РЫН": 17
  },
  "items": [
+  {
+   "hash": "00c8faa3630653f7cc024411ab98f754",
+   "published": "2026-12-07T02:15+05:00",
+   "time_tashkent": "02:15",
+   "region": "ЕВ",
+   "type": "ofic",
+   "source": "Anadolu Ajansı",
+   "feed": "GNews/Турция и Кавказ",
+   "paywall": false,
+   "title": "Friendly fire caused US F-16 crash near Strait of Hormuz, preliminary assessment indicates",
+   "summary": "Friendly fire caused US F-16 crash near Strait of Hormuz, preliminary assessment indicates&nbsp;&nbsp;Anadolu Ajansı",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQTHFhcHJ0dzA0MWd2NXVkSE1XTy1TbmdjZklGMDdQTUlzMkp2NjQzWEdVVDFaa2tDVEFFS1NpcVFTRi0zU1BuMUd5Ml93X2xJMHhTbXRBSUlJamZaTXJTVjZVY0FkUk1uLVBlNEVBTUZWRWFjbFZsUTVzWF9zaXh0bnd2NWh6a3MxZER4TGdEa0w0b2pVR3pYVi1KQ3BHSnZ4RUFxcDBxVkhkVzlpZVdVTmZIVDRobDVYb2ZiZjg1SkZvVEN4MFh3WHJGYw?oc=5",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": true
+  },
+  {
+   "hash": "c373e34213979724292d79d406d690d3",
+   "published": "2026-12-07T02:11+05:00",
+   "time_tashkent": "02:11",
+   "region": "АТР",
+   "type": "gos",
+   "source": "Xinhua",
+   "feed": "GNews/Китай: власть и госСМИ",
+   "paywall": false,
+   "title": "Iraq proposes trilateral interior ministers' conference with Iran, Türkiye in Baghdad",
+   "summary": "Iraq proposes trilateral interior ministers' conference with Iran, Türkiye in Baghdad&nbsp;&nbsp;Xinhua",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBZSkRaQV9fVGpXc2hodHB5Y0NlMUZKU2lhVURaa2p4dE5rVTIxSmJtV0RVYVp0Q2hremtTbG5uZDNKbWM3U3VxUVZYMUt0VV9DNzRFMWFRc0VseUhDWUV0QTJBUm81SmVfLXNSTnFTR192S3ZKVi1tNnBlcXk?oc=5",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": false
+  },
+  {
+   "hash": "20ba9882ab22534ee9771bb35b3e4bc9",
+   "published": "2026-12-07T02:07+05:00",
+   "time_tashkent": "02:07",
+   "region": "МИР",
+   "type": "smi",
+   "source": "Reuters",
+   "feed": "Reuters",
+   "paywall": false,
+   "title": "EXCLUSIVE: Carney plans to attend Modi rally in Toronto, sources say",
+   "summary": "EXCLUSIVE: Carney plans to attend Modi rally in Toronto, sources say&nbsp;&nbsp;Reuters",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPY3Z4VlByMkJZbDBIQzBDNURoZW9fY1lxRlJ2QWl1N2dfempmSVQtWFVpbUpGNzlNeW1Lekdwd1dHTDU2eWZwWFZjX051b3haOUpTYm9WdUpBT0thRFJ6SC1LemdubVdUT3k3Qm5iY09HOURQb0FwY3EtWEF0SFlidGVTM01NUGNHZkc2SXJXMEczaTdaa3FMWU1fUndnRXM?oc=5",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": false
+  },
+  {
+   "hash": "3acf020be13941994e0aa42659b9ab62",
+   "published": "2026-12-07T02:04+05:00",
+   "time_tashkent": "02:04",
+   "region": "АТР",
+   "type": "gos",
+   "source": "Xinhua",
+   "feed": "GNews/Китай: власть и госСМИ",
+   "paywall": false,
+   "title": "\"Violating\" oil tanker explodes after hitting mines east of Hormuz Strait -- IRGC",
+   "summary": "\"Violating\" oil tanker explodes after hitting mines east of Hormuz Strait -- IRGC&nbsp;&nbsp;Xinhua",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9uX2o5VHZ5YnRBTENLOE5HaGhERjlzMjNEdmpiV3FQV0JONlcwc2RUWWoyYXVLdDlkUHRHU2FWRU0xOEV2VXg2RFVhdUQ2eE9FZ0ZSdnVsZ3JXNzlBNWJ1TGN5bVFQdGxJY2tvQ04wTlkydVNQM2FNZnprbWM?oc=5",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": false
+  },
+  {
+   "hash": "a86743c3d37054b2ddeeea991a33cbc6",
+   "published": "2026-12-07T02:03+05:00",
+   "time_tashkent": "02:03",
+   "region": "США",
+   "type": "pay",
+   "source": "Bloomberg Politics",
+   "feed": "Bloomberg Politics",
+   "paywall": true,
+   "title": "Mexico Protesters Demand Overhaul of Scandal-Hit Election Body",
+   "summary": "Thousands of protesters marched through Mexico’s major cities on Sunday, demanding an independent electoral authority as opposition groups seek to build momentum ahead of next year’s elections.",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-06/mexico-protesters-demand-overhaul-of-scandal-hit-election-body",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": false
+  },
+  {
+   "hash": "b4d9d8c9a6388fe5edfc6b8535b222b4",
+   "published": "2026-12-07T02:03+05:00",
+   "time_tashkent": "02:03",
+   "region": "УКР",
+   "type": "ofic",
+   "source": "The Kyiv Independent",
+   "feed": "GNews/Украина: власть и СМИ",
+   "paywall": false,
+   "title": "Ukraine now shooting down 80% of Russia's jet-powered drones, Drapatyi says",
+   "summary": "Ukraine now shooting down 80% of Russia's jet-powered drones, Drapatyi says&nbsp;&nbsp;The Kyiv Independent",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMzRZeUIyRGVzQ01zYVJsZDFmWVZzUGpHZzM1N0lvRkRXT29TQTNFeGYweUl2RlpKM3RyMXFxR2RXZFdENnNrQW82OWQyUV9mb2I4RnRsUkh3VkM1UWt4WnUxajZsUFlVV1d5UnBKNTNERmdVMGc3U0t4YkVvR0J4Z2hSRUpMcnVPWVRhVjRGX2JyQ2RreElEcHlOSGp3RGZ2U3Rr?oc=5",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": true
+  },
   {
    "hash": "d8682abb8dde96ba9e249f3eb4c25db9",
    "published": "2026-12-07T02:02+05:00",
@@ -65,6 +167,23 @@
    "title": "From zero koalas to a thriving population - ABC News & Headlines",
    "summary": "From zero koalas to a thriving population&nbsp;&nbsp;ABC News & Headlines – Australian Broadcasting Corporation",
    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTEhMcWJGWjdmZ3hObXZiV2tQUEJ6akgwTGRMb01XWFhRNUl5cUJmeHdyU3hDNXZtdnNTRjFmc25vaWV6dy0weFJwRWV4TFBEODdNTDEzRHFUYmhPUW5lNFowSlM3MWJybklwMS1fejgtNUNrWkF3ZFAyM01kSEoxQVNvTjRlUmYydmhCLU4tQQ?oc=5",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": false
+  },
+  {
+   "hash": "11350929b1cea13e961ce7a46f48559c",
+   "published": "2026-12-07T02:01+05:00",
+   "time_tashkent": "02:01",
+   "region": "АТР",
+   "type": "gos",
+   "source": "Xinhua",
+   "feed": "GNews/Китай: власть и госСМИ",
+   "paywall": false,
+   "title": "Putin urges ruling United Russia to pursue pragmatic course in party development",
+   "summary": "Putin urges ruling United Russia to pursue pragmatic course in party development&nbsp;&nbsp;Xinhua",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1QTTh0ME9uSGREaVZxRnYweUJUeTNJaGdaNEpvTWtlNkJHd2dESkFYTmI1ZThqZ1o3QjRYSHh4SksyNmppbW5WZ0F1cDBFV2cyenZmWHdWaVJxX2x6Q3R4NFhxU2t3QThLOFBncnI5NEpkdHBSR2d4TnlIcV8?oc=5",
    "also": [],
    "also_links": [],
    "sources_count": 1,
@@ -241,6 +360,23 @@
    "confirmed": true
   },
   {
+   "hash": "7da17669714a437c33c4f475849f7923",
+   "published": "2026-12-07T01:50+05:00",
+   "time_tashkent": "01:50",
+   "region": "США",
+   "type": "ofic",
+   "source": "Murphy.Senate.Gov (.gov)",
+   "feed": "GNews/Власть США 2",
+   "paywall": false,
+   "title": "Your bills are going up because of Trump's war.",
+   "summary": "Your bills are going up because of Trump's war.&nbsp;&nbsp;Murphy.Senate.Gov (.gov)",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOSzZEQTRhaDdxX3FZcmxqd01MNUplbF92b1BmbkNGbzVLbllvdGlrZHBuYTlsWTdGaDRCTDRESnRteFozd3Atc1ItR1lla3laN2VOZ2FOS2FILTlkT3BiQVlrMnJ2elRjczVZaC0yRkNnemlFV2N1dlpHSHFOT2xaY2hneEpET28?oc=5",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": true
+  },
+  {
    "hash": "94382a23844c1a5e6acbbade9b846fd1",
    "published": "2026-12-07T01:49+05:00",
    "time_tashkent": "01:49",
@@ -269,23 +405,6 @@
    "title": "Defense Minister and his Saudi counterpart discuss regional security and joint coordination by phone - وكالة الانباء العراقية (واع)",
    "summary": "Defense Minister and his Saudi counterpart discuss regional security and joint coordination by phone&nbsp;&nbsp;وكالة الانباء العراقية (واع)",
    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQS2tTa01vNFpNdWtFajA0UW1YaE1vX2ZJcV9TTC1vbXgzUkF6eTZyM3FFTndXNlVTMGxydTdOeVdyMFpOZXJ2aFBwVzNJNWk2UVNvb21JNGlVX0FvaHowQTl2dkZYNlY1cXZGQUNGMW4xQVhoQ1k2VFVKX2ZPMTlwN1NBWG9QdzlPYVlpSTNEVEZuYWxZbDRRMGZWZm5mcnJTWWdxRDMyVzlGR2JRUmM4OW14ZmM1U2dNVTkybEdLbjJBVjJEZFRsTmtLOVp5X090dGRPOQ?oc=5",
-   "also": [],
-   "also_links": [],
-   "sources_count": 1,
-   "confirmed": false
-  },
-  {
-   "hash": "2090b3aa77907d943b01d9ee810d41d2",
-   "published": "2026-12-07T01:46+05:00",
-   "time_tashkent": "01:46",
-   "region": "МИР",
-   "type": "pay",
-   "source": "Bloomberg",
-   "feed": "GNews/Платные: Bloomberg/WaPo/Economist",
-   "paywall": true,
-   "title": "Finance - Real Estate Markets",
-   "summary": "Finance - Real Estate Markets&nbsp;&nbsp;Bloomberg",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE8xQ1h1ZFVQOVo3U1JqdWxJSWpBYk83cVJxQVhoUEc0Q1Npc0xuWDNIYkZEdHR0dkNIM1FhallHTEhQVmRDbmtnMGt6ekpraWFXel9LUE9wbXVkUjBINFpWSzJnUQ?oc=5",
    "also": [],
    "also_links": [],
    "sources_count": 1,
@@ -337,6 +456,52 @@
    "title": "Gadi Eisenkot set to become Israel's next prime minister: Here's what to know",
    "summary": "Israeli opposition leader Gadi Eisenkot has secured enough support to form a coalition government, paving the way for a Knesset vote that would see him become Israel's 15th prime minister.",
    "link": "https://www.npr.org/2026/12/06/nx-s1-6064107/israel-new-prime-minister-eisenkot",
+   "also": [
+    "SCMP",
+    "Sydney Morning Herald",
+    "The Age",
+    "NPR",
+    "L'Orient Today"
+   ],
+   "also_links": [
+    "https://www.scmp.com/news/world/middle-east/article/3377044/israels-gadi-eisenkot-ex-military-chief-set-unseat-netanyahu",
+    "https://www.smh.com.au/world/israel-set-for-new-government-20261207-p61kac.html?ref=rss&utm_medium=rss&utm_source=rss_world",
+    "https://news.google.com/rss/articles/CBMiigFBVV95cUxNNEhOR1l6RHhFRmh4cTZrZnpwNUFla3phS1dINHc0T2R0QVBUengtRWZqR1cxNUMxY3ZqcGtRcUVWSVQ1Y0c4aXV2XzdhT0l4SFJoaUV1TjBiS1NVSlVURDlxVW81OF9ha3hoZmRIR2tETERyZE5yZzJ0UTd2bWkxTVhLM1FtbGwzNWc?oc=5",
+    "https://news.google.com/rss/articles/CBMihgFBVV95cUxPaEN3bzFlUWRXTVlDeXNTblV3TnJXcFBzNjdUeFdaaHNGTUtnWnRueHUzc1ZFazMtU3FrTWNrcnZleE50anowTU9SR3JmYzdfdFV4S3BjUWdVVE5zV0lzQVE1UFBZeVZsTnFPTHJPZU15bXhBNlk1WUpoOG1zX0k3NjZWVlFIdw?oc=5",
+    "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMDNtNnZTSDhkaXNfVmk2V0YzMzZVR29DQ2JwYUwxMzA5cnluWW5leXVYU1hKTEQ5eVBCOTlyZUt4RVFkX3kyMl9zYWI2aTlwWTlOU2FVYUFzRUdta3FfWGxrc2c0T1RjM2JyU3dHWVFheGJyb1F3RkpSS3RzN2FwSW5yVlhXcW5jM2lNQnB2b1ljS3diS1FLdC1wQmZxbGVjVk1JYmllS0tUYnRYbU5GOXBzMzJKQUFPOXc?oc=5"
+   ],
+   "sources_count": 6,
+   "confirmed": true
+  },
+  {
+   "hash": "2090b3aa77907d943b01d9ee810d41d2",
+   "published": "2026-12-07T01:46+05:00",
+   "time_tashkent": "01:46",
+   "region": "МИР",
+   "type": "pay",
+   "source": "Bloomberg",
+   "feed": "GNews/Платные: Bloomberg/WaPo/Economist",
+   "paywall": true,
+   "title": "Finance - Real Estate Markets",
+   "summary": "Finance - Real Estate Markets&nbsp;&nbsp;Bloomberg",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE8xQ1h1ZFVQOVo3U1JqdWxJSWpBYk83cVJxQVhoUEc0Q1Npc0xuWDNIYkZEdHR0dkNIM1FhallHTEhQVmRDbmtnMGt6ekpraWFXel9LUE9wbXVkUjBINFpWSzJnUQ?oc=5",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": false
+  },
+  {
+   "hash": "38aaa7a73a596ea4a4cffdfbaf771f22",
+   "published": "2026-12-07T01:45+05:00",
+   "time_tashkent": "01:45",
+   "region": "АФР",
+   "type": "smi",
+   "source": "Premium Times Nigeria",
+   "feed": "GNews/Африка: СМИ",
+   "paywall": false,
+   "title": "Who’s stepping down for whom?, By Wole Olaoye",
+   "summary": "Who’s stepping down for whom?, By Wole Olaoye&nbsp;&nbsp;Premium Times Nigeria",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPc1VYWVEtOHhLdmp1Znpma0stQTQwTlhNT3JtYmZncFQ5TElTNlBuaVQ2YVo1WnVRSzJMQ1N1T09xdTVER25fOHFwQ19SUmxhZjdvcWVHV3hjMFdfMTdHS1F0bHNUbnNlaDREbHdNdGpyN3dhTnowRU1wbmM0MGFRTGxVQ2ZsdzVGOUxnaU0xOTloLUtNR0JUSQ?oc=5",
    "also": [],
    "also_links": [],
    "sources_count": 1,
@@ -371,23 +536,6 @@
    "title": "Be a Wai Warrior during El Nino summer",
    "summary": "Be a Wai Warrior during El Nino summer&nbsp;&nbsp;New Plymouth District Council",
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPOVVFdnRyTTk4ZWczNEtjY3FxUGhwQ0dCX1NvSVY3MWpTbHFBTWNsc1V5NzJ5V0h1djJpM0hxR0YwOFNRbXNONnBRb256RW5xckhha0ZJWW9mSl8zVng0ZUZTUlhUbXUwTEpYYTE3UmRJMW1rc2U4TEtRQ2xaUHMzd1dXWFpGbzUwMTRTeDc3dEpNajhmMWc?oc=5",
-   "also": [],
-   "also_links": [],
-   "sources_count": 1,
-   "confirmed": false
-  },
-  {
-   "hash": "38aaa7a73a596ea4a4cffdfbaf771f22",
-   "published": "2026-12-07T01:45+05:00",
-   "time_tashkent": "01:45",
-   "region": "АФР",
-   "type": "smi",
-   "source": "Premium Times Nigeria",
-   "feed": "GNews/Африка: СМИ",
-   "paywall": false,
-   "title": "Who’s stepping down for whom?, By Wole Olaoye",
-   "summary": "Who’s stepping down for whom?, By Wole Olaoye&nbsp;&nbsp;Premium Times Nigeria",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPc1VYWVEtOHhLdmp1Znpma0stQTQwTlhNT3JtYmZncFQ5TElTNlBuaVQ2YVo1WnVRSzJMQ1N1T09xdTVER25fOHFwQ19SUmxhZjdvcWVHV3hjMFdfMTdHS1F0bHNUbnNlaDREbHdNdGpyN3dhTnowRU1wbmM0MGFRTGxVQ2ZsdzVGOUxnaU0xOTloLUtNR0JUSQ?oc=5",
    "also": [],
    "also_links": [],
    "sources_count": 1,
@@ -612,6 +760,23 @@
    "confirmed": false
   },
   {
+   "hash": "6fd3bb20d7cab34b1390625560c4333e",
+   "published": "2026-12-07T01:32+05:00",
+   "time_tashkent": "01:32",
+   "region": "АФР",
+   "type": "smi",
+   "source": "Premium Times Nigeria",
+   "feed": "GNews/Африка: СМИ",
+   "paywall": false,
+   "title": "2027: Real reason we won’t release Peter Obi’s manifesto yet – NDC",
+   "summary": "2027: Real reason we won’t release Peter Obi’s manifesto yet – NDC&nbsp;&nbsp;Premium Times Nigeria",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPQWpKdmt1dXlxQy1Na29VNlVKYVFHWUN4QmZZTGxIaTdjeGVyT3BOY1RlYm0wdkZMS3hBQldxSlhZMzJBeXBFUTVlOU5VZURBal9JbDU1cGNjWGVKdk9JOXlQcmJJOVloSnNiNzhZa1FCQXktSnVIQTdkcHJ6eFd0b1k1dVc4Nm5jZFJWNjUwWUw2c092VENHWUd0UWtrQU83MmVYQkVRcUR0bHI1UU5ncE5HZG5Zdy1OSWc?oc=5",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": false
+  },
+  {
    "hash": "d3f76f12013a17475b64baf9b59eacbd",
    "published": "2026-12-07T01:32+05:00",
    "time_tashkent": "01:32",
@@ -629,17 +794,17 @@
    "confirmed": false
   },
   {
-   "hash": "6fd3bb20d7cab34b1390625560c4333e",
-   "published": "2026-12-07T01:32+05:00",
-   "time_tashkent": "01:32",
+   "hash": "cb289ca92e21d8a91828ffd224f281e6",
+   "published": "2026-12-07T01:30+05:00",
+   "time_tashkent": "01:30",
    "region": "АФР",
    "type": "smi",
    "source": "Premium Times Nigeria",
    "feed": "GNews/Африка: СМИ",
    "paywall": false,
-   "title": "2027: Real reason we won’t release Peter Obi’s manifesto yet – NDC",
-   "summary": "2027: Real reason we won’t release Peter Obi’s manifesto yet – NDC&nbsp;&nbsp;Premium Times Nigeria",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPQWpKdmt1dXlxQy1Na29VNlVKYVFHWUN4QmZZTGxIaTdjeGVyT3BOY1RlYm0wdkZMS3hBQldxSlhZMzJBeXBFUTVlOU5VZURBal9JbDU1cGNjWGVKdk9JOXlQcmJJOVloSnNiNzhZa1FCQXktSnVIQTdkcHJ6eFd0b1k1dVc4Nm5jZFJWNjUwWUw2c092VENHWUd0UWtrQU83MmVYQkVRcUR0bHI1UU5ncE5HZG5Zdy1OSWc?oc=5",
+   "title": "When courts are outlaws and the police protect criminals, By Chidi Anselm Odinkalu",
+   "summary": "When courts are outlaws and the police protect criminals, By Chidi Anselm Odinkalu&nbsp;&nbsp;Premium Times Nigeria",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQMkRSMDBkVE5BS2RxaVliczByZlNfMWFWcnZjdFp0STVSTkR6X2pIdDVTR0xkaVJtOTU0OFBxWE9CLVhFbzVpVkdxQUFUdTVwRWhvbmlKRUUwQV9uWm1mVkwzd1p4WU1zNHNleDlpLVZaYzdPQy1ZX0g1NGQ0MEpVUm44dk1ZRkFpZTNxaUprYTh3RWFKZ0l5VC0xLVM1MmluQk5lbE01eGkzemtUc1gzbWRvLVlNLWVPcUdEWkRHWWlKaGJReG1NZzEyaGY?oc=5",
    "also": [],
    "also_links": [],
    "sources_count": 1,
@@ -714,23 +879,6 @@
    "confirmed": false
   },
   {
-   "hash": "cb289ca92e21d8a91828ffd224f281e6",
-   "published": "2026-12-07T01:30+05:00",
-   "time_tashkent": "01:30",
-   "region": "АФР",
-   "type": "smi",
-   "source": "Premium Times Nigeria",
-   "feed": "GNews/Африка: СМИ",
-   "paywall": false,
-   "title": "When courts are outlaws and the police protect criminals, By Chidi Anselm Odinkalu",
-   "summary": "When courts are outlaws and the police protect criminals, By Chidi Anselm Odinkalu&nbsp;&nbsp;Premium Times Nigeria",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQMkRSMDBkVE5BS2RxaVliczByZlNfMWFWcnZjdFp0STVSTkR6X2pIdDVTR0xkaVJtOTU0OFBxWE9CLVhFbzVpVkdxQUFUdTVwRWhvbmlKRUUwQV9uWm1mVkwzd1p4WU1zNHNleDlpLVZaYzdPQy1ZX0g1NGQ0MEpVUm44dk1ZRkFpZTNxaUprYTh3RWFKZ0l5VC0xLVM1MmluQk5lbE01eGkzemtUc1gzbWRvLVlNLWVPcUdEWkRHWWlKaGJReG1NZzEyaGY?oc=5",
-   "also": [],
-   "also_links": [],
-   "sources_count": 1,
-   "confirmed": false
-  },
-  {
    "hash": "fc8fa0c9519e4368b6b1ba75edf7717b",
    "published": "2026-12-07T01:29+05:00",
    "time_tashkent": "01:29",
@@ -742,6 +890,23 @@
    "title": "Congo-Kinshasa: Deadly Fighting Derails Ebola Response in DR Congo - allAfrica.com",
    "summary": "Congo-Kinshasa: Deadly Fighting Derails Ebola Response in DR Congo&nbsp;&nbsp;allAfrica.com",
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9OMmJIaHkybUlucV9BcFgtRDI3M2VWX3B0eC10T3NtdEFTMzdVV28zdnpOdFU2WnRCcjg1SzlwajdNOG10QkF0bU1UNWE2WDJQdnltWjNkNGdoT3c?oc=5",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": false
+  },
+  {
+   "hash": "c0158b3a1e6c1e9a49338a27d984b506",
+   "published": "2026-12-07T01:27+05:00",
+   "time_tashkent": "01:27",
+   "region": "США",
+   "type": "pay",
+   "source": "The Globe and Mail",
+   "feed": "Globe & Mail",
+   "paywall": true,
+   "title": "Nvidia Is Expected to Miss Its 10-Q Deadline. Here's What Happened the Last Time, in 2006.",
+   "summary": "Nvidia Is Expected to Miss Its 10-Q Deadline. Here's What Happened the Last Time, in 2006.&nbsp;&nbsp;The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxORE50a1F1QUdrMkd6NVZrdzRKXzUzbVRYUVZGQ2p6S2x6Yi1RUTZjUVFNRHY2U2xyYU9FMUhxMlQ5ZDBvRkVqbTg3N2pLaFhzOWVUVHJFaW51dVNfYTdqZC0xUWV1NjR5akNNdEpmd0hONEdWMDBvcVlqNUc5WTIxQTNJZHA5NmNMR3lCbWR0TlJMUnRUZUh3UjdoaU1yaGt5dDFha0tLV0M5dVZuRkJCbnEtYVlwZlVYemZGWDlaMkFpekJMaXQzN0N6MUJKdnB1VDVEcFRNVS1mQ1djVEt5NFdtYXR0Ni00UE4zRWRCNlQxXzNkTjRjanVB?oc=5",
    "also": [],
    "also_links": [],
    "sources_count": 1,
@@ -765,6 +930,23 @@
    "confirmed": false
   },
   {
+   "hash": "4975ed7559dfe835533635d05d4c034c",
+   "published": "2026-12-07T01:25+05:00",
+   "time_tashkent": "01:25",
+   "region": "ЕВ",
+   "type": "pay",
+   "source": "The Telegraph",
+   "feed": "Telegraph",
+   "paywall": true,
+   "title": "Le Pen hails new alliance with Meloni to rescue ‘disoriented’ Europe",
+   "summary": "Le Pen hails new alliance with Meloni to rescue ‘disoriented’ Europe&nbsp;&nbsp;The Telegraph",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSXRsWjhHOHdNZDZhR2V4d0FrMzFmd3ZiTmJSREFDY0RrMjM3MTZ1UzNFcVAwM2o3QXE4anJteXQzVGdzWXJCUzNoM1hCZVRxWnVGckRQQVZlYjh5RnFXWGl3U0JFaG14NzN6aklNZVBkMFJYUTJiOTlWTTR5eW5vUEF1X1RSVTZhRlZfY2dSSUNBNWUtLWowRFZuYjlEOTNkZjdJ?oc=5",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": false
+  },
+  {
    "hash": "95f7215e3d6ffb34eeb122e7c7e2a12c",
    "published": "2026-12-07T01:25+05:00",
    "time_tashkent": "01:25",
@@ -776,10 +958,14 @@
    "title": "Breaking Ukraine’s Will",
    "summary": "Once relatively safe, Kyiv and other big cities are being hammered as stalled Russian forces try to break civilian morale and shatter the country’s economy.",
    "link": "https://www.nytimes.com/2026/12/06/world/ukraine-russia-war-israel.html",
-   "also": [],
-   "also_links": [],
-   "sources_count": 1,
-   "confirmed": false
+   "also": [
+    "The New York Times"
+   ],
+   "also_links": [
+    "https://news.google.com/rss/articles/CBMie0FVX3lxTE4tbEdCX1FMTkVnT1pTQzJwUFc5QjE4MzdjQnpnN0xqQ1FQT2dQamE1OUVhLS1kUzVnekY0eTEyTDZwQWsySnZMMHVTWm5jNUFYTTUxZmpqbjFPYjdWenU2UnVydS1xYU1hX3hfSnJReEtzazRtb0FsbWp1TQ?oc=5"
+   ],
+   "sources_count": 2,
+   "confirmed": true
   },
   {
    "hash": "f9301bb9e2bfd51ceb0dd1980af52138",
@@ -816,6 +1002,23 @@
    "confirmed": false
   },
   {
+   "hash": "f64f9b7c2d80940981c71a6f4414402a",
+   "published": "2026-12-07T01:23+05:00",
+   "time_tashkent": "01:23",
+   "region": "БВ",
+   "type": "ofic",
+   "source": "GNews/Власть Ближнего Востока",
+   "feed": "GNews/Власть Ближнего Востока",
+   "paywall": false,
+   "title": "UAE Consulate in Istanbul-Embassy News - وزارة الخارجية الإماراتية",
+   "summary": "UAE Consulate in Istanbul-Embassy News&nbsp;&nbsp;وزارة الخارجية الإماراتية",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1lQXNLNGJVdFhwTTRfQ1pyZlJHYTFHeENYWVRRckhvVXlMUFFDRDdDallqb0QwRVNWS2lNQnYxNUtELUhucUFSSFk0MXd6Tnk1aE9teFl2ZWY1VU5vTk9VX2luUGxwUTE5c04w?oc=5",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": true
+  },
+  {
    "hash": "f9ba372347a8ccbf20855cd7dc3fac5c",
    "published": "2026-12-07T01:23+05:00",
    "time_tashkent": "01:23",
@@ -850,21 +1053,21 @@
    "confirmed": false
   },
   {
-   "hash": "f64f9b7c2d80940981c71a6f4414402a",
-   "published": "2026-12-07T01:23+05:00",
-   "time_tashkent": "01:23",
-   "region": "БВ",
-   "type": "ofic",
-   "source": "GNews/Власть Ближнего Востока",
-   "feed": "GNews/Власть Ближнего Востока",
+   "hash": "afdc3420da77b5995eb8fdc676c212c0",
+   "published": "2026-12-07T01:22+05:00",
+   "time_tashkent": "01:22",
+   "region": "МИР",
+   "type": "smi",
+   "source": "AFP.com",
+   "feed": "AFP",
    "paywall": false,
-   "title": "UAE Consulate in Istanbul-Embassy News - وزارة الخارجية الإماراتية",
-   "summary": "UAE Consulate in Istanbul-Embassy News&nbsp;&nbsp;وزارة الخارجية الإماراتية",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1lQXNLNGJVdFhwTTRfQ1pyZlJHYTFHeENYWVRRckhvVXlMUFFDRDdDallqb0QwRVNWS2lNQnYxNUtELUhucUFSSFk0MXd6Tnk1aE9teFl2ZWY1VU5vTk9VX2luUGxwUTE5c04w?oc=5",
+   "title": "'He can say I told you so': Moyes impressed by Everton striker Barry",
+   "summary": "'He can say I told you so': Moyes impressed by Everton striker Barry&nbsp;&nbsp;AFP.com",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1hLUV6OFdScE41Q1NLYUd4dnVzNFJaTEZvQ2ZyX1liUDF3cUk4QjRDRDk0WWtCLUU5aTlrYVBXWTlWemF4d3o2RDViNA?oc=5",
    "also": [],
    "also_links": [],
    "sources_count": 1,
-   "confirmed": true
+   "confirmed": false
   },
   {
    "hash": "7746a2f39d4471b99d798c98a97d744b",
@@ -879,12 +1082,14 @@
    "summary": "RBA, US rate decisions, AI jitters keep investors on edge&nbsp;&nbsp;The Daily Telegraph",
    "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPQ1I3aDQ2QjZBV1gtd3FfSmFEOVk0RGNkQks4MmNRN3pLMF9GaFZNR3RQeEZNT0dNYjF5S29vMnEzLW41R21ITm1yQmwySTZpaWFUQm1XQlJqUVE2dTU3TC1McFdnaTJWdjZUcERBbFljMEtyMThScGYyR0l6YkFXMlFTZTRJSVYzTHNYSVVjSzZEQ0YtVkZLQ2ZBUGZtME1NSW5xa09kcEdpcldiTjZKRlhHVXRQVnkwaHJNWEFDaXo4WFN0alRhTlNLbHlZQlVlRV9Yei1Yb3g1SXVOd0JwZE9CcWdRQzZuTzJpbkdGbWZ5Z2V3X29qU053?oc=5",
    "also": [
-    "Adelaide Now"
+    "Adelaide Now",
+    "The Courier Mail"
    ],
    "also_links": [
-    "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNMmVxbGxtTXZMOXhGakpjbk9nSVQyUGYtcVNFVGNTSU1yNHh6dVpLVnMwVTNKOU9aYnJGX0RjRTl1UEdDak1YQ2p1dGFLekdnRlMyTXpfNDVnb00yVjdpZF9GR01YenRPMkZHdml3Ym1XajFNSjRLUXVBbnlsOEtNZFRyRFNRMnJTNEo5T2NjQTRFTHl3dzRjSW43emN3VmtLV0hmY18wMnFpS052VnNybkMyRzg2MDhwemRGd1JVMzVNVVRFQ0RSRS00Wi14cHM5aUk0dVNFbk54MU5hWjBNX3pxLVhJalNQclBObldKU2FzZ3ZJdEE?oc=5"
+    "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNMmVxbGxtTXZMOXhGakpjbk9nSVQyUGYtcVNFVGNTSU1yNHh6dVpLVnMwVTNKOU9aYnJGX0RjRTl1UEdDak1YQ2p1dGFLekdnRlMyTXpfNDVnb00yVjdpZF9GR01YenRPMkZHdml3Ym1XajFNSjRLUXVBbnlsOEtNZFRyRFNRMnJTNEo5T2NjQTRFTHl3dzRjSW43emN3VmtLV0hmY18wMnFpS052VnNybkMyRzg2MDhwemRGd1JVMzVNVVRFQ0RSRS00Wi14cHM5aUk0dVNFbk54MU5hWjBNX3pxLVhJalNQclBObldKU2FzZ3ZJdEE?oc=5",
+    "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPZkNaSVVVeFo4NzdvRlhBQmstVVJObzJZSGoyS25LUUVyZllpMFFkZHplVTZmdEd4bkxOdUlFemJlTU15dVV1eTlqTWxSSTVxaDR5bm1Qbjg1Wlg2RnNLaU5nUDRSdnNjdEl5ek94M3dJdER5b1NnRlpnaWhOV1RxUENxbTYxNkYzSmdnTHM1cnVURjkweU1DMVRJSXFDN3NxcmJ0UVE0eU9XZUtMazRHMXVvM1JiNkdmakF6bnI1MU5ObTYzWlRtN0pvdnd6LVViQmlXTGRLUHJQeDJGNUNmMURFWW1nejdERXFpSFZyVTZVM1JZSnc?oc=5"
    ],
-   "sources_count": 2,
+   "sources_count": 3,
    "confirmed": true
   },
   {
@@ -903,27 +1108,6 @@
    "also_links": [],
    "sources_count": 1,
    "confirmed": false
-  },
-  {
-   "hash": "222f08c06d58b5dca87f0ca5beec590c",
-   "published": "2026-12-07T01:20+05:00",
-   "time_tashkent": "01:20",
-   "region": "МИР",
-   "type": "smi",
-   "source": "Guardian",
-   "feed": "Guardian",
-   "paywall": false,
-   "title": "Gadi Eisenkot faces uphill battle to reset Israel’s damaged relationship with US",
-   "summary": "Likely new Israeli PM will try to distance himself from Netanyahu’s toxic legacy but there is a ‘lot of scepticism’ in WashingtonThe Israeli opposition leader, Gadi Eisenkot, looks likely to have ousted Benjamin Netanyahu, the prime minister who has ",
-   "link": "https://www.theguardian.com/world/2026/dec/06/gadi-eisenkot-uphill-battle-reset-israel-relationship-us",
-   "also": [
-    "L'Orient Today"
-   ],
-   "also_links": [
-    "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMDNtNnZTSDhkaXNfVmk2V0YzMzZVR29DQ2JwYUwxMzA5cnluWW5leXVYU1hKTEQ5eVBCOTlyZUt4RVFkX3kyMl9zYWI2aTlwWTlOU2FVYUFzRUdta3FfWGxrc2c0T1RjM2JyU3dHWVFheGJyb1F3RkpSS3RzN2FwSW5yVlhXcW5jM2lNQnB2b1ljS3diS1FLdC1wQmZxbGVjVk1JYmllS0tUYnRYbU5GOXBzMzJKQUFPOXc?oc=5"
-   ],
-   "sources_count": 2,
-   "confirmed": true
   },
   {
    "hash": "02a9853455a350fc8f9fa229419bbb51",
@@ -958,6 +1142,27 @@
    "also_links": [],
    "sources_count": 1,
    "confirmed": false
+  },
+  {
+   "hash": "222f08c06d58b5dca87f0ca5beec590c",
+   "published": "2026-12-07T01:20+05:00",
+   "time_tashkent": "01:20",
+   "region": "МИР",
+   "type": "smi",
+   "source": "Guardian",
+   "feed": "Guardian",
+   "paywall": false,
+   "title": "Gadi Eisenkot faces uphill battle to reset Israel’s damaged relationship with US",
+   "summary": "Likely new Israeli PM will try to distance himself from Netanyahu’s toxic legacy but there is a ‘lot of scepticism’ in WashingtonThe Israeli opposition leader, Gadi Eisenkot, looks likely to have ousted Benjamin Netanyahu, the prime minister who has ",
+   "link": "https://www.theguardian.com/world/2026/dec/06/gadi-eisenkot-uphill-battle-reset-israel-relationship-us",
+   "also": [
+    "L'Orient Today"
+   ],
+   "also_links": [
+    "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMDNtNnZTSDhkaXNfVmk2V0YzMzZVR29DQ2JwYUwxMzA5cnluWW5leXVYU1hKTEQ5eVBCOTlyZUt4RVFkX3kyMl9zYWI2aTlwWTlOU2FVYUFzRUdta3FfWGxrc2c0T1RjM2JyU3dHWVFheGJyb1F3RkpSS3RzN2FwSW5yVlhXcW5jM2lNQnB2b1ljS3diS1FLdC1wQmZxbGVjVk1JYmllS0tUYnRYbU5GOXBzMzJKQUFPOXc?oc=5"
+   ],
+   "sources_count": 2,
+   "confirmed": true
   },
   {
    "hash": "37f566c8307daf3e9f62ab408ec9cb25",
@@ -1011,29 +1216,6 @@
    "confirmed": true
   },
   {
-   "hash": "a0fcd3fb7682edf4ceee6003b5a1d1e4",
-   "published": "2026-12-07T01:15+05:00",
-   "time_tashkent": "01:15",
-   "region": "АТР",
-   "type": "smi",
-   "source": "CNA",
-   "feed": "CNA",
-   "paywall": false,
-   "title": "Diallo vows to restore trust and transparency in FIFA presidential bid",
-   "summary": "",
-   "link": "https://www.channelnewsasia.com/sport/diallo-vows-restore-trust-and-transparency-in-fifa-presidential-bid-6608191",
-   "also": [
-    "Reuters",
-    "The Straits Times"
-   ],
-   "also_links": [
-    "https://news.google.com/rss/articles/CBMirwFBVV95cUxNTzhBRWYtSnBfSGI1Y0RLaVphai1sR0gwSk9Vb0N2dHc5cjh5NlF2c2VJeWdCT2szYS10aUljQ2NXaDlBZHROb2c1MkZmNEN4SC1kWkxGTlJZdWdUa0lYc045U2FMbFZtdUxwSURWSm5UQlJOWnpnQ3FnaF9GeDkxMFROR3RfTnc1eG1FaHpSSUpRdC1HT2Y3NXcxVEtBWVBoMDUzdVRFXzNTcndZdGFr?oc=5",
-    "https://news.google.com/rss/articles/CBMitAFBVV95cUxQYVphNGxKOG5haEo5MDNZY093dDZBTmRsMjlpelUwM29IdUJyUXg3dmo1c0pMWjV1aExoYWlzdVZsTTJETnJRS1NUWlc5UzJWOWl4a2VxVDdoWklIeE1aZ0l5WGREbWhwRVhPcjFfVVZwUTRuUHRHT2ZWUzZjOEwyRVNaNTIzZ202dzVfX3ZPWDR2azFQYWhnUDluUk1GZUszZmZlTGItRjh2TGdvWUFFVnZkUWk?oc=5"
-   ],
-   "sources_count": 3,
-   "confirmed": true
-  },
-  {
    "hash": "f0830671ed8d5874ba7da395dd8dd78c",
    "published": "2026-12-07T01:15+05:00",
    "time_tashkent": "01:15",
@@ -1055,24 +1237,26 @@
    "confirmed": true
   },
   {
-   "hash": "344301ab614458bcd2690d7ae4202eb1",
-   "published": "2026-12-07T01:13+05:00",
-   "time_tashkent": "01:13",
+   "hash": "a0fcd3fb7682edf4ceee6003b5a1d1e4",
+   "published": "2026-12-07T01:15+05:00",
+   "time_tashkent": "01:15",
    "region": "АТР",
    "type": "smi",
-   "source": "ABC AU Politics",
-   "feed": "ABC AU Politics",
+   "source": "CNA",
+   "feed": "CNA",
    "paywall": false,
-   "title": "Hamas armed wing leader killed in Israeli strike on Gaza",
-   "summary": "Palestinian officials say six people including two children are dead after the strike on a Gaza City apartment building, where Israel's military says Nafez Sbeih was located.",
-   "link": "https://www.abc.net.au/news/2026-12-07/israeli-military-kills-hamas-senior-leader-nafez-sbeih/107468408",
+   "title": "Diallo vows to restore trust and transparency in FIFA presidential bid",
+   "summary": "",
+   "link": "https://www.channelnewsasia.com/sport/diallo-vows-restore-trust-and-transparency-in-fifa-presidential-bid-6608191",
    "also": [
-    "Australian Broadcasting Corporation"
+    "Reuters",
+    "The Straits Times"
    ],
    "also_links": [
-    "https://news.google.com/rss/articles/CBMikwFBVV95cUxONzBVSXlFelQ1RFowcDlUY092Q1MzZWUyYUdSTVF3TUQ4NlNrT2lOZXBxY0hUdzludU1TZXJqRnN3dVNRTktIRTJtb21hT1VBZ2syU21MZXNKbXhnakFMRDNDZXFKLU85SzVRaFNPb2F4bkJXMGFHcEZ3cW81LWNZMzB6Ul81REFUZ1NuQ0tnQnhHSUk?oc=5"
+    "https://news.google.com/rss/articles/CBMirwFBVV95cUxNTzhBRWYtSnBfSGI1Y0RLaVphai1sR0gwSk9Vb0N2dHc5cjh5NlF2c2VJeWdCT2szYS10aUljQ2NXaDlBZHROb2c1MkZmNEN4SC1kWkxGTlJZdWdUa0lYc045U2FMbFZtdUxwSURWSm5UQlJOWnpnQ3FnaF9GeDkxMFROR3RfTnc1eG1FaHpSSUpRdC1HT2Y3NXcxVEtBWVBoMDUzdVRFXzNTcndZdGFr?oc=5",
+    "https://news.google.com/rss/articles/CBMitAFBVV95cUxQYVphNGxKOG5haEo5MDNZY093dDZBTmRsMjlpelUwM29IdUJyUXg3dmo1c0pMWjV1aExoYWlzdVZsTTJETnJRS1NUWlc5UzJWOWl4a2VxVDdoWklIeE1aZ0l5WGREbWhwRVhPcjFfVVZwUTRuUHRHT2ZWUzZjOEwyRVNaNTIzZ202dzVfX3ZPWDR2azFQYWhnUDluUk1GZUszZmZlTGItRjh2TGdvWUFFVnZkUWk?oc=5"
    ],
-   "sources_count": 2,
+   "sources_count": 3,
    "confirmed": true
   },
   {
@@ -1131,6 +1315,27 @@
    "confirmed": false
   },
   {
+   "hash": "344301ab614458bcd2690d7ae4202eb1",
+   "published": "2026-12-07T01:13+05:00",
+   "time_tashkent": "01:13",
+   "region": "АТР",
+   "type": "smi",
+   "source": "ABC AU Politics",
+   "feed": "ABC AU Politics",
+   "paywall": false,
+   "title": "Hamas armed wing leader killed in Israeli strike on Gaza",
+   "summary": "Palestinian officials say six people including two children are dead after the strike on a Gaza City apartment building, where Israel's military says Nafez Sbeih was located.",
+   "link": "https://www.abc.net.au/news/2026-12-07/israeli-military-kills-hamas-senior-leader-nafez-sbeih/107468408",
+   "also": [
+    "Australian Broadcasting Corporation"
+   ],
+   "also_links": [
+    "https://news.google.com/rss/articles/CBMikwFBVV95cUxONzBVSXlFelQ1RFowcDlUY092Q1MzZWUyYUdSTVF3TUQ4NlNrT2lOZXBxY0hUdzludU1TZXJqRnN3dVNRTktIRTJtb21hT1VBZ2syU21MZXNKbXhnakFMRDNDZXFKLU85SzVRaFNPb2F4bkJXMGFHcEZ3cW81LWNZMzB6Ul81REFUZ1NuQ0tnQnhHSUk?oc=5"
+   ],
+   "sources_count": 2,
+   "confirmed": true
+  },
+  {
    "hash": "fd12d868e6fa9935b362adb7e9b6f049",
    "published": "2026-12-07T01:12+05:00",
    "time_tashkent": "01:12",
@@ -1148,23 +1353,6 @@
    "confirmed": false
   },
   {
-   "hash": "c67bdcb17354cbf0b1e5c094bf9dbd74",
-   "published": "2026-12-07T01:11+05:00",
-   "time_tashkent": "01:11",
-   "region": "РЫН",
-   "type": "smi",
-   "source": "Pluang",
-   "feed": "GNews/CentralBanks",
-   "paywall": false,
-   "title": "Markets end mixed as investors look to the Fed decision, inflation data and Broadcom’s AI outlook this week.",
-   "summary": "Markets end mixed as investors look to the Fed decision, inflation data and Broadcom’s AI outlook this week.&nbsp;&nbsp;Pluang",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRWlSeUpWNF94aWVTeVcwYmlYeGJ6aFluR1ZUaGpReGhoRjBlTGoxTURBcGxNblp2RmZJbkp5eTJZYk1TMGtmLTY4STFyN1VTQy1wZHY4d1pyaS1HYy14OVNHcW5XRmMtMEhEX3lOeGNHOU8xZXZyQkhpMzA5V3hOcG04Tzk2b0ZDSGp5U2lmd2t0dw?oc=5",
-   "also": [],
-   "also_links": [],
-   "sources_count": 1,
-   "confirmed": false
-  },
-  {
    "hash": "8bb7ab448e40639a58f0cd7add76d8d6",
    "published": "2026-12-07T01:11+05:00",
    "time_tashkent": "01:11",
@@ -1176,6 +1364,23 @@
    "title": "CIA chief says Russia-Ukraine war could continue into next spring - سانا",
    "summary": "CIA chief says Russia-Ukraine war could continue into next spring&nbsp;&nbsp;سانا",
    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE94M096Q0tjWWVmNDlZd0xMV2Ryb2F2cl9zWE12YmZpSDFBTVU5TXUwb09tNTUyclBKbDJaeUZnaDBwZzdVc1ZZRzhzQm9nM0dfWElv?oc=5",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": false
+  },
+  {
+   "hash": "c67bdcb17354cbf0b1e5c094bf9dbd74",
+   "published": "2026-12-07T01:11+05:00",
+   "time_tashkent": "01:11",
+   "region": "РЫН",
+   "type": "smi",
+   "source": "Pluang",
+   "feed": "GNews/CentralBanks",
+   "paywall": false,
+   "title": "Markets end mixed as investors look to the Fed decision, inflation data and Broadcom’s AI outlook this week.",
+   "summary": "Markets end mixed as investors look to the Fed decision, inflation data and Broadcom’s AI outlook this week.&nbsp;&nbsp;Pluang",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRWlSeUpWNF94aWVTeVcwYmlYeGJ6aFluR1ZUaGpReGhoRjBlTGoxTURBcGxNblp2RmZJbkp5eTJZYk1TMGtmLTY4STFyN1VTQy1wZHY4d1pyaS1HYy14OVNHcW5XRmMtMEhEX3lOeGNHOU8xZXZyQkhpMzA5V3hOcG04Tzk2b0ZDSGp5U2lmd2t0dw?oc=5",
    "also": [],
    "also_links": [],
    "sources_count": 1,
@@ -1486,6 +1691,23 @@
    "confirmed": false
   },
   {
+   "hash": "e3f5dfc040ee7c3b256d5c7299750d55",
+   "published": "2026-12-07T01:00+05:00",
+   "time_tashkent": "01:00",
+   "region": "США",
+   "type": "ofic",
+   "source": "Breitbart",
+   "feed": "GNews/TruthSocial",
+   "paywall": false,
+   "title": "Trump Remembers Navy Servicemembers Killed in Pensacola Shooting",
+   "summary": "Trump Remembers Navy Servicemembers Killed in Pensacola Shooting&nbsp;&nbsp;Breitbart",
+   "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNMkgxT0pNREVTNlp4TXVIdExvMlM2cnNrd2xUekJ5dlFBZ0lISlhmczhDVm01YW1STTlSZlpmMjlmMnhxUEZ4YUZaMWNUYW9OSTFGTzQxQ1dFSnZnQVVsZkc0SWtIOWo2TENuLWFLQ2d5aTdmeEhIaUVMbW0tTzRZLW1KRXdVNEhQNkFUWXA2c2hTV3BKdEV3Q0h4SUZBTER1OHpDc0VOcl9IY25oNHVnQ3BITWphUzc1WHQwOUZaR28yVGhyWTh0OHh2WC1UYkVRSnJkeWlFalM5emRtZlBIcXNtZGk4ZHMtdFQzR29ZTWlPVFRDTHZVdUJhVVNXZ1oxck9lN1RXUnNsQlJaWEhrMg?oc=5",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": true
+  },
+  {
    "hash": "db73f3d51e6db021e6211a3d2893c16c",
    "published": "2026-12-07T01:00+05:00",
    "time_tashkent": "01:00",
@@ -1571,21 +1793,44 @@
    "confirmed": false
   },
   {
-   "hash": "e3f5dfc040ee7c3b256d5c7299750d55",
-   "published": "2026-12-07T01:00+05:00",
-   "time_tashkent": "01:00",
-   "region": "США",
-   "type": "ofic",
-   "source": "Breitbart",
-   "feed": "GNews/TruthSocial",
+   "hash": "44c429739b5b59f61fb78a76936bde2a",
+   "published": "2026-12-07T00:58+05:00",
+   "time_tashkent": "00:58",
+   "region": "БВ",
+   "type": "smi",
+   "source": "The Times of Israel",
+   "feed": "GNews/СМИ Ближнего Востока",
    "paywall": false,
-   "title": "Trump Remembers Navy Servicemembers Killed in Pensacola Shooting",
-   "summary": "Trump Remembers Navy Servicemembers Killed in Pensacola Shooting&nbsp;&nbsp;Breitbart",
-   "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNMkgxT0pNREVTNlp4TXVIdExvMlM2cnNrd2xUekJ5dlFBZ0lISlhmczhDVm01YW1STTlSZlpmMjlmMnhxUEZ4YUZaMWNUYW9OSTFGTzQxQ1dFSnZnQVVsZkc0SWtIOWo2TENuLWFLQ2d5aTdmeEhIaUVMbW0tTzRZLW1KRXdVNEhQNkFUWXA2c2hTV3BKdEV3Q0h4SUZBTER1OHpDc0VOcl9IY25oNHVnQ3BITWphUzc1WHQwOUZaR28yVGhyWTh0OHh2WC1UYkVRSnJkeWlFalM5emRtZlBIcXNtZGk4ZHMtdFQzR29ZTWlPVFRDTHZVdUJhVVNXZ1oxck9lN1RXUnNsQlJaWEhrMg?oc=5",
+   "title": "Eisenkot draws allies' support and right-wing condemnations after announcing he can form government",
+   "summary": "Eisenkot draws allies' support and right-wing condemnations after announcing he can form government&nbsp;&nbsp;The Times of Israel",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQWVRqbHlEV2N4VHhrSGVnb042aTJQUHF2TTBNTm90ZmxnbVU5U2pBMkEzdG5tM2puMURveDVzU0VWamtKYzRnRHpCanJadkRsVVBjX0ZJeWJQc2gxZFVJbGFTTEd1S21UM0VjZUk1RjlhVWR3SUc3RFVuN0tvNFljRmRoN1lPU3NCdzgxNnJSYk5JclAtX3oyWmItUG5FMVFxWEZrbF9lVWFUY095VnM5MklxRThVZDRHSWZfWHNjc2R2TVJSemNYVmxpVWFOR0s3VE1OZVNONjRiaHVS?oc=5",
+   "also": [
+    "ABC AU Politics",
+    "Times of Malta"
+   ],
+   "also_links": [
+    "https://www.abc.net.au/news/2026-12-07/gadi-eisenkot-says-he-can-form-israeli-government/107467730",
+    "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNDNzcDlKSUhodFVPc1Zhc3k2TXlzd21oMUtxb2NfOHBKNE1nTkNvanVsYk9FUmFnVmQ5YmRnOVBPMWhTWmZ1N1BvOGN0aDdPSVRRcXFUa1U1ODFaR1ljdGg4X1FVU1RabG4yZ1NIMXZzMnNzcHZnUExUYlRycjRnLXpvb1NWZnpQMmxiczVnWGZSdlNnbVRhRWdn?oc=5"
+   ],
+   "sources_count": 3,
+   "confirmed": true
+  },
+  {
+   "hash": "a82507d0cbdd633e9767b08b09da7d42",
+   "published": "2026-12-07T00:58+05:00",
+   "time_tashkent": "00:58",
+   "region": "США",
+   "type": "pay",
+   "source": "WSJ",
+   "feed": "WSJ",
+   "paywall": true,
+   "title": "Opinion | Germany Reverts to Appeasing Moscow",
+   "summary": "Poland pleads for help in stopping Russian drone attacks, and Berlin only shrugs.",
+   "link": "https://www.wsj.com/opinion/germany-reverts-to-appeasing-moscow-0abe74c8?mod=rss_worldnews",
    "also": [],
    "also_links": [],
    "sources_count": 1,
-   "confirmed": true
+   "confirmed": false
   },
   {
    "hash": "af5548a3aa170edb014dabff4a60016d",
@@ -1616,40 +1861,6 @@
    "title": "Live Updates: Chuck Schumer Vows to Fight Trump, Expand Senate Majority Before Retiring",
    "summary": "Live Updates: Chuck Schumer Vows to Fight Trump, Expand Senate Majority Before Retiring&nbsp;&nbsp;The New York Times",
    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB1dy1pTmpUVmN2S1BPLUJ0NXBzUDVMWUxYOFV3ZXdBaXFCb3E0dEthaG40dlpqbUhLRmR6MEVpOU1SbGJfYXE4c1dMd0R4S3hxejJINnJaYzduNzdSLXUtQ2R0dTQxWFhvMEs2akEwYWtyMHM?oc=5",
-   "also": [],
-   "also_links": [],
-   "sources_count": 1,
-   "confirmed": false
-  },
-  {
-   "hash": "44c429739b5b59f61fb78a76936bde2a",
-   "published": "2026-12-07T00:58+05:00",
-   "time_tashkent": "00:58",
-   "region": "БВ",
-   "type": "smi",
-   "source": "The Times of Israel",
-   "feed": "GNews/СМИ Ближнего Востока",
-   "paywall": false,
-   "title": "Eisenkot draws allies' support and right-wing condemnations after announcing he can form government",
-   "summary": "Eisenkot draws allies' support and right-wing condemnations after announcing he can form government&nbsp;&nbsp;The Times of Israel",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQWVRqbHlEV2N4VHhrSGVnb042aTJQUHF2TTBNTm90ZmxnbVU5U2pBMkEzdG5tM2puMURveDVzU0VWamtKYzRnRHpCanJadkRsVVBjX0ZJeWJQc2gxZFVJbGFTTEd1S21UM0VjZUk1RjlhVWR3SUc3RFVuN0tvNFljRmRoN1lPU3NCdzgxNnJSYk5JclAtX3oyWmItUG5FMVFxWEZrbF9lVWFUY095VnM5MklxRThVZDRHSWZfWHNjc2R2TVJSemNYVmxpVWFOR0s3VE1OZVNONjRiaHVS?oc=5",
-   "also": [],
-   "also_links": [],
-   "sources_count": 1,
-   "confirmed": false
-  },
-  {
-   "hash": "a82507d0cbdd633e9767b08b09da7d42",
-   "published": "2026-12-07T00:58+05:00",
-   "time_tashkent": "00:58",
-   "region": "США",
-   "type": "pay",
-   "source": "WSJ",
-   "feed": "WSJ",
-   "paywall": true,
-   "title": "Opinion | Germany Reverts to Appeasing Moscow",
-   "summary": "Poland pleads for help in stopping Russian drone attacks, and Berlin only shrugs.",
-   "link": "https://www.wsj.com/opinion/germany-reverts-to-appeasing-moscow-0abe74c8?mod=rss_worldnews",
    "also": [],
    "also_links": [],
    "sources_count": 1,
@@ -1702,17 +1913,17 @@
    "confirmed": true
   },
   {
-   "hash": "c9054c200083e81c0ee099cbcd357287",
-   "published": "2026-12-07T00:52+05:00",
-   "time_tashkent": "00:52",
-   "region": "АТР",
+   "hash": "61a165274a74d263841d09ca5729397b",
+   "published": "2026-12-07T00:55+05:00",
+   "time_tashkent": "00:55",
+   "region": "БВ",
    "type": "smi",
-   "source": "SBS",
-   "feed": "GNews/Австралия: СМИ",
+   "source": "GNews/Залив: СМИ и агентства",
+   "feed": "GNews/Залив: СМИ и агентства",
    "paywall": false,
-   "title": "EXTENDED BULLETIN: 15,000 attend Bondi attack commemorations | Morning News Bulletin 7 Dec 2026",
-   "summary": "EXTENDED BULLETIN: 15,000 attend Bondi attack commemorations | Morning News Bulletin 7 Dec 2026&nbsp;&nbsp;SBS",
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxObnhGbnFhb1VhU01SM1MxZjV1enh4OEN1M05KVGpJcVVKd0V6SV8xQUw4Q2lDbWxYQjhDdS0yVGw0TlR4LVUwVjRWZzNDcXJUM3dFSDZEUVltNnlzT2p3YlNJU1Z6NEZIX1JSR1JNZk1lTTlEenFjdTQxczhaWjNUaDZrS0lJNjlTX2JhLUZ0V0lDa184SXJyR2lBYzUteUVsa1dnbmtybVUwZVhfOGtxMEFtbHUxdVZXWElxdldNS1lVVktRbWFzNld3d3dSMUR6QXVHODlmMnRXdkdlbFRCQ3BEVjBvZw?oc=5",
+   "title": "Bahrain assumes presidency of Federation of Arab Scientific Research Councils - وكالة أنباء البحرين",
+   "summary": "Bahrain assumes presidency of Federation of Arab Scientific Research Councils&nbsp;&nbsp;وكالة أنباء البحرين",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNeU1YdVpvZml0TXNKWTdlV0FWdC1BZ0pQQ0IzOEpnTXZxQ1BETXlEWjFYM1hLTFZVV2NXdEl3MUsxRUF2eVZ6S19RMzVjUVlWQTJlQTFMU0ZaNGhaRC1OdGxObGZhUHlxNFhFSW5uc2JjaTgwbWlUazJNM19yUHVvcHo4VEJRek85dnpiUnNVZE92NVpBNUMxOTVpbTE0ZlBEZGtJbjJwNXFMdkM2OU96WUhFVldCeDVPSFN5UWNWSm0zXzI0U3JEcVA3SFNTUEdHcGR0ZjR2SGZnOE82WjNF?oc=5",
    "also": [],
    "also_links": [],
    "sources_count": 1,
@@ -1738,6 +1949,23 @@
    ],
    "sources_count": 2,
    "confirmed": true
+  },
+  {
+   "hash": "c9054c200083e81c0ee099cbcd357287",
+   "published": "2026-12-07T00:52+05:00",
+   "time_tashkent": "00:52",
+   "region": "АТР",
+   "type": "smi",
+   "source": "SBS",
+   "feed": "GNews/Австралия: СМИ",
+   "paywall": false,
+   "title": "EXTENDED BULLETIN: 15,000 attend Bondi attack commemorations | Morning News Bulletin 7 Dec 2026",
+   "summary": "EXTENDED BULLETIN: 15,000 attend Bondi attack commemorations | Morning News Bulletin 7 Dec 2026&nbsp;&nbsp;SBS",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxObnhGbnFhb1VhU01SM1MxZjV1enh4OEN1M05KVGpJcVVKd0V6SV8xQUw4Q2lDbWxYQjhDdS0yVGw0TlR4LVUwVjRWZzNDcXJUM3dFSDZEUVltNnlzT2p3YlNJU1Z6NEZIX1JSR1JNZk1lTTlEenFjdTQxczhaWjNUaDZrS0lJNjlTX2JhLUZ0V0lDa184SXJyR2lBYzUteUVsa1dnbmtybVUwZVhfOGtxMEFtbHUxdVZXWElxdldNS1lVVktRbWFzNld3d3dSMUR6QXVHODlmMnRXdkdlbFRCQ3BEVjBvZw?oc=5",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": false
   },
   {
    "hash": "dad22a8b14174dde2449a5b4f1ffdefe",
@@ -1930,12 +2158,14 @@
    "summary": "Co-hosts England and fellow contenders learn Euro 2028 qualifying path&nbsp;&nbsp;RTL Today",
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPS0s0TWFSNmRDeFpQeVMzeGJsTFVWMTBtb2FLal9QeE1Vb1BQd2JqTmJ5ZFZUSWU5dDN1UF9zTDhxUENaM2VOSnZTZ1V2VGR3OGh1T0gwdjNlWjd3N0VEVU5hTDhDZVFyWmFxeWc2VlZwdWdwV1VRUm9vWXNabkFCQVQ1V2xUMVdGUEJ2eUVEMGYwUmdZaDhtRVV5TzZxbkZRTHVqRkhRQmRCZU9lZXNLTjBmR09jQVhqYmxGTnNn?oc=5",
    "also": [
-    "SportsDesk"
+    "SportsDesk",
+    "BBC"
    ],
    "also_links": [
-    "https://news.google.com/rss/articles/CBMiswFBVV95cUxQSlJXd0xUTDROcFcwUUp4Z1Q4NUwzSkZ6Wnc5X3dGZFFEZmRQM2R4WTVlWjlQTGV4MDhtRTd1TTJJVWRRNEY2bExaRXdjazdlcE11RFF4dDVYN1BGY2YxaXB0SkJTYTlCTmhYcVdiZExjWVhISUZ3NVlkc1ppRkhUNXA4enAzaVlaTjlNUkp1LUppNzlhdnhTbVBST25KckxYNTV6SkRLeElnSlNWZkV0NDhvYw?oc=5"
+    "https://news.google.com/rss/articles/CBMiswFBVV95cUxQSlJXd0xUTDROcFcwUUp4Z1Q4NUwzSkZ6Wnc5X3dGZFFEZmRQM2R4WTVlWjlQTGV4MDhtRTd1TTJJVWRRNEY2bExaRXdjazdlcE11RFF4dDVYN1BGY2YxaXB0SkJTYTlCTmhYcVdiZExjWVhISUZ3NVlkc1ppRkhUNXA4enAzaVlaTjlNUkp1LUppNzlhdnhTbVBST25KckxYNTV6SkRLeElnSlNWZkV0NDhvYw?oc=5",
+    "https://news.google.com/rss/articles/CBMiaEFVX3lxTE40Y2FBcTZqUndQekttMk1vTHlCNjQyS0cyYjV2OTNUelFwRl9yZjdnME84U3pkcHA3R0pNMUN4UElFaFpoU055U2JHdndPVFkzbkNPaFRTQTRWVExGU1VuZWMxSi16bldI?oc=5"
    ],
-   "sources_count": 2,
+   "sources_count": 3,
    "confirmed": true
   },
   {
@@ -1950,23 +2180,6 @@
    "title": "KSrelief Provides Safe Drinking Water to Displaced Families in Yemen - وكالة الأنباء السعودية",
    "summary": "KSrelief Provides Safe Drinking Water to Displaced Families in Yemen&nbsp;&nbsp;وكالة الأنباء السعودية",
    "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE92Y1o1c2JjZzh6dWI4cUN0NGxzNkwwTjVfdHVPVDF0QnI4MWpJSDVKN3ZKNTdHUzZmSk1KR2x3bkJLZkJ0bTFfZkRR?oc=5",
-   "also": [],
-   "also_links": [],
-   "sources_count": 1,
-   "confirmed": false
-  },
-  {
-   "hash": "8f10f5f6f7530857f30215c4c5f11cac",
-   "published": "2026-12-07T00:42+05:00",
-   "time_tashkent": "00:42",
-   "region": "АТР",
-   "type": "smi",
-   "source": "Australian Broadcasting Corporation",
-   "feed": "GNews/Австралия: СМИ",
-   "paywall": false,
-   "title": "Piastri has his smile and confidence back, just in time to fire in 2027 - ABC News & Headlines",
-   "summary": "Piastri has his smile and confidence back, just in time to fire in 2027&nbsp;&nbsp;ABC News & Headlines – Australian Broadcasting Corporation",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOY3ZGb3ZGV1dFWERpYk95M2ltcnotbkxiYVB2dDdwdGtCLXh6bG9URTFtd1NuWW1wOGRkTEN4eElBN0JUZEptdHNWTWdiYU1zek5Ha3MzMXVjdkxjLWFKNUQ5NFVwaG1tblF6UkhDLXpUbW5GVkpqMXdhc1NBWlpJT0NhX216WVFEejh1dWMxRTh1WDduOE9KUFplam4?oc=5",
    "also": [],
    "also_links": [],
    "sources_count": 1,
@@ -2001,6 +2214,23 @@
    "title": "5 New York Democrats that could run to succeed Schumer in 2028",
    "summary": "Senate Democratic Leader Chuck Schumer announced Sunday that he will not seek reelection in 2028, opening up a Senate seat he has held for nearly three decades and setting the state for a potentially crowded Democratic primary in New York for his suc",
    "link": "https://thehill.com/homenews/campaign/6262205-ny-democrats-potential-successors/",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": false
+  },
+  {
+   "hash": "8f10f5f6f7530857f30215c4c5f11cac",
+   "published": "2026-12-07T00:42+05:00",
+   "time_tashkent": "00:42",
+   "region": "АТР",
+   "type": "smi",
+   "source": "Australian Broadcasting Corporation",
+   "feed": "GNews/Австралия: СМИ",
+   "paywall": false,
+   "title": "Piastri has his smile and confidence back, just in time to fire in 2027 - ABC News & Headlines",
+   "summary": "Piastri has his smile and confidence back, just in time to fire in 2027&nbsp;&nbsp;ABC News & Headlines – Australian Broadcasting Corporation",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOY3ZGb3ZGV1dFWERpYk95M2ltcnotbkxiYVB2dDdwdGtCLXh6bG9URTFtd1NuWW1wOGRkTEN4eElBN0JUZEptdHNWTWdiYU1zek5Ha3MzMXVjdkxjLWFKNUQ5NFVwaG1tblF6UkhDLXpUbW5GVkpqMXdhc1NBWlpJT0NhX216WVFEejh1dWMxRTh1WDduOE9KUFplam4?oc=5",
    "also": [],
    "also_links": [],
    "sources_count": 1,
@@ -2291,21 +2521,21 @@
    "confirmed": false
   },
   {
-   "hash": "68eab48031a074d5f7cca67dae20e27e",
-   "published": "2026-12-07T00:31+05:00",
-   "time_tashkent": "00:31",
-   "region": "АТР",
-   "type": "gos",
-   "source": "Xinhua",
-   "feed": "GNews/Китай: власть и госСМИ",
+   "hash": "754bca7ba830a702210ac5addcf934aa",
+   "published": "2026-12-07T00:32+05:00",
+   "time_tashkent": "00:32",
+   "region": "МИР",
+   "type": "ofic",
+   "source": "World Health Organization (WHO)",
+   "feed": "GNews/Международные организации",
    "paywall": false,
-   "title": "Iraq seizez 13 kg of narcotics in int'l drug network crackdown",
-   "summary": "Iraq seizez 13 kg of narcotics in int'l drug network crackdown&nbsp;&nbsp;Xinhua",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1aNmdwNG1YX3RRZjY0ZlE3UmdFVGhyYlM1MzVMYVBuWVNZNFlxVkpYNjlDLU1VV3NXVGhXT1BLTUFfQ1l0UVZRbTNvMm1qLU03YjZad0hOamRZSGFNX2NfWE13UmRVdlJPd0VUdFVMMzltYkRmTGxpUlNITk0?oc=5",
+   "title": "NCD Alliance | non-State actors statements",
+   "summary": "NCD Alliance | non-State actors statements&nbsp;&nbsp;World Health Organization (WHO)",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5FR3piOVhOTkdBdl9jTnZmSnBHZ0ItRGFlNEd6d19CUHN4SXlHdEExZWVFbGFiUE1RMzYzUjhoaDBxS2p1WFZvVlppSlpZTjBmM2V2bUxjREcyQ2JoVFBMNnYzY25Icjh6bUJpaXFFaXYtMHZmazRORVZvSXNQZw?oc=5",
    "also": [],
    "also_links": [],
    "sources_count": 1,
-   "confirmed": false
+   "confirmed": true
   },
   {
    "hash": "0b7118783bf2863086b617a48596999f",
@@ -2329,17 +2559,17 @@
    "confirmed": true
   },
   {
-   "hash": "2484db14a87ffad7cd4217004970287e",
-   "published": "2026-12-07T00:30+05:00",
-   "time_tashkent": "00:30",
-   "region": "МИР",
-   "type": "smi",
-   "source": "GNews/World-US",
-   "feed": "GNews/World-US",
+   "hash": "68eab48031a074d5f7cca67dae20e27e",
+   "published": "2026-12-07T00:31+05:00",
+   "time_tashkent": "00:31",
+   "region": "АТР",
+   "type": "gos",
+   "source": "Xinhua",
+   "feed": "GNews/Китай: власть и госСМИ",
    "paywall": false,
-   "title": "Tornado in Siloam Springs causes 'significant' damage | Live updates - 5newsonline.com",
-   "summary": "Tornado in Siloam Springs causes 'significant' damage | Live updates&nbsp;&nbsp;5newsonline.comMultiple tornadoes reported in Arkansas, Louisiana and Mississippi as dangerous storm system pushes across South&nbsp;&nbsp;CBS NewsAerials show tornado de",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQSTBjNmN6MFpLVFN1bWVCbTBzNFc1Nm1uQk1IZ0tQdkdnbnBFRWs0bF9pc1pGM3BoakdqMi1IZ25ha04tbkJTc2xnSmoxZ0FjbWwyOUZodDV1V0l3YU1Lc2QtRmhxQ3pBRVhzRGowMlFORVZmUVBvcWdaeVNabVBrTnB3VXVjZF9NYmZYWUpodTZac0ZFdDhtSGJSV0taNlV2bW5kLUx4b0dMWGl3clhsUHUyLWZaU2p3NU8ydEp2M1d2bi1pb1MzVUdBODlMa19kMFh3?oc=5",
+   "title": "Iraq seizez 13 kg of narcotics in int'l drug network crackdown",
+   "summary": "Iraq seizez 13 kg of narcotics in int'l drug network crackdown&nbsp;&nbsp;Xinhua",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1aNmdwNG1YX3RRZjY0ZlE3UmdFVGhyYlM1MzVMYVBuWVNZNFlxVkpYNjlDLU1VV3NXVGhXT1BLTUFfQ1l0UVZRbTNvMm1qLU03YjZad0hOamRZSGFNX2NfWE13UmRVdlJPd0VUdFVMMzltYkRmTGxpUlNITk0?oc=5",
    "also": [],
    "also_links": [],
    "sources_count": 1,
@@ -2357,27 +2587,14 @@
    "title": "Saudi-led coalition says it intercepted Houthi drone targeting Riyadh region",
    "summary": "Saudi-led coalition says it intercepted Houthi drone targeting Riyadh region&nbsp;&nbsp;Anadolu Ajansı",
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPdEQzNkNNcm1sSU1qc3I1S2VGV1piY2FnYnJYQVRLelQ3a3ktTVQ4OHJybEpEOGp1NDE2czNRY3hmdUJMclZ3bzZjaW9lS3NIM3ktZXdTTU12ejYzTGJBckJicG9nTlFJWXVJcU81RURtOExvTzRsSlVCeHBWRGF6YUJNZzZydy1wX1A3ZUhRcDJ3U2kxUEh2cmRBVTZQZFJuXzNLOVVNRjA2RlBCRmJHSXUwc2RWSVN0OGtENjlR?oc=5",
-   "also": [],
-   "also_links": [],
-   "sources_count": 1,
+   "also": [
+    "Xinhua"
+   ],
+   "also_links": [
+    "https://news.google.com/rss/articles/CBMifEFVX3lxTFBST191T2huVHRYUVBGN0Qwam1wSjJ5WmtHX2J1bGExRVRQdzEya0Y3VEtSX3dHa0xZbkd0MEozWFlNVGtfd1BrRDlydkNTOTFCWjRKbUJtN25oRzRjWFM1U2RIMEZTLThBUHVkWDliYm1QWDladFdnbEo4eDU?oc=5"
+   ],
+   "sources_count": 2,
    "confirmed": true
-  },
-  {
-   "hash": "908d81298d397bc361b65cd95514d734",
-   "published": "2026-12-07T00:30+05:00",
-   "time_tashkent": "00:30",
-   "region": "АТР",
-   "type": "smi",
-   "source": "The Age",
-   "feed": "The Age",
-   "paywall": false,
-   "title": "Australian official ‘lied consistently’ over Manchester City’s ‘sham’ financial dealings",
-   "summary": "Australian official ‘lied consistently’ over Manchester City’s ‘sham’ financial dealings&nbsp;&nbsp;The Age",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNc1hVWU5mbHd4Yk1rMUpmU3dHMW9qcUFWT0tBQTVwNFVYN0ZWLUduUURteHlyZ0RFSGFGQm52TVZYT202TE5saGZpTnE2Q1JhMXdoQU9VLTAxYlVPb1UwaVQyc2x4T2w2X2xIMVBETnpkX01kNGtXUVhFTUhaZXNSUFUySHB3QTlrdlJ6cHZ6TlJTNmRlMGR1UTJ0ajJ1Z0dYTHBNVzZGTlR5YnZXVks0TjlTVmtULUdNakNNczQ3c25vTlVuR3NRZXNaMEpyVVhTdmFXMjhnT2lDTlBj?oc=5",
-   "also": [],
-   "also_links": [],
-   "sources_count": 1,
-   "confirmed": false
   },
   {
    "hash": "36c56054e323b03c5a13d6f8fad5799d",
@@ -2397,6 +2614,23 @@
    "confirmed": false
   },
   {
+   "hash": "2484db14a87ffad7cd4217004970287e",
+   "published": "2026-12-07T00:30+05:00",
+   "time_tashkent": "00:30",
+   "region": "МИР",
+   "type": "smi",
+   "source": "GNews/World-US",
+   "feed": "GNews/World-US",
+   "paywall": false,
+   "title": "Tornado in Siloam Springs causes 'significant' damage | Live updates - 5newsonline.com",
+   "summary": "Tornado in Siloam Springs causes 'significant' damage | Live updates&nbsp;&nbsp;5newsonline.comMultiple tornadoes reported in Arkansas, Louisiana and Mississippi as dangerous storm system pushes across South&nbsp;&nbsp;CBS NewsAerials show tornado de",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQSTBjNmN6MFpLVFN1bWVCbTBzNFc1Nm1uQk1IZ0tQdkdnbnBFRWs0bF9pc1pGM3BoakdqMi1IZ25ha04tbkJTc2xnSmoxZ0FjbWwyOUZodDV1V0l3YU1Lc2QtRmhxQ3pBRVhzRGowMlFORVZmUVBvcWdaeVNabVBrTnB3VXVjZF9NYmZYWUpodTZac0ZFdDhtSGJSV0taNlV2bW5kLUx4b0dMWGl3clhsUHUyLWZaU2p3NU8ydEp2M1d2bi1pb1MzVUdBODlMa19kMFh3?oc=5",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": false
+  },
+  {
    "hash": "5358a56cc7bd0f128a84bbdbe5b9ca5c",
    "published": "2026-12-07T00:30+05:00",
    "time_tashkent": "00:30",
@@ -2408,6 +2642,23 @@
    "title": "Eight killed in head-on collision in Kilimanjaro",
    "summary": "Eight killed in head-on collision in Kilimanjaro&nbsp;&nbsp;Daily Nation",
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNX0d3S0VYSlFIR25adHozWWwzcThvNGtYZ2ROQnNWczAwSlZ4TDJNQi1YSXVNVlFTb09mX3p6SVl3Z0lBZnNOQ19iS3k2bmFIamQ5UUczc3paTmlnWlhQeFN6VWExcHZXQmFKcHVncFlwZGZzN0wwYnVOYWl0cmNPOEp4dDE2M1VmRnB1clN1ODh0a09aeTRuMk5QZ3RvUQ?oc=5",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": false
+  },
+  {
+   "hash": "908d81298d397bc361b65cd95514d734",
+   "published": "2026-12-07T00:30+05:00",
+   "time_tashkent": "00:30",
+   "region": "АТР",
+   "type": "smi",
+   "source": "The Age",
+   "feed": "The Age",
+   "paywall": false,
+   "title": "Australian official ‘lied consistently’ over Manchester City’s ‘sham’ financial dealings",
+   "summary": "Australian official ‘lied consistently’ over Manchester City’s ‘sham’ financial dealings&nbsp;&nbsp;The Age",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNc1hVWU5mbHd4Yk1rMUpmU3dHMW9qcUFWT0tBQTVwNFVYN0ZWLUduUURteHlyZ0RFSGFGQm52TVZYT202TE5saGZpTnE2Q1JhMXdoQU9VLTAxYlVPb1UwaVQyc2x4T2w2X2xIMVBETnpkX01kNGtXUVhFTUhaZXNSUFUySHB3QTlrdlJ6cHZ6TlJTNmRlMGR1UTJ0ajJ1Z0dYTHBNVzZGTlR5YnZXVks0TjlTVmtULUdNakNNczQ3c25vTlVuR3NRZXNaMEpyVVhTdmFXMjhnT2lDTlBj?oc=5",
    "also": [],
    "also_links": [],
    "sources_count": 1,
@@ -2439,6 +2690,23 @@
    ],
    "sources_count": 5,
    "confirmed": true
+  },
+  {
+   "hash": "61bc561d9e8a6bb28c61fa5066990d3b",
+   "published": "2026-12-07T00:27+05:00",
+   "time_tashkent": "00:27",
+   "region": "БВ",
+   "type": "smi",
+   "source": "The Peninsula Qatar",
+   "feed": "GNews/Залив: СМИ и агентства",
+   "paywall": false,
+   "title": "Mediation central pillar in Qatar's foreign policy: Minister of State at Foreign Ministry",
+   "summary": "Mediation central pillar in Qatar's foreign policy: Minister of State at Foreign Ministry&nbsp;&nbsp;The Peninsula Qatar",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQMmM3aG4yMFZpRFlGN1NETnV4VDFGX2s2LUtDeVZRYnNkSnRWRFp1YTVfaXJ1OFdKbk83bHhFTlFSLUFBaFVXV2p4VVRMZXhRY2lXU2RJU0gzZzhBWkxaSmVBcERWOGh6M1FsdjNEVURqTE5LOXFmLXloREw4aFl2WllWVkQtTWFfYTV6eVRfRE1sU0ZPRkxwU3Y1WkVTbFlaRTRRaWRXbXRxRGFDbU50Yk5palZLZGpIVHNmT3p2c1NGWDBQaGFwUlZjeDdEZnRlZ1E?oc=5",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": false
   },
   {
    "hash": "44ec2fa3f87a0ada68ef872329f1575f",
@@ -2476,40 +2744,6 @@
    "confirmed": true
   },
   {
-   "hash": "61bc561d9e8a6bb28c61fa5066990d3b",
-   "published": "2026-12-07T00:27+05:00",
-   "time_tashkent": "00:27",
-   "region": "БВ",
-   "type": "smi",
-   "source": "The Peninsula Qatar",
-   "feed": "GNews/Залив: СМИ и агентства",
-   "paywall": false,
-   "title": "Mediation central pillar in Qatar's foreign policy: Minister of State at Foreign Ministry",
-   "summary": "Mediation central pillar in Qatar's foreign policy: Minister of State at Foreign Ministry&nbsp;&nbsp;The Peninsula Qatar",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQMmM3aG4yMFZpRFlGN1NETnV4VDFGX2s2LUtDeVZRYnNkSnRWRFp1YTVfaXJ1OFdKbk83bHhFTlFSLUFBaFVXV2p4VVRMZXhRY2lXU2RJU0gzZzhBWkxaSmVBcERWOGh6M1FsdjNEVURqTE5LOXFmLXloREw4aFl2WllWVkQtTWFfYTV6eVRfRE1sU0ZPRkxwU3Y1WkVTbFlaRTRRaWRXbXRxRGFDbU50Yk5palZLZGpIVHNmT3p2c1NGWDBQaGFwUlZjeDdEZnRlZ1E?oc=5",
-   "also": [],
-   "also_links": [],
-   "sources_count": 1,
-   "confirmed": false
-  },
-  {
-   "hash": "585d9574f1ad48b6efb48924981422d8",
-   "published": "2026-12-07T00:26+05:00",
-   "time_tashkent": "00:26",
-   "region": "РЫН",
-   "type": "pay",
-   "source": "Bloomberg",
-   "feed": "Bloomberg",
-   "paywall": true,
-   "title": "Slovenians Reject Plan to Ease Tax Burden on Richest Citizens",
-   "summary": "Slovenians rejected a plan that sought to allow more affluent citizens to pay less in tax and social contributions, dealing a blow to Prime Minister Janez Jansa’s key agenda.",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-06/slovenians-reject-plan-to-ease-tax-burden-on-richest-citizens",
-   "also": [],
-   "also_links": [],
-   "sources_count": 1,
-   "confirmed": false
-  },
-  {
    "hash": "011b10af147d64ec326d594fe31892fd",
    "published": "2026-12-07T00:26+05:00",
    "time_tashkent": "00:26",
@@ -2542,6 +2776,23 @@
    "also_links": [],
    "sources_count": 1,
    "confirmed": true
+  },
+  {
+   "hash": "585d9574f1ad48b6efb48924981422d8",
+   "published": "2026-12-07T00:26+05:00",
+   "time_tashkent": "00:26",
+   "region": "РЫН",
+   "type": "pay",
+   "source": "Bloomberg",
+   "feed": "Bloomberg",
+   "paywall": true,
+   "title": "Slovenians Reject Plan to Ease Tax Burden on Richest Citizens",
+   "summary": "Slovenians rejected a plan that sought to allow more affluent citizens to pay less in tax and social contributions, dealing a blow to Prime Minister Janez Jansa’s key agenda.",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-06/slovenians-reject-plan-to-ease-tax-burden-on-richest-citizens",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": false
   },
   {
    "hash": "915b2526651ef3265f021247f9261b73",
@@ -2601,23 +2852,6 @@
    "confirmed": true
   },
   {
-   "hash": "4a8909f038f7193c1a921ba5404f53d6",
-   "published": "2026-12-07T00:24+05:00",
-   "time_tashkent": "00:24",
-   "region": "МИР",
-   "type": "smi",
-   "source": "AP News",
-   "feed": "AP",
-   "paywall": false,
-   "title": "Republican midterm losses mean new openings and risks for potential 2028 presidential candidates",
-   "summary": "Republican midterm losses mean new openings and risks for potential 2028 presidential candidates&nbsp;&nbsp;AP News",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMTBUdmIzd1lYMllLOFpGU1V1YUZaOEZNSDJIbjhSajlna2JBbHlZSGdITHYtc19IemFPc2Y0TW9KMUNsWkxjWmNsMHVjYTJHaERPUnh0VFpLaUx5WDU0WVpYbkhGMjFTY3E3VG1icEFQSWdtNUlhcEM1ODV6SG05TGtwZXBEZU44QzVSa29LbWhOOF9RQ0ctWUF1cVVxMTZXTUFDSUJlRjcwcW9MSGFmVE5vR3lxUQ?oc=5",
-   "also": [],
-   "also_links": [],
-   "sources_count": 1,
-   "confirmed": false
-  },
-  {
    "hash": "db949d877189b3c623e073ba23e3b8d5",
    "published": "2026-12-07T00:24+05:00",
    "time_tashkent": "00:24",
@@ -2633,6 +2867,23 @@
    "also_links": [],
    "sources_count": 1,
    "confirmed": true
+  },
+  {
+   "hash": "4a8909f038f7193c1a921ba5404f53d6",
+   "published": "2026-12-07T00:24+05:00",
+   "time_tashkent": "00:24",
+   "region": "МИР",
+   "type": "smi",
+   "source": "AP News",
+   "feed": "AP",
+   "paywall": false,
+   "title": "Republican midterm losses mean new openings and risks for potential 2028 presidential candidates",
+   "summary": "Republican midterm losses mean new openings and risks for potential 2028 presidential candidates&nbsp;&nbsp;AP News",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMTBUdmIzd1lYMllLOFpGU1V1YUZaOEZNSDJIbjhSajlna2JBbHlZSGdITHYtc19IemFPc2Y0TW9KMUNsWkxjWmNsMHVjYTJHaERPUnh0VFpLaUx5WDU0WVpYbkhGMjFTY3E3VG1icEFQSWdtNUlhcEM1ODV6SG05TGtwZXBEZU44QzVSa29LbWhOOF9RQ0ctWUF1cVVxMTZXTUFDSUJlRjcwcW9MSGFmVE5vR3lxUQ?oc=5",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": false
   },
   {
    "hash": "6572c1215b5cef1521a3b29bf3ca2f32",
@@ -2761,6 +3012,23 @@
    "confirmed": true
   },
   {
+   "hash": "ca80eccfec937183e17a4e97e936d08a",
+   "published": "2026-12-07T00:21+05:00",
+   "time_tashkent": "00:21",
+   "region": "БВ",
+   "type": "smi",
+   "source": "The Peninsula Qatar",
+   "feed": "GNews/Залив: СМИ и агентства",
+   "paywall": false,
+   "title": "Sindarov survives Gukesh attack in thrilling Game 10 draw, edges closer to World Chess crown",
+   "summary": "Sindarov survives Gukesh attack in thrilling Game 10 draw, edges closer to World Chess crown&nbsp;&nbsp;The Peninsula Qatar",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPckNXcXlFOW0wQmU3UWhzQlNKOU1hZkt1TWxnWVE1clctM3k3amU2M1h3U0VrUjV5NlFBdks1WmFGVnh2RmxsUWUzdVZieFJfNnlRODFxb056RUJPdHkwTG05eXBXS2RqaWVCSDN5S2pIVEsxSVZhajNiM2hkc1I2V3JPOVhlZUdrY1M5OHhTclF3NGFJX3VHQWQyQTZGNWRvOW9ua3BjdkU0ei1kMGxpbTlhV0tnUUc4VnVDREgzZnpkTHc0TE1pd01qZldneXEzMlVUNGczRQ?oc=5",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": false
+  },
+  {
    "hash": "762eb9eb4b339e7df2c5f51104e0619f",
    "published": "2026-12-07T00:21+05:00",
    "time_tashkent": "00:21",
@@ -2799,23 +3067,6 @@
    "confirmed": false
   },
   {
-   "hash": "ca80eccfec937183e17a4e97e936d08a",
-   "published": "2026-12-07T00:21+05:00",
-   "time_tashkent": "00:21",
-   "region": "БВ",
-   "type": "smi",
-   "source": "The Peninsula Qatar",
-   "feed": "GNews/Залив: СМИ и агентства",
-   "paywall": false,
-   "title": "Sindarov survives Gukesh attack in thrilling Game 10 draw, edges closer to World Chess crown",
-   "summary": "Sindarov survives Gukesh attack in thrilling Game 10 draw, edges closer to World Chess crown&nbsp;&nbsp;The Peninsula Qatar",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPckNXcXlFOW0wQmU3UWhzQlNKOU1hZkt1TWxnWVE1clctM3k3amU2M1h3U0VrUjV5NlFBdks1WmFGVnh2RmxsUWUzdVZieFJfNnlRODFxb056RUJPdHkwTG05eXBXS2RqaWVCSDN5S2pIVEsxSVZhajNiM2hkc1I2V3JPOVhlZUdrY1M5OHhTclF3NGFJX3VHQWQyQTZGNWRvOW9ua3BjdkU0ei1kMGxpbTlhV0tnUUc4VnVDREgzZnpkTHc0TE1pd01qZldneXEzMlVUNGczRQ?oc=5",
-   "also": [],
-   "also_links": [],
-   "sources_count": 1,
-   "confirmed": false
-  },
-  {
    "hash": "afc7f365bfb2426beab981ab3ad84572",
    "published": "2026-12-07T00:20+05:00",
    "time_tashkent": "00:20",
@@ -2848,9 +3099,13 @@
    "title": "- Welcome to the United Nations",
    "summary": "&nbsp;&nbsp;Welcome to the United Nations",
    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPU3NMR2taTFIyM25EdVl1WlQtX3BlTk1TWnNVSzJoN3Zmc3M3R0FySTVIdFp3ZWtPMTc0R2RqNWFuMWhmaURjdHoxcnZQNmZDSUQ3dzB0d2pGd3RrbHBkNVRSZmJNTGhHVllzalk4S3VGa1N3THVjTEFhR2QxWGp2VFdsRkJwOVEyV1NUM3dtVWxlLTAzRnNyd2UtTlpvbFJqU3BIS2FDUzhTcVVUczV3VHJCSTl1R0k?oc=5",
-   "also": [],
-   "also_links": [],
-   "sources_count": 1,
+   "also": [
+    "UNDOCS"
+   ],
+   "also_links": [
+    "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1QcnplcnVaOFRmTTlvNzJ4emdHOHJJQ1BTTzRueUJEa1NTT2d6VUtsYVFCWjd2b2lyNGZXeVJYWGN6NjVGY1BEUQ?oc=5"
+   ],
+   "sources_count": 2,
    "confirmed": true
   },
   {
@@ -2888,6 +3143,23 @@
    "confirmed": false
   },
   {
+   "hash": "91d9ed9c09cb5203767051bfd4eecc34",
+   "published": "2026-12-07T00:17+05:00",
+   "time_tashkent": "00:17",
+   "region": "БВ",
+   "type": "smi",
+   "source": "The Times of Israel",
+   "feed": "GNews/СМИ Ближнего Востока",
+   "paywall": false,
+   "title": "The Blogs: Antisemitism: An Ancient Hatred in Modern Disguise",
+   "summary": "The Blogs: Antisemitism: An Ancient Hatred in Modern Disguise&nbsp;&nbsp;The Times of Israel",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQX2ZtM0N0MTFCM2k4dlM1SlA2cjV1a0J2dnRwcUk4SXd1SGEtdGxocXBmQ3c5VnFPNWllUWFRVl8tVnctc2c5aVBWWW5VQWhnODF5dExUNXlralRyZHdkY2tiaUZETFdfUy1FTTNzQVg4TVp4eVdIRExObjFWcDNweGU2bkQ5TDFHblE?oc=5",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": false
+  },
+  {
    "hash": "12cfa2de5aa8bf808f85a3c65515cef5",
    "published": "2026-12-07T00:17+05:00",
    "time_tashkent": "00:17",
@@ -2899,6 +3171,23 @@
    "title": "U.S. Military Is Investigating Friendly Fire in F-16 Downing",
    "summary": "U.S. Military Is Investigating Friendly Fire in F-16 Downing&nbsp;&nbsp;The New York TimesUS military investigating if friendly fire downed F-16 near Iran&nbsp;&nbsp;The HillAir Force Pilot Rescued After F-16 Jet Crashes Into Strait of Hormuz&nbsp;&n",
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNMkRXU3pIUzZEa2QyRXBmWUJneTRUNHJiU214aDdHaFdWNmtzMXRzbVk2WDhaVW1TT2ZSa2FCaWpKR0M0SHJzMXNIWWk3NFRWRnBVS1pKV0ExV3VmTnQ5ekhPSDVwa20wWXhZZFRvUVBQeFp0Zzg0R2hYSmdvYWl5Z2tfc01WOVpLNUd6cTZ2aFRCQnFxQV9aZDJOMA?oc=5",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": false
+  },
+  {
+   "hash": "b610db8be453611259d975f2c5ca093d",
+   "published": "2026-12-07T00:17+05:00",
+   "time_tashkent": "00:17",
+   "region": "АФР",
+   "type": "smi",
+   "source": "GNews/Африка",
+   "feed": "GNews/Африка",
+   "paywall": false,
+   "title": "G20 ATLANTA - African Union",
+   "summary": "G20 ATLANTA&nbsp;&nbsp;African Union",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9EWllQRU91UlFGZHlwZUE3U21wQ2pwUmtrQjVKSWZMVVRUa0xkRlFnZXA3NTRtcmpqOEo0LU1SUllrLWFWZnJEQ1o0NEhNSU1RTUtZZllYdlE3VzdMdFdfaXpLY1BoNTUwckFMYks2T0YxZw?oc=5",
    "also": [],
    "also_links": [],
    "sources_count": 1,
@@ -2945,7 +3234,8 @@
     "CNA",
     "SCMP",
     "AFP.com",
-    "Investing.com"
+    "Investing.com",
+    "The Week"
    ],
    "also_links": [
     "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQMmt1OXZCaDQya2Y0ZUkzOEtEamwxWkY5MXlXVGFpaEhvMzZLSWxtVmFJakktZU84cDBkazhsNlFiZDFLWm1DVXUwaEhoVzdqdzNJLVhIcFpKdjhSdnZGZm1NZy1PakNtVTh4dkxUTHdWOTJuNDdpNTZKQUFHeVNlUVlWQUpobk1ualdDbDhsWF9YOVllOFc2OFRQTUp6THllS0hFZlliY0tLOWhjUktURFRXbUhocjFhRWE0YVJfXzgzeWhWa1AxcXM2dF91eXF0MzdRZk9VLTVlZnFxdDZN?oc=5",
@@ -2955,9 +3245,10 @@
     "https://www.channelnewsasia.com/world/gadi-eisonkot-new-government-unseat-netanyahu-6608166",
     "https://www.scmp.com/news/world/middle-east/article/3377043/israels-eisenkot-announces-new-government-set-unseat-netanyahu",
     "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSFBjQS04MVBwek1rQjRwNENScHBKdmNnWFQ0b1lNV0d2VWhUeHJGdlZCTEJwSF9JSmVpbVJaMkhlUXhfOGdoR3piU1JpODY4YUFmUkJjbWtpT2Q1QjE4eGVfQkpUel9iUWpWWDlJTE9tZnQzY1BFWWdMRmU2Zm54VXZxa2tPSGZDb0s1a0VkM0xhcWpE?oc=5",
-    "https://www.investing.com/news/stock-market-news/israels-eisenkot-faces-deadline-in-bid-to-end-netanyahu-era-5069441"
+    "https://www.investing.com/news/stock-market-news/israels-eisenkot-faces-deadline-in-bid-to-end-netanyahu-era-5069441",
+    "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPT3V6TE1zU0xpQ2ViMTdqblNKeURHOU9TQmFnVkJXQ1VMMVhlTHN4UGVNRkFIRzNGLU5tNHBZZ3RFNDQyOGtlMXdsUXJPWjk2b1RJU2tTblN6Qzl1ajlnOEpwQjZxcGszSHlfcktNZjZ1aFZZNVBnQWRIcmN1T3N2clJZU0hZV2tyenA4UnNVZGFQNmhmcTBVZlFBaG12T2FhTV8wekdQM1ZEVUJQYnN4TVZzZ0pXME5NNGxMeFFKM1ZSbUUzX3NocWY4OVRXRG1mc1NTTHBYNFNMeXd3aVZmUzdDeVliQmc0NnV3X1oxSdIB7wFBVV95cUxPT3V6TE1zU0xpQ2ViMTdqblNKeURHOU9TQmFnVkJXQ1VMMVhlTHN4UGVNRkFIRzNGLU5tNHBZZ3RFNDQyOGtlMXdsUXJPWjk2b1RJU2tTblN6Qzl1ajlnOEpwQjZxcGszSHlfcktNZjZ1aFZZNVBnQWRIcmN1T3N2clJZU0hZV2tyenA4UnNVZGFQNmhmcTBVZlFBaG12T2FhTV8wekdQM1ZEVUJQYnN4TVZzZ0pXME5NNGxMeFFKM1ZSbUUzX3NocWY4OVRXRG1mc1NTTHBYNFNMeXd3aVZmUzdDeVliQmc0NnV3X1oxSQ?oc=5"
    ],
-   "sources_count": 9,
+   "sources_count": 10,
    "confirmed": true
   },
   {
@@ -2982,34 +3273,17 @@
    "confirmed": true
   },
   {
-   "hash": "91d9ed9c09cb5203767051bfd4eecc34",
+   "hash": "6a062ea7a395facc4e5be5d924417a2e",
    "published": "2026-12-07T00:17+05:00",
    "time_tashkent": "00:17",
-   "region": "БВ",
+   "region": "РЫН",
    "type": "smi",
-   "source": "The Times of Israel",
-   "feed": "GNews/СМИ Ближнего Востока",
+   "source": "The Daily Beast",
+   "feed": "GNews/Business-US",
    "paywall": false,
-   "title": "The Blogs: Antisemitism: An Ancient Hatred in Modern Disguise",
-   "summary": "The Blogs: Antisemitism: An Ancient Hatred in Modern Disguise&nbsp;&nbsp;The Times of Israel",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQX2ZtM0N0MTFCM2k4dlM1SlA2cjV1a0J2dnRwcUk4SXd1SGEtdGxocXBmQ3c5VnFPNWllUWFRVl8tVnctc2c5aVBWWW5VQWhnODF5dExUNXlralRyZHdkY2tiaUZETFdfUy1FTTNzQVg4TVp4eVdIRExObjFWcDNweGU2bkQ5TDFHblE?oc=5",
-   "also": [],
-   "also_links": [],
-   "sources_count": 1,
-   "confirmed": false
-  },
-  {
-   "hash": "b610db8be453611259d975f2c5ca093d",
-   "published": "2026-12-07T00:17+05:00",
-   "time_tashkent": "00:17",
-   "region": "АФР",
-   "type": "smi",
-   "source": "GNews/Африка",
-   "feed": "GNews/Африка",
-   "paywall": false,
-   "title": "G20 ATLANTA - African Union",
-   "summary": "G20 ATLANTA&nbsp;&nbsp;African Union",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9EWllQRU91UlFGZHlwZUE3U21wQ2pwUmtrQjVKSWZMVVRUa0xkRlFnZXA3NTRtcmpqOEo0LU1SUllrLWFWZnJEQ1o0NEhNSU1RTUtZZllYdlE3VzdMdFdfaXpLY1BoNTUwckFMYks2T0YxZw?oc=5",
+   "title": "Putin’s Goons Make Shocking Confession About Trump Envoys",
+   "summary": "Putin’s Goons Make Shocking Confession About Trump Envoys&nbsp;&nbsp;The Daily BeastSee more headlines & perspectives on Google News",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSEFOalhCZDdXenZhRHlwTnRTSmtDNnYxLWltSXlTNGd1Q1VqVUxaYVhUYnh5Ym5RMFBBZDVfWkY0TzEzMDlBVG94THdMQTF4RG1vRUEtR2RFejl3azVrbTN6bTE5Mm1qYlVBV2VFLW1vNHBnR0dBNHJqUS04WGxpejBNSUhyZDZwXzdiMS1YTQ?oc=5",
    "also": [],
    "also_links": [],
    "sources_count": 1,
@@ -3096,27 +3370,6 @@
    "confirmed": true
   },
   {
-   "hash": "ecd968a1b0fa5085a5f58ad483587538",
-   "published": "2026-12-07T00:12+05:00",
-   "time_tashkent": "00:12",
-   "region": "МИР",
-   "type": "smi",
-   "source": "Reuters",
-   "feed": "Reuters",
-   "paywall": false,
-   "title": "EU foreign policy chief says Trump's envoy Kushner 'takes in' Russia's narratives",
-   "summary": "EU foreign policy chief says Trump's envoy Kushner 'takes in' Russia's narratives&nbsp;&nbsp;Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPYlVKeTZIdmFXWHhVTGIyMW40T2xiOUwwWFBMZG9sSUNrMnROWUNlQWRGdk9uSnJ5Vm1ZMTNhNy1Ua1lNM0J5eXRxVXJscUlWNWI2czZMeU10Mmc0ZEstSVhoQnBlTEtpb3VGVGVvZHpxZ2gzLTJPYTdmcWVHTEdySVFXanhYUXI0NThvbTZuVGQ1RVgzcFdaZVNuVEc4U0FzYkVubG81MU5mbEhIMFVYTThmVHVmVkZEdHdV?oc=5",
-   "also": [
-    "The Straits Times"
-   ],
-   "also_links": [
-    "https://news.google.com/rss/articles/CBMiygFBVV95cUxOSHZtSTA1cHBCNWtPdy1iUTdxdHVreWtLSjJGWW5za2ZQMmI3QkVEaEZqS1FEQWN2dkFSWlN2MWNjUUthd0hvdmpWRzhKT2lDZlhuaTBEQk0wREhGU1RjcGEyUkRTZTd3YkcwMDhCZnUwX2hwY21aVGFzVXZ3cGVsZFhTaTJxMnJLdE5TWFZRU1h0a3FkNjJ2RVZWWEo0b2NVYkZRalIxR3BKdldRUndKX29fSWw2R0V0ekRWUWxCYk9iMGRQNFZoYy1R?oc=5"
-   ],
-   "sources_count": 2,
-   "confirmed": true
-  },
-  {
    "hash": "b63a677af09e74df6c3b6e46653473b5",
    "published": "2026-12-07T00:12+05:00",
    "time_tashkent": "00:12",
@@ -3151,21 +3404,25 @@
    "confirmed": false
   },
   {
-   "hash": "2028ae30f223647db384b4d7e6b09bee",
-   "published": "2026-12-07T00:10+05:00",
-   "time_tashkent": "00:10",
+   "hash": "ecd968a1b0fa5085a5f58ad483587538",
+   "published": "2026-12-07T00:12+05:00",
+   "time_tashkent": "00:12",
    "region": "МИР",
    "type": "smi",
-   "source": "Guardian",
-   "feed": "Guardian",
+   "source": "Reuters",
+   "feed": "Reuters",
    "paywall": false,
-   "title": "Police advise pro-Palestine protester in Cornwall to add full stop to sign to avoid arrest",
-   "summary": "Footage shows officer asking woman to amend ‘I support Palestine Action’ sign at demonstration against group’s proscriptionA protester was advised by police to add a full stop between the words “Palestine” and “Action” on her sign to avoid being arre",
-   "link": "https://www.theguardian.com/world/2026/dec/06/police-cornwall-pro-palestine-protester-sign-full-stop",
-   "also": [],
-   "also_links": [],
-   "sources_count": 1,
-   "confirmed": false
+   "title": "EU foreign policy chief says Trump's envoy Kushner 'takes in' Russia's narratives",
+   "summary": "EU foreign policy chief says Trump's envoy Kushner 'takes in' Russia's narratives&nbsp;&nbsp;Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPYlVKeTZIdmFXWHhVTGIyMW40T2xiOUwwWFBMZG9sSUNrMnROWUNlQWRGdk9uSnJ5Vm1ZMTNhNy1Ua1lNM0J5eXRxVXJscUlWNWI2czZMeU10Mmc0ZEstSVhoQnBlTEtpb3VGVGVvZHpxZ2gzLTJPYTdmcWVHTEdySVFXanhYUXI0NThvbTZuVGQ1RVgzcFdaZVNuVEc4U0FzYkVubG81MU5mbEhIMFVYTThmVHVmVkZEdHdV?oc=5",
+   "also": [
+    "The Straits Times"
+   ],
+   "also_links": [
+    "https://news.google.com/rss/articles/CBMiygFBVV95cUxOSHZtSTA1cHBCNWtPdy1iUTdxdHVreWtLSjJGWW5za2ZQMmI3QkVEaEZqS1FEQWN2dkFSWlN2MWNjUUthd0hvdmpWRzhKT2lDZlhuaTBEQk0wREhGU1RjcGEyUkRTZTd3YkcwMDhCZnUwX2hwY21aVGFzVXZ3cGVsZFhTaTJxMnJLdE5TWFZRU1h0a3FkNjJ2RVZWWEo0b2NVYkZRalIxR3BKdldRUndKX29fSWw2R0V0ekRWUWxCYk9iMGRQNFZoYy1R?oc=5"
+   ],
+   "sources_count": 2,
+   "confirmed": true
   },
   {
    "hash": "3f884a7f96d4d28ca98fb112474f5cae",
@@ -3202,6 +3459,40 @@
    "confirmed": false
   },
   {
+   "hash": "2028ae30f223647db384b4d7e6b09bee",
+   "published": "2026-12-07T00:10+05:00",
+   "time_tashkent": "00:10",
+   "region": "МИР",
+   "type": "smi",
+   "source": "Guardian",
+   "feed": "Guardian",
+   "paywall": false,
+   "title": "Police advise pro-Palestine protester in Cornwall to add full stop to sign to avoid arrest",
+   "summary": "Footage shows officer asking woman to amend ‘I support Palestine Action’ sign at demonstration against group’s proscriptionA protester was advised by police to add a full stop between the words “Palestine” and “Action” on her sign to avoid being arre",
+   "link": "https://www.theguardian.com/world/2026/dec/06/police-cornwall-pro-palestine-protester-sign-full-stop",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": false
+  },
+  {
+   "hash": "d4e9973ccf9e0e78c4352fdbfc724cab",
+   "published": "2026-12-07T00:09+05:00",
+   "time_tashkent": "00:09",
+   "region": "ЕВ",
+   "type": "smi",
+   "source": "TVP World",
+   "feed": "GNews/СМИ Польши и Центральной Европы",
+   "paywall": false,
+   "title": "French presidential hopeful Glucksmann puts Ukraine at heart of campaign",
+   "summary": "French presidential hopeful Glucksmann puts Ukraine at heart of campaign&nbsp;&nbsp;TVP World",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQeTdIajdqYm1tOWc3QUd6eU9NUjdweEJ2dVh4T3o1SnYzV1Z6X0ZSX2w1VUVscFFLcEhVRmRGckJ5Mm9GVkhVREpuRHFib3JiRDdwRlIyS2VPVFk3LWxkZkpmRF9vWFVvYmFnekxfRlVodHFUUnBkOXQ1QldWZnFYeTBvWFBZLUNSWWNod1A1RQ?oc=5",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": false
+  },
+  {
    "hash": "adbb9e7b4f79c2b7ba52b6ecd79051cb",
    "published": "2026-12-07T00:09+05:00",
    "time_tashkent": "00:09",
@@ -3223,17 +3514,17 @@
    "confirmed": true
   },
   {
-   "hash": "d4e9973ccf9e0e78c4352fdbfc724cab",
-   "published": "2026-12-07T00:09+05:00",
-   "time_tashkent": "00:09",
-   "region": "ЕВ",
+   "hash": "3ba85f7d362e60588fd8bdd840348d07",
+   "published": "2026-12-07T00:08+05:00",
+   "time_tashkent": "00:08",
+   "region": "БВ",
    "type": "smi",
-   "source": "TVP World",
-   "feed": "GNews/СМИ Польши и Центральной Европы",
+   "source": "The Peninsula Qatar",
+   "feed": "GNews/Залив: СМИ и агентства",
    "paywall": false,
-   "title": "French presidential hopeful Glucksmann puts Ukraine at heart of campaign",
-   "summary": "French presidential hopeful Glucksmann puts Ukraine at heart of campaign&nbsp;&nbsp;TVP World",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQeTdIajdqYm1tOWc3QUd6eU9NUjdweEJ2dVh4T3o1SnYzV1Z6X0ZSX2w1VUVscFFLcEhVRmRGckJ5Mm9GVkhVREpuRHFib3JiRDdwRlIyS2VPVFk3LWxkZkpmRF9vWFVvYmFnekxfRlVodHFUUnBkOXQ1QldWZnFYeTBvWFBZLUNSWWNod1A1RQ?oc=5",
+   "title": "Minister of Education and Higher Education meets Iraqi counterpart on sidelines of Doha Forum 2026",
+   "summary": "Minister of Education and Higher Education meets Iraqi counterpart on sidelines of Doha Forum 2026&nbsp;&nbsp;The Peninsula Qatar",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQZjJOekNNeE95SnlZdjhkdXVySkI2R0xrbDVCYUdlRjhQa2p6aUszYTRyeGVPMDhaYmM5Y1VLcXp5eV96bk52UFhPb2k2RVR4dm82VlNHVnlsV1BKWWNsR3pBXzc1MzJNTExTZFFsVU9Nc0JKcUtaTm95SkdUdVpuTW1qNzMwNHNkTWtJSWY3T2t1NzBTM1cweXVnVG15dGY3aWpQVkNKOWpEY25Cem5RcjVqRGhGYzBZUXhRZFVVS0pUODNsWFlVbFI0NmlhMEwxa0VSbEExSjNLTG9VUXZ4UA?oc=5",
    "also": [],
    "also_links": [],
    "sources_count": 1,
@@ -3272,23 +3563,6 @@
    "title": "See the Drone ‘Hellscape’ That Taiwan Hopes Will Stop China",
    "summary": "See the Drone ‘Hellscape’ That Taiwan Hopes Will Stop China&nbsp;&nbsp;WSJ",
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNdVBkQjNzSVBKTjNXcDJLN0NsbzNOaFk5TDZwNHlNV3Y0TGFLLTBNQkNMM3BWUy1fS3lqRDBIUlhjTzh3UmszMVNfXzlnQnhzbW9lLVE1MzdFLUE0RTVtNUZ6cHItTFRITDd6Yks2SXNJTktQSGUwQllBMkZtc2VNdlZDUXJNVVNtRkkxbzB2Y3FFcWlwd1ZMNXJEcm82Zw?oc=5",
-   "also": [],
-   "also_links": [],
-   "sources_count": 1,
-   "confirmed": false
-  },
-  {
-   "hash": "3ba85f7d362e60588fd8bdd840348d07",
-   "published": "2026-12-07T00:08+05:00",
-   "time_tashkent": "00:08",
-   "region": "БВ",
-   "type": "smi",
-   "source": "The Peninsula Qatar",
-   "feed": "GNews/Залив: СМИ и агентства",
-   "paywall": false,
-   "title": "Minister of Education and Higher Education meets Iraqi counterpart on sidelines of Doha Forum 2026",
-   "summary": "Minister of Education and Higher Education meets Iraqi counterpart on sidelines of Doha Forum 2026&nbsp;&nbsp;The Peninsula Qatar",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQZjJOekNNeE95SnlZdjhkdXVySkI2R0xrbDVCYUdlRjhQa2p6aUszYTRyeGVPMDhaYmM5Y1VLcXp5eV96bk52UFhPb2k2RVR4dm82VlNHVnlsV1BKWWNsR3pBXzc1MzJNTExTZFFsVU9Nc0JKcUtaTm95SkdUdVpuTW1qNzMwNHNkTWtJSWY3T2t1NzBTM1cweXVnVG15dGY3aWpQVkNKOWpEY25Cem5RcjVqRGhGYzBZUXhRZFVVS0pUODNsWFlVbFI0NmlhMEwxa0VSbEExSjNLTG9VUXZ4UA?oc=5",
    "also": [],
    "also_links": [],
    "sources_count": 1,
@@ -3350,23 +3624,6 @@
    "confirmed": false
   },
   {
-   "hash": "5fc47c62e15a587329fa5ea5f4e69efb",
-   "published": "2026-12-07T00:05+05:00",
-   "time_tashkent": "00:05",
-   "region": "МИР",
-   "type": "pay",
-   "source": "The Washington Post",
-   "feed": "GNews/Платные: Bloomberg/WaPo/Economist",
-   "paywall": true,
-   "title": "Chuck Schumer sidesteps naming a preferred successor to lead Senate Democrats",
-   "summary": "Chuck Schumer sidesteps naming a preferred successor to lead Senate Democrats&nbsp;&nbsp;The Washington Post",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbkRlbGxvaWlXal9WMk5mMWlyeVQ3OXplNDBsX1Y0SXliN0FaQldUOU1RTXlhc1hVVWpDY2lxWWpUeVRMS0pGamVpd1dGWnF1YWs5amJGYXV1WXRRQ1BYa0Q0R3dxby1iNDdEY0VNdXV5S25VckliMEwwSVpsRm9RWGRET2VFcnhiVEtnMEJXeUlWcUwzd0Qtc3Q1emdkMXV3Zl9uNkNpSGF6NkNNSWRyc1hTdUFFOVh1SHQyQ3dUNDhvZw?oc=5",
-   "also": [],
-   "also_links": [],
-   "sources_count": 1,
-   "confirmed": false
-  },
-  {
    "hash": "cf90441bc1c38d20cb7e9b447e0882d7",
    "published": "2026-12-07T00:05+05:00",
    "time_tashkent": "00:05",
@@ -3378,6 +3635,23 @@
    "title": "Ukraine takes its fight against Russian influence to Africa",
    "summary": "Ukraine takes its fight against Russian influence to Africa&nbsp;&nbsp;TVP World",
    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOSk4xNWFrVW5tbnRMdC12TmN1V3Y1Q2xRalhSNmdSUWVlYi1WenprZXZhc3NwT0JXWko5eGpTQ0pURmF5NVJsMEw1eUNhVFNScm9WWXZiaEpQV3RIeDdqUTJfaHR4WnlRMGl4WUg1THNsZTdZVC1NUEQzYkVlSmV4MW5PdXVmTnF5YzBkRnR4MTJVb0xjSXFiQQ?oc=5",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": false
+  },
+  {
+   "hash": "5fc47c62e15a587329fa5ea5f4e69efb",
+   "published": "2026-12-07T00:05+05:00",
+   "time_tashkent": "00:05",
+   "region": "МИР",
+   "type": "pay",
+   "source": "The Washington Post",
+   "feed": "GNews/Платные: Bloomberg/WaPo/Economist",
+   "paywall": true,
+   "title": "Chuck Schumer sidesteps naming a preferred successor to lead Senate Democrats",
+   "summary": "Chuck Schumer sidesteps naming a preferred successor to lead Senate Democrats&nbsp;&nbsp;The Washington Post",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbkRlbGxvaWlXal9WMk5mMWlyeVQ3OXplNDBsX1Y0SXliN0FaQldUOU1RTXlhc1hVVWpDY2lxWWpUeVRMS0pGamVpd1dGWnF1YWs5amJGYXV1WXRRQ1BYa0Q0R3dxby1iNDdEY0VNdXV5S25VckliMEwwSVpsRm9RWGRET2VFcnhiVEtnMEJXeUlWcUwzd0Qtc3Q1emdkMXV3Zl9uNkNpSGF6NkNNSWRyc1hTdUFFOVh1SHQyQ3dUNDhvZw?oc=5",
    "also": [],
    "also_links": [],
    "sources_count": 1,
@@ -3399,27 +3673,6 @@
    "also_links": [],
    "sources_count": 1,
    "confirmed": false
-  },
-  {
-   "hash": "7b1f5496111f05a17e83a270551805fb",
-   "published": "2026-12-07T00:03+05:00",
-   "time_tashkent": "00:03",
-   "region": "МИР",
-   "type": "pay",
-   "source": "The New York Times",
-   "feed": "GNews/World-US",
-   "paywall": true,
-   "title": "Chuck Schumer, Senate Democratic Leader, Will Retire in 2028, Ending a Nearly Half-Century Run",
-   "summary": "Chuck Schumer, Senate Democratic Leader, Will Retire in 2028, Ending a Nearly Half-Century Run&nbsp;&nbsp;The New York Times‘Senator AOC’: Chuck Schumer's retirement avoids a brewing 2028 challenge&nbsp;&nbsp;PoliticoChuck Schumer is retiring after 2",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPSExsUXNhVEJsaXRuMms0UTg1NTh3LS1UWjdNRmo5dGxPLUpzaDZEdV9BOVhNZW14djRuYm02TWN5UUUtakFfTzZ3bHFiSE8yWUpvckZvN3VmTV81NWppUlhuWm1TMGp5dE50MmJoaVZJaWgxNm90ai0xUzZRNXc5Q2l6aEx2dw?oc=5",
-   "also": [
-    "Reuters"
-   ],
-   "also_links": [
-    "https://news.google.com/rss/articles/CBMilAFBVV95cUxNWVZUMmlqNlFOcVJFcUVZS3RKQmdCSFJuaVNib3pkc0hOMVZFVkxHT3F0VWZmZ2JlVGdJdEc0cHNGbXlIdklDcWJDVjJrdVRmaHdDTVdiNV9IdzJlZHA3VVp5UEVlV3kxLTRJcWhtYUgzNW9NNkd5TmZhR3lBUkJnTUJMd1l1T0Nha3JDZ3FtOC1Falk5?oc=5"
-   ],
-   "sources_count": 2,
-   "confirmed": true
   },
   {
    "hash": "5ac0462cbe905335a2327a7b35bdaf67",
@@ -3470,6 +3723,27 @@
    "also": [],
    "also_links": [],
    "sources_count": 1,
+   "confirmed": true
+  },
+  {
+   "hash": "7b1f5496111f05a17e83a270551805fb",
+   "published": "2026-12-07T00:03+05:00",
+   "time_tashkent": "00:03",
+   "region": "МИР",
+   "type": "pay",
+   "source": "The New York Times",
+   "feed": "GNews/World-US",
+   "paywall": true,
+   "title": "Chuck Schumer, Senate Democratic Leader, Will Retire in 2028, Ending a Nearly Half-Century Run",
+   "summary": "Chuck Schumer, Senate Democratic Leader, Will Retire in 2028, Ending a Nearly Half-Century Run&nbsp;&nbsp;The New York Times‘Senator AOC’: Chuck Schumer's retirement avoids a brewing 2028 challenge&nbsp;&nbsp;PoliticoChuck Schumer is retiring after 2",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPSExsUXNhVEJsaXRuMms0UTg1NTh3LS1UWjdNRmo5dGxPLUpzaDZEdV9BOVhNZW14djRuYm02TWN5UUUtakFfTzZ3bHFiSE8yWUpvckZvN3VmTV81NWppUlhuWm1TMGp5dE50MmJoaVZJaWgxNm90ai0xUzZRNXc5Q2l6aEx2dw?oc=5",
+   "also": [
+    "Reuters"
+   ],
+   "also_links": [
+    "https://news.google.com/rss/articles/CBMilAFBVV95cUxNWVZUMmlqNlFOcVJFcUVZS3RKQmdCSFJuaVNib3pkc0hOMVZFVkxHT3F0VWZmZ2JlVGdJdEc0cHNGbXlIdklDcWJDVjJrdVRmaHdDTVdiNV9IdzJlZHA3VVp5UEVlV3kxLTRJcWhtYUgzNW9NNkd5TmZhR3lBUkJnTUJMd1l1T0Nha3JDZ3FtOC1Falk5?oc=5"
+   ],
+   "sources_count": 2,
    "confirmed": true
   },
   {
@@ -3528,6 +3802,23 @@
    "confirmed": false
   },
   {
+   "hash": "8726122ca3c8a627a05db66e93c4e335",
+   "published": "2026-12-07T00:01+05:00",
+   "time_tashkent": "00:01",
+   "region": "БВ",
+   "type": "smi",
+   "source": "The Times of Israel",
+   "feed": "GNews/СМИ Ближнего Востока",
+   "paywall": false,
+   "title": "The Blogs: Bennett’s Self-Sabotage: Perfidy or Principles?",
+   "summary": "The Blogs: Bennett’s Self-Sabotage: Perfidy or Principles?&nbsp;&nbsp;The Times of Israel",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxONlgxMGREa19iTWNISXF1NlNvamg3TlpQWi11U0t6eFVJRVdadndsUWNsU0gzV0ZoenY1Q211NjFfTm1oMS1fcGp2TTFPdmJNVDhRWnpRT3BzYnRVSC1XQ0J5cTE2a3VoVkN6OTVNMWRCUFpidnRhWXEzd1ppRlJWeW9BOA?oc=5",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": false
+  },
+  {
    "hash": "b1202f54d9df1780d76e47570846420a",
    "published": "2026-12-07T00:01+05:00",
    "time_tashkent": "00:01",
@@ -3549,23 +3840,6 @@
    "confirmed": true
   },
   {
-   "hash": "f6cbb55e88c1942ce9e7c1f602eb742a",
-   "published": "2026-12-07T00:01+05:00",
-   "time_tashkent": "00:01",
-   "region": "МИР",
-   "type": "smi",
-   "source": "AP News",
-   "feed": "AP",
-   "paywall": false,
-   "title": "Le Pen meets Meloni in Rome as Europe's conservatives and far-right weigh their next moves",
-   "summary": "Le Pen meets Meloni in Rome as Europe's conservatives and far-right weigh their next moves&nbsp;&nbsp;AP News",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMFhSNUdqaDRoa2FyY3M1eEtBWGZZa0RQbGYxVlZ3VkhYdnd0enAtU3UwSms3eUtyMmtSRVQ1bkZEaEZ6YkZnWldULVg0dFI1NEk3cmdHdnZRU2w5RmxSTUxycEVVOFRzR1dzRG9IY2pLNWFYYXQwZWF4WUJFWEVFNUprNG1vaFZBclBoV0ltT2QteWM0S2pia2NqMkpWMjdG?oc=5",
-   "also": [],
-   "also_links": [],
-   "sources_count": 1,
-   "confirmed": false
-  },
-  {
    "hash": "c56011ba5cc17c1d7105cb2b6ce47117",
    "published": "2026-12-07T00:01+05:00",
    "time_tashkent": "00:01",
@@ -3577,57 +3851,27 @@
    "title": "Euro 2028 qualifiers: Wales to face winner of Belgium against Germany as well as Georgia and Cyprus",
    "summary": "Euro 2028 qualifiers: Wales to face winner of Belgium against Germany as well as Georgia and Cyprus&nbsp;&nbsp;BBC",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBxX1lSSE1DLTVfNXZqaUlyY2g0d3U1V3c5djNtM21DZ1dFcHJWMkVNdTV2cE1RLVBiVTUwUXhOUm9CUjc1SmtWNHBRVDdLR2FVX2FtR0p4WVZpWkN1Zmg2RVFfenF6VHJZ?oc=5",
-   "also": [],
-   "also_links": [],
-   "sources_count": 1,
-   "confirmed": false
-  },
-  {
-   "hash": "8726122ca3c8a627a05db66e93c4e335",
-   "published": "2026-12-07T00:01+05:00",
-   "time_tashkent": "00:01",
-   "region": "БВ",
-   "type": "smi",
-   "source": "The Times of Israel",
-   "feed": "GNews/СМИ Ближнего Востока",
-   "paywall": false,
-   "title": "The Blogs: Bennett’s Self-Sabotage: Perfidy or Principles?",
-   "summary": "The Blogs: Bennett’s Self-Sabotage: Perfidy or Principles?&nbsp;&nbsp;The Times of Israel",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxONlgxMGREa19iTWNISXF1NlNvamg3TlpQWi11U0t6eFVJRVdadndsUWNsU0gzV0ZoenY1Q211NjFfTm1oMS1fcGp2TTFPdmJNVDhRWnpRT3BzYnRVSC1XQ0J5cTE2a3VoVkN6OTVNMWRCUFpidnRhWXEzd1ppRlJWeW9BOA?oc=5",
-   "also": [],
-   "also_links": [],
-   "sources_count": 1,
-   "confirmed": false
-  },
-  {
-   "hash": "e8a8ab7333e2327b631782565db4cb97",
-   "published": "2026-12-07T00:00+05:00",
-   "time_tashkent": "00:00",
-   "region": "УКР",
-   "type": "ofic",
-   "source": "Ukrinform",
-   "feed": "GNews/Украина: власть и СМИ",
-   "paywall": false,
-   "title": "President Zelensky discusses strengthening air defence with UK Defence Secretary",
-   "summary": "President Zelensky discusses strengthening air defence with UK Defence Secretary&nbsp;&nbsp;Ukrinform",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNeWVrd3pkcml2b0FjR2l0M0I3M3RIYXJQbGQtN0NVZ21odE1yRUlrSUtFWEVvb3c0LV9MaWJWNGF1WmIyUmlYNzMyR1lXWU1SZnU1a0ZYSTNEeFFoamdnNGFTNU5oS3g3b3VITnJPY1lxUzBOUXY4R1A2S0hpbzRvLUNuOFM3a3pFX3REVjMzRTl6NTJzeVhvOHc3S1VEQjFlU0dLT0hzWGFLaXJDR09jSTdvVHZLQlpHSFdQVXQzVXl2NDNyUDl3aTA4d21tV0FBVElvZWlR0gHWAUFVX3lxTE15ZWt3emRyaXZvQWNHaXQzQjczdEhhclBsZC03Q1VnbWh0TXJFSWtJS0VYRW9vdzQtX0xpYlY0YXVaYjJSaVg3MzJHWVdZTVJmdTVrRlhJM0R4UWhqZ2c0YVM1TmhLeDdvdUhOck9jWXFTME5RdjhHUDZLSGlvNG8tQ244UzdrekVfdERWMzNFOXo1MnN5WG84dzdLVURCMWVTR0tPSHNYYUtpckNHT2NJN29UdktCWkdIV1BVdDNVeXY0M3JQOXdpMDh3bW1XQUFUSW9laVE?oc=5",
-   "also": [],
-   "also_links": [],
-   "sources_count": 1,
+   "also": [
+    "RTE.ie"
+   ],
+   "also_links": [
+    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdjRNd28yOFNDdEJaa3dqOWVLeF93VFg1eUpKeERzaEtBbWhYSl9xNG9fcFM3eTFmek1OelR4NFFUZE9mR0dueFB1WW1wa3A0YnRHM2VNYVRGdWJVY0tsWDdCYVFqdUxDRldXdGx1MXBVMzIwWmJ1MVNuZHJNNXBkZFRqdnhKbDl5YlJPYVRlc2x5THdMQUdoQlZOZkdMcE9uX3pJcUg4ZjFSUQ?oc=5"
+   ],
+   "sources_count": 2,
    "confirmed": true
   },
   {
-   "hash": "1db0664096ec5aef023e781406d27146",
-   "published": "2026-12-07T00:00+05:00",
-   "time_tashkent": "00:00",
+   "hash": "f6cbb55e88c1942ce9e7c1f602eb742a",
+   "published": "2026-12-07T00:01+05:00",
+   "time_tashkent": "00:01",
    "region": "МИР",
-   "type": "pay",
-   "source": "The New York Times",
-   "feed": "GNews/Платные мировые",
-   "paywall": true,
-   "title": "Georgia State House District 151 Runoff Election Results",
-   "summary": "Georgia State House District 151 Runoff Election Results&nbsp;&nbsp;The New York Times",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcTJZVHcyaEZkWjBDUnBRcWRERGJKeWF5R0c5cXFRREpiZ2dUSzNYdHdkZ2RGQjV0WXpvMkdWd3FRTW9VNmJXVVRfYXUtR2lYSkZOSGJPcGY2ZHVEdHBoVlpLZVdUOU9LLXFqcE9aSUdRUWpidkwwOFhxX2J0czZObHhUZTdFTHRPSDB5cXlQOGU1NXZPS0lGMjAyMDlHVmhtdy1kSjVfYlIzdGlpNkpXb0pR?oc=5",
+   "type": "smi",
+   "source": "AP News",
+   "feed": "AP",
+   "paywall": false,
+   "title": "Le Pen meets Meloni in Rome as Europe's conservatives and far-right weigh their next moves",
+   "summary": "Le Pen meets Meloni in Rome as Europe's conservatives and far-right weigh their next moves&nbsp;&nbsp;AP News",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMFhSNUdqaDRoa2FyY3M1eEtBWGZZa0RQbGYxVlZ3VkhYdnd0enAtU3UwSms3eUtyMmtSRVQ1bkZEaEZ6YkZnWldULVg0dFI1NEk3cmdHdnZRU2w5RmxSTUxycEVVOFRzR1dzRG9IY2pLNWFYYXQwZWF4WUJFWEVFNUprNG1vaFZBclBoV0ltT2QteWM0S2pia2NqMkpWMjdG?oc=5",
    "also": [],
    "also_links": [],
    "sources_count": 1,
@@ -3713,6 +3957,40 @@
    "title": "Supreme Court Confronts One of Trump’s Sharpest Deportation Tools",
    "summary": "Supreme Court Confronts One of Trump’s Sharpest Deportation Tools&nbsp;&nbsp;WSJTorture, imprisonment, rape: Supreme Court scrutinizes Trump deportations&nbsp;&nbsp;USA TodayGhanaian woman's ordeal shows stakes of US Supreme Court deportation clash&n",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZm1OR0FDdkJJWDRpaGhweVZVMWFKcmkzS2dCakRyOVJZTkFkMHZhTXZ6U1BoUXBxVEUwYVZGR0tPZ3o5WmtMcUtzZUMzUWJraGhvVWhIN0lfSDVCcWVyU2FvMVBVLUY2WmY2ZUV3RGZaZVlnd2xIdG05X0pKZlJUZ0NGNjBtUTM0RTFJbHRySERHTWNuLUk4LXVoNGpQaW5ObGhjaENDNnhncUJIN3c?oc=5",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": false
+  },
+  {
+   "hash": "e8a8ab7333e2327b631782565db4cb97",
+   "published": "2026-12-07T00:00+05:00",
+   "time_tashkent": "00:00",
+   "region": "УКР",
+   "type": "ofic",
+   "source": "Ukrinform",
+   "feed": "GNews/Украина: власть и СМИ",
+   "paywall": false,
+   "title": "President Zelensky discusses strengthening air defence with UK Defence Secretary",
+   "summary": "President Zelensky discusses strengthening air defence with UK Defence Secretary&nbsp;&nbsp;Ukrinform",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNeWVrd3pkcml2b0FjR2l0M0I3M3RIYXJQbGQtN0NVZ21odE1yRUlrSUtFWEVvb3c0LV9MaWJWNGF1WmIyUmlYNzMyR1lXWU1SZnU1a0ZYSTNEeFFoamdnNGFTNU5oS3g3b3VITnJPY1lxUzBOUXY4R1A2S0hpbzRvLUNuOFM3a3pFX3REVjMzRTl6NTJzeVhvOHc3S1VEQjFlU0dLT0hzWGFLaXJDR09jSTdvVHZLQlpHSFdQVXQzVXl2NDNyUDl3aTA4d21tV0FBVElvZWlR0gHWAUFVX3lxTE15ZWt3emRyaXZvQWNHaXQzQjczdEhhclBsZC03Q1VnbWh0TXJFSWtJS0VYRW9vdzQtX0xpYlY0YXVaYjJSaVg3MzJHWVdZTVJmdTVrRlhJM0R4UWhqZ2c0YVM1TmhLeDdvdUhOck9jWXFTME5RdjhHUDZLSGlvNG8tQ244UzdrekVfdERWMzNFOXo1MnN5WG84dzdLVURCMWVTR0tPSHNYYUtpckNHT2NJN29UdktCWkdIV1BVdDNVeXY0M3JQOXdpMDh3bW1XQUFUSW9laVE?oc=5",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": true
+  },
+  {
+   "hash": "1db0664096ec5aef023e781406d27146",
+   "published": "2026-12-07T00:00+05:00",
+   "time_tashkent": "00:00",
+   "region": "МИР",
+   "type": "pay",
+   "source": "The New York Times",
+   "feed": "GNews/Платные мировые",
+   "paywall": true,
+   "title": "Georgia State House District 151 Runoff Election Results",
+   "summary": "Georgia State House District 151 Runoff Election Results&nbsp;&nbsp;The New York Times",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcTJZVHcyaEZkWjBDUnBRcWRERGJKeWF5R0c5cXFRREpiZ2dUSzNYdHdkZ2RGQjV0WXpvMkdWd3FRTW9VNmJXVVRfYXUtR2lYSkZOSGJPcGY2ZHVEdHBoVlpLZVdUOU9LLXFqcE9aSUdRUWpidkwwOFhxX2J0czZObHhUZTdFTHRPSDB5cXlQOGU1NXZPS0lGMjAyMDlHVmhtdy1kSjVfYlIzdGlpNkpXb0pR?oc=5",
    "also": [],
    "also_links": [],
    "sources_count": 1,
