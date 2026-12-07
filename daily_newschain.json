@@ -2,23 +2,210 @@
  "date": "2026-12-08",
  "window": {
   "from": "2026-12-08T00:00+05:00",
-  "to": "2026-12-08T01:10+05:00"
+  "to": "2026-12-08T01:23+05:00"
  },
- "updated": "2026-12-08T01:10+05:00",
- "count": 104,
+ "updated": "2026-12-08T01:23+05:00",
+ "count": 132,
  "by_region": {
-  "МИР": 15,
-  "США": 17,
-  "ЕВ": 16,
+  "МИР": 18,
+  "США": 26,
+  "ЕВ": 20,
   "УКР": 1,
-  "БВ": 12,
+  "БВ": 17,
   "ЦА": 0,
   "ЮА": 0,
-  "АТР": 13,
-  "АФР": 1,
-  "РЫН": 29
+  "АТР": 16,
+  "АФР": 2,
+  "РЫН": 32
  },
  "items": [
+  {
+   "hash": "e1fcab9773b3e8d757f0da2b3acc1195",
+   "published": "2026-12-08T01:17+05:00",
+   "time_tashkent": "01:17",
+   "region": "АФР",
+   "type": "smi",
+   "source": "Premium Times Nigeria",
+   "feed": "GNews/Африка: СМИ",
+   "paywall": false,
+   "title": "Police train officers on election security management",
+   "summary": "Police train officers on election security management&nbsp;&nbsp;Premium Times Nigeria",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPYVRmbFpIMVpJcXFsZlM3aHh2elFMMHotb1FoREE3NTBJM095V3dqNEhoOGk5aVlaX3NybllzV1RqV2V6bHlsMG5wX2RjWnNRRzktazh5eVVta1Jxa2tOSW5Oa2xEV2ZiMF9QVnoxNEN4Nm5XazBVZ19MRWd6VTFBR040V2o4TzBkLTFDY0lIbHg3ZWZOS1lIWHBBdFU2S1RaZWY1cnMwRkJHUm5pb2RCSQ?oc=5",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": false
+  },
+  {
+   "hash": "c15c74f9f51dfbb2361ee3c69e04ff41",
+   "published": "2026-12-08T01:16+05:00",
+   "time_tashkent": "01:16",
+   "region": "МИР",
+   "type": "anal",
+   "source": "GNews/Аналитика и OSINT",
+   "feed": "GNews/Аналитика и OSINT",
+   "paywall": false,
+   "title": "The Future of the U.S.-Republic of Korea (ROK) Economic Partnership - CSIS | Center for Strategic and International Studies",
+   "summary": "The Future of the U.S.-Republic of Korea (ROK) Economic Partnership&nbsp;&nbsp;CSIS | Center for Strategic and International Studies",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSkRXNU5sV2M0S3p3QTNGM1dRX0kzcjFBWXNYYkpQbzZRd0RUMEF3bm9BSU5pVU5HY3VqYmk1dGd1UmtfVGY5OW4tdndPN0dMMExtM2NzdWFucE9iNm9wcTFZenkycUt3SE11RE41SHZSSGV5aF9wOFpSV2JtVk85cUFTYw?oc=5",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": false
+  },
+  {
+   "hash": "9ff7cd554737edc8d7d91b17a2e27863",
+   "published": "2026-12-08T01:15+05:00",
+   "time_tashkent": "01:15",
+   "region": "РЫН",
+   "type": "pay",
+   "source": "Bloomberg",
+   "feed": "Bloomberg",
+   "paywall": true,
+   "title": "Why the ‘Trump Trade’ Is Fading",
+   "summary": "The coat of Teflon has worn off.",
+   "link": "https://www.bloomberg.com/news/newsletters/2026-12-07/why-the-trump-trade-is-fading",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": false
+  },
+  {
+   "hash": "766e106ad31c49257a9fc3a3fc1ea95a",
+   "published": "2026-12-08T01:14+05:00",
+   "time_tashkent": "01:14",
+   "region": "РЫН",
+   "type": "smi",
+   "source": "CNBC World",
+   "feed": "CNBC World",
+   "paywall": false,
+   "title": "Treasury yields hold steady as investors gear up for Fed decision this week",
+   "summary": "U.S. Treasury yields were relatively unchanged on Monday as investors looked ahead to the Federal Reserve's final rate decision of the year on Wednesday.",
+   "link": "https://www.cnbc.com/2026/12/07/treasury-yields-bonds-fed.html",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": false
+  },
+  {
+   "hash": "29ff178b74572766547a2c6c0c38a793",
+   "published": "2026-12-08T01:13+05:00",
+   "time_tashkent": "01:13",
+   "region": "ЕВ",
+   "type": "ofic",
+   "source": "Anadolu Ajansı",
+   "feed": "GNews/Турция и Кавказ",
+   "paywall": false,
+   "title": "Rain floods caves sheltering Palestinians displaced by Israeli demolitions",
+   "summary": "Rain floods caves sheltering Palestinians displaced by Israeli demolitions&nbsp;&nbsp;Anadolu Ajansı",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQeFUzTlNzSmhsSExWWDdJTTZqU0EwZVJ1YmVSZHFfV2ZGSjZ0WDRfaEswdGViWERBdTBKOXB1dkNQVmpYRkdVY3Bjd3BLeDhhWEROZDVrYWs1SUNrenF1RGZadmZuRXJqMTdzMFVQa1dKMWlHTEhjYk5HYWZFZ2NpSG9QX1N4LW9OdGRSamFQZGJ2TnlELVNkVkZ6V1lzSG1yNTZSQUt5YjRNbnVUYmxocUtFY0FYT2tWaTdJ?oc=5",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": true
+  },
+  {
+   "hash": "ae0c07a3606e65605848d98168706a04",
+   "published": "2026-12-08T01:13+05:00",
+   "time_tashkent": "01:13",
+   "region": "ЕВ",
+   "type": "ofic",
+   "source": "Anadolu Ajansı",
+   "feed": "GNews/Турция и Кавказ",
+   "paywall": false,
+   "title": "Syria marks 2nd anniversary of liberation in capital Damascus",
+   "summary": "Syria marks 2nd anniversary of liberation in capital Damascus&nbsp;&nbsp;Anadolu Ajansı",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPc0pmZkozNHA0em5oUEYtT2xkTTFVNERoX3FrRWJ4b3l3Z20wQnNsMndMamtuZ1NYWjFPakpUenFvSDlnNENmZ3A4eUdLb3U1MzY0SG54Y0VFYlBJOHdBRGtYbGFIOVpKenZPelh1SXRmLW54VTd6akhGeDBGX1VmdVhSdkZqTC0xZFFiZGFlUnB0R04xUkRvMEs4SVRlaUtUSnRNN1MxTG5BZw?oc=5",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": true
+  },
+  {
+   "hash": "e54922e002652f63766a0ec9f61c724b",
+   "published": "2026-12-08T01:12+05:00",
+   "time_tashkent": "01:12",
+   "region": "БВ",
+   "type": "smi",
+   "source": "The Peninsula Qatar",
+   "feed": "GNews/Залив: СМИ и агентства",
+   "paywall": false,
+   "title": "SOS Méditerranée seeks stronger humanitarian ties with the Arab world to save lives at sea",
+   "summary": "SOS Méditerranée seeks stronger humanitarian ties with the Arab world to save lives at sea&nbsp;&nbsp;The Peninsula Qatar",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPU3ZObkVpTFRHVzBaQ290YWJQVVE1eC0zazZLRHhiR0VYZmNqeHpTTHc5aHdDVDRiQ2dYeDd1UW45cGd6ZmtkaVItMTY3c2xvb1FvdjI4dkJ4MUdTMnpjUzRId2Y2UDFobFlINHpRR3RucVo1UGxnS1g4SjEzbk9jaHdTZHVjTTVBNTFtQWExRXhVOTVIRVJYNWdYRXlFdXQ5RXVGZWx0SGR5QlhCRjBDSXhKQXUxbGZoWl93aXhYb2NJWUxxYWJHNHU1eVVTSE5fUjgtMDVCaUpoQ1JoRG9GMVQwOA?oc=5",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": false
+  },
+  {
+   "hash": "662b5172410094cec97786211f6f4db2",
+   "published": "2026-12-08T01:11+05:00",
+   "time_tashkent": "01:11",
+   "region": "БВ",
+   "type": "ofic",
+   "source": "GNews/Власть Ближнего Востока",
+   "feed": "GNews/Власть Ближнего Востока",
+   "paywall": false,
+   "title": "UAE Strongly Condemns Houthi Group’s Targeting of Riyadh in Saudi Arabia - وزارة الخارجية الإماراتية",
+   "summary": "UAE Strongly Condemns Houthi Group’s Targeting of Riyadh in Saudi Arabia&nbsp;&nbsp;وزارة الخارجية الإماراتية",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE03Z0U4bTJNZ0xmdklKOE5jbjFiNTNnQWwxenQ1LUdCbWhFbzlIV3EyT0FuT0gwSTNlMzNrWlNvUThrRTZJbnQ3ckRybTd4MDdqWUEtV2hfaUZBVF9Xam5iVlV2TUNOLVZvM3gxdVJXampMeEN2MEE?oc=5",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": true
+  },
+  {
+   "hash": "a978d157febfd1164b4fd3eaea0b63fa",
+   "published": "2026-12-08T01:11+05:00",
+   "time_tashkent": "01:11",
+   "region": "ЕВ",
+   "type": "smi",
+   "source": "Cyprus Mail",
+   "feed": "GNews/СМИ Болгарии, Греции, Кипра, Мальты",
+   "paywall": false,
+   "title": "Kyiv’s Christmas tree brings light and happiness amid a difficult winter",
+   "summary": "Kyiv’s Christmas tree brings light and happiness amid a difficult winter&nbsp;&nbsp;Cyprus Mail",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTEpwSnpoM29MVGV0VHI2c1AyZGF3cFZjMFNlc05RTlNEbUlsWkxXS1paU0tmeWF6TlNYaHl0aGZiYnlVWkljNXhrZXNITFpFVHJLYkl4THJGX3Q5blF5c3FBVDFCZEg3el9ZU1h4QXNHOTJqX2l1NmlTS09hSGxIVHY0cjducGpYNGJZRmdCOUFLWU9kWVg2Y0JobE5JTDNacFlQX1lrLVFFZw?oc=5",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": false
+  },
+  {
+   "hash": "4c7f9fc2c7199fd92835691f1bb7e04a",
+   "published": "2026-12-08T01:09+05:00",
+   "time_tashkent": "01:09",
+   "region": "РЫН",
+   "type": "pay",
+   "source": "Bloomberg",
+   "feed": "Bloomberg",
+   "paywall": true,
+   "title": "Data Center Fears Spur Cut to Neocloud Spending Outlook",
+   "summary": "Bloomberg's Mandeep Singh said that neocloud capex spending stands to drop by an estimated 37% because of increases to financing costs and the expectations that Democrats will put regulations in place to slow down the data center buildout when they t",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-07/data-center-fears-spur-cut-to-neocloud-spending-outlook-video",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": false
+  },
+  {
+   "hash": "2bf98a9ba6f62bd54c8320c3d532a4ad",
+   "published": "2026-12-08T01:09+05:00",
+   "time_tashkent": "01:09",
+   "region": "АТР",
+   "type": "smi",
+   "source": "ABC AU Politics",
+   "feed": "ABC AU Politics",
+   "paywall": false,
+   "title": "Live: NASA to release first images from Nancy Grace Roman telescope",
+   "summary": "The refurbished former spy satellite, named after a trailblazing American astronomer, has been taking extraordinarily detailed, wide-angle pictures of the universe since being launched in August. Follow live.",
+   "link": "https://www.abc.net.au/news/2026-12-08/nancy-grace-roman-telescope-first-images-released-live-blog/107472100",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": false
+  },
   {
    "hash": "e1a62f99e7fefc2ca66c8f71e41acdb9",
    "published": "2026-12-08T01:06+05:00",
@@ -31,6 +218,40 @@
    "title": "Vertical Dominion: The Rise of China's Microdramas - ON THE EDGE | NHK WORLD-JAPAN",
    "summary": "Vertical Dominion: The Rise of China's Microdramas - ON THE EDGE | NHK WORLD-JAPAN&nbsp;&nbsp;NHKニュース",
    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9aZWdMdHBoT1V4Sk8waG10ZHExa096SFhjamQyRzNhbDVMY0RKbHV4QWVxd0NpQlRvSWpRZEF5endPTG4zcXdlQkJfbllTVC11blFYWEpmOFVQVm5YMWc?oc=5",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": false
+  },
+  {
+   "hash": "f8869bfbe8bf14012743ac82095ae3da",
+   "published": "2026-12-08T01:06+05:00",
+   "time_tashkent": "01:06",
+   "region": "АТР",
+   "type": "smi",
+   "source": "NHKニュース",
+   "feed": "GNews/Япония",
+   "paywall": false,
+   "title": "Portable Fetal Monitors - Japan's Top Inventions | NHK WORLD-JAPAN",
+   "summary": "Portable Fetal Monitors - Japan's Top Inventions | NHK WORLD-JAPAN&nbsp;&nbsp;NHKニュース",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4tc0l4a0pCSTV0UEc1Nk1qU0psUG42ZWNTMjlXLUREd1pKNEJBYm1LWVRpUDlxNnNJQ09Eb0VIZUdoZUJZeDdJdnFkWHVycWw0Z0gwV1Zsd0F6d0MyT1E?oc=5",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": false
+  },
+  {
+   "hash": "a7da514e28e0c90cc4fa9c6093947a8f",
+   "published": "2026-12-08T01:04+05:00",
+   "time_tashkent": "01:04",
+   "region": "США",
+   "type": "smi",
+   "source": "Politico Congress",
+   "feed": "Politico Congress",
+   "paywall": false,
+   "title": "Vance leaves open idea of talking to lawmakers about Nvidia’s Huang",
+   "summary": "The vice president stressed that Huang was not under investigation after working to facilitate his return to Nvidia.",
+   "link": "https://www.politico.com/news/2026/12/07/jd-vance-jensen-huang-nvidia-01196444",
    "also": [],
    "also_links": [],
    "sources_count": 1,
@@ -54,23 +275,6 @@
    "confirmed": true
   },
   {
-   "hash": "a7da514e28e0c90cc4fa9c6093947a8f",
-   "published": "2026-12-08T01:04+05:00",
-   "time_tashkent": "01:04",
-   "region": "США",
-   "type": "smi",
-   "source": "Politico Congress",
-   "feed": "Politico Congress",
-   "paywall": false,
-   "title": "Vance leaves open idea of talking to lawmakers about Nvidia’s Huang",
-   "summary": "The vice president stressed that Huang was not under investigation after working to facilitate his return to Nvidia.",
-   "link": "https://www.politico.com/news/2026/12/07/jd-vance-jensen-huang-nvidia-01196444",
-   "also": [],
-   "also_links": [],
-   "sources_count": 1,
-   "confirmed": false
-  },
-  {
    "hash": "2f61f4594e447f847ce5415c1d63e9d8",
    "published": "2026-12-08T01:03+05:00",
    "time_tashkent": "01:03",
@@ -82,6 +286,57 @@
    "title": "Eisenkot government won't be sworn in before Thursday, reports say, as Yashar hopes for UTJ deal",
    "summary": "Eisenkot government won't be sworn in before Thursday, reports say, as Yashar hopes for UTJ deal&nbsp;&nbsp;The Times of Israel",
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTTN0MzBzNzd6d2pidlA0bVFmdjZTSWltT3IzWXpBbEViVHpwbmliVHUwdkJ6SU9QdG1vZ2ZIcTc2d1V6OXlHSWxOZlU0R3ZlRlV3NWwzOTRPRTJscndzMHQ3T1lYZ3Z4clhlSlVRd3dicW9KSi1hckFyVWFTZHQwcUNhUWcyTWNRd3B5UUxiemhXbU9QdzJnaU84TnNQaGx5bTVzTzNOeVkxTHQtOE9F?oc=5",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": false
+  },
+  {
+   "hash": "7087b180ae95cd8fd56b9ca366274c21",
+   "published": "2026-12-08T01:03+05:00",
+   "time_tashkent": "01:03",
+   "region": "БВ",
+   "type": "smi",
+   "source": "GNews/СМИ Ближнего Востока 2",
+   "feed": "GNews/СМИ Ближнего Востока 2",
+   "paywall": false,
+   "title": "After 16 Years, Electricity Returns to S.Sudan Sub-county Ahead of Polls - ASHARQ AL-AWSAT English",
+   "summary": "After 16 Years, Electricity Returns to S.Sudan Sub-county Ahead of Polls&nbsp;&nbsp;ASHARQ AL-AWSAT English",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNzBGdWV6Skl0VXhzYlhFdWR3TDluVGE5SEd5LWlmWE1WbmNMZlNZdXBpOE82ZVBSb0lzTlZpNDdIZlBKMnJwTlg5S3NnOTZIY09MUFoteTdTVnRrSEdxTC1IUDF2cGM1VkkwVkNnWE5RdUJoa2lLSjBnVGhsQnpJVTE1VHlqVV9lNlFnMDJYOEFLcjM3SnRKd3Q0dDd2MlU3SUJMdEJCUVBMMFhaN2g4?oc=5",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": false
+  },
+  {
+   "hash": "7e298543502c693cb8373d3d0559762f",
+   "published": "2026-12-08T01:03+05:00",
+   "time_tashkent": "01:03",
+   "region": "США",
+   "type": "ofic",
+   "source": "GNews/TruthSocial",
+   "feed": "GNews/TruthSocial",
+   "paywall": false,
+   "title": "Trump Media Reportedly Had to Cover a $25 Million Bitcoin Margin Call. The Stock Is Sinking 12% and Has Lost 74% This Year - 24/7 Wall St.",
+   "summary": "Trump Media Reportedly Had to Cover a $25 Million Bitcoin Margin Call. The Stock Is Sinking 12% and Has Lost 74% This Year&nbsp;&nbsp;24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQRUtJMlFoNGYyZXo5THpKUG9CX09SZ3FYV29peTFzbWo5SDRuYUw3OEMyd1JVU2NMNlNCcFY3NkpTTy1jZ1JPUWlOdmg5VzUyZEpTLUwyNFdwZEpzUWZEbWl1RmxkYW1STktBMWpid3A0LVdBaHA3VHJZdU1VdU1yUnQ4V2E4SDJUQnRJTHJsc1p4M05oTVNkOVp0T0RvTjFYTXotRXF3bnVTc2RkR0M5UXNyckNhSm84NnpYbnM0cEZRZWJtV0RucDc3eEw2MndMcUhSNVBYYU9qc0F5cllFVTFVLWJxdHBjVGRkX2pBN0NJb1dj?oc=5",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": true
+  },
+  {
+   "hash": "970e3d887e7ce572973e269044573961",
+   "published": "2026-12-08T01:01+05:00",
+   "time_tashkent": "01:01",
+   "region": "США",
+   "type": "smi",
+   "source": "Reuters",
+   "feed": "GNews/Home-US",
+   "paywall": false,
+   "title": "French billionaire Bollore slapped on entering court as corruption trial begins",
+   "summary": "French billionaire Bollore slapped on entering court as corruption trial begins&nbsp;&nbsp;ReutersBillionaire Bolloré Tried for Bribery Over African Port Deal&nbsp;&nbsp;BloombergMan slaps billionaire Bolloré before corruption trial&nbsp;&nbsp;Le Mon",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSEFXVV9VWllmYXZDT0t0ZTF1V3RiekxyTkVyNHRhdXg3VFdObGctZkduVTBURFRNQ2VWU3JIaHJVWm96R0JMVnF1V2kxTmgwTmNveEFQeEZwNDJDNGtvbHBGVlRha0tvVVBPRjhuS3V0WkgxaFYyNEEzc2R1SkNualZrelIzOUNxSTF2cG5SNWRqcDhaZUphUU9SLW5MM0xOQ1pNTUV2SW5iYU5tSnNONmZhVQ?oc=5",
    "also": [],
    "also_links": [],
    "sources_count": 1,
@@ -105,23 +360,6 @@
    "confirmed": false
   },
   {
-   "hash": "72837455a1726f750ef14a77949d2a5f",
-   "published": "2026-12-08T01:00+05:00",
-   "time_tashkent": "01:00",
-   "region": "БВ",
-   "type": "smi",
-   "source": "Al Jazeera",
-   "feed": "Al Jazeera",
-   "paywall": false,
-   "title": "Trial begins for US soldier in Maduro betting scandal",
-   "summary": "Prosecutors allege insider trading, wire fraud, and misuse of classified data on Polymarket.",
-   "link": "https://www.aljazeera.com/economy/2026/12/7/trial-begins-for-us-soldier-in-maduro-betting-scandal?traffic_source=rss",
-   "also": [],
-   "also_links": [],
-   "sources_count": 1,
-   "confirmed": false
-  },
-  {
    "hash": "b4166c24dcc23225fae202c64863f8de",
    "published": "2026-12-08T01:00+05:00",
    "time_tashkent": "01:00",
@@ -133,6 +371,27 @@
    "title": "Experts warn tragedy inevitable without mental health overhaul",
    "summary": "Leading psychiatrists, advocates and Australians with psychotic illness are calling on the federal government to urgently prioritise complex mental health care, or risk tragedy.",
    "link": "https://www.abc.net.au/news/2026-12-08/calls-for-urgent-mental-health-overhaul/107471424",
+   "also": [
+    "Australian Broadcasting Corporation"
+   ],
+   "also_links": [
+    "https://news.google.com/rss/articles/CBMikgFBVV95cUxOODNERkNmdU56SmxoOWZoNmRqOXhGVUpYbFgyUVZ3RFhpazFheFU3RDZYNFhDZWw5WGFzNGx0d2FZeEpDMnN3NmRzVEtrWU0ybzFmeERnV3NiRXE5QVJ0NnlEcDdRM1FEdHBkYXVQZHBrQkI0QkZTUEpTekhLNm5oRW9YQWpOdjdpSGQxenFnVm1Ndw?oc=5"
+   ],
+   "sources_count": 2,
+   "confirmed": true
+  },
+  {
+   "hash": "72837455a1726f750ef14a77949d2a5f",
+   "published": "2026-12-08T01:00+05:00",
+   "time_tashkent": "01:00",
+   "region": "БВ",
+   "type": "smi",
+   "source": "Al Jazeera",
+   "feed": "Al Jazeera",
+   "paywall": false,
+   "title": "Trial begins for US soldier in Maduro betting scandal",
+   "summary": "Prosecutors allege insider trading, wire fraud, and misuse of classified data on Polymarket.",
+   "link": "https://www.aljazeera.com/economy/2026/12/7/trial-begins-for-us-soldier-in-maduro-betting-scandal?traffic_source=rss",
    "also": [],
    "also_links": [],
    "sources_count": 1,
@@ -201,6 +460,27 @@
    "title": "Parents stunned, advocates 'disturbed' by photos of bullied schoolgirl",
    "summary": "A Queensland Catholic school failed to tell the parents of a student with disabilities that a photo of their child on the toilet was being circulated online.",
    "link": "https://www.abc.net.au/news/2026-12-08/alleged-cyberbullying-incident-of-townsville-catholic-schoolgirl/107458646",
+   "also": [
+    "Australian Broadcasting Corporation"
+   ],
+   "also_links": [
+    "https://news.google.com/rss/articles/CBMiswFBVV95cUxONW44dUl0elBRUHRhU3dmV0tBVE91LWN4dHhxSE5Gb1VYc0pjczZiYTVSbHh3RkVxbHA1ZUhDZTdZLVZKSTBIckR2MXBoSU8tVVo5TlBFaHpCMi0ydmY5OGRqOEVhVjNkX2NaRW1zSGRNRVFBbGVRZ2c4YmViQ014R0pzNmhocGt1OVZEeklMbTlTclZTUWp3VmdxUGEwbTNtemZoc3RSM1NIQzdoakJKOVYxYw?oc=5"
+   ],
+   "sources_count": 2,
+   "confirmed": true
+  },
+  {
+   "hash": "569f9448666dec04eb7947014799d997",
+   "published": "2026-12-08T00:55+05:00",
+   "time_tashkent": "00:55",
+   "region": "США",
+   "type": "smi",
+   "source": "The Hill",
+   "feed": "The Hill",
+   "paywall": false,
+   "title": "Watchdog cries foul over Trump plan to use TikTok settlement for DC projects",
+   "summary": "An environmental watchdog group is hitting back on the Trump administration’s plan to use the $300 million from the TikTok settlement to fund the planned triumphal arch and other construction projects around Washington, D.C. Public Employees for Envi",
+   "link": "https://thehill.com/policy/energy-environment/6264074-tiktok-settlement-trump-dc-projects-kennedy-center-arch/",
    "also": [],
    "also_links": [],
    "sources_count": 1,
@@ -275,6 +555,57 @@
    "confirmed": false
   },
   {
+   "hash": "e03b4a2ac276ce66dc8a1287574070e0",
+   "published": "2026-12-08T00:52+05:00",
+   "time_tashkent": "00:52",
+   "region": "МИР",
+   "type": "smi",
+   "source": "AP News",
+   "feed": "AP",
+   "paywall": false,
+   "title": "White House taps $300M from TikTok settlement to pay for Trump’s construction projects in Washington",
+   "summary": "White House taps $300M from TikTok settlement to pay for Trump’s construction projects in Washington&nbsp;&nbsp;AP News",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNVTIyQUJ5R21QUG1MVHZJbDVaNTBfNm9NbGxzSF9UTWdrNThFZHp1aUhKM3g5cHM1R0hSUHNHTFc3ejBzTF8wc19ZSV84bHNsd0pzZzRRMHNSbUtzYlRpdFIwci01dGxldTV3UEJnSGhCYmg2aXptTUY2TjIyQzQ2bTNnWXFMODN4Q0VwWmJMNU81cXNMcFAtSTJha19JS1k?oc=5",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": false
+  },
+  {
+   "hash": "6ad32c06052cef70750c5797615d484e",
+   "published": "2026-12-08T00:52+05:00",
+   "time_tashkent": "00:52",
+   "region": "США",
+   "type": "smi",
+   "source": "The Hill",
+   "feed": "The Hill",
+   "paywall": false,
+   "title": "ICC open to talks with US over Trump sanctions but vows to protect independence",
+   "summary": "The International Criminal Court (ICC) on Monday passed a resolution to open itself up to talking with the U.S. over President Trump's sanctions toward the international court, but it vowed to protect its independence. All 125 member states of the IC",
+   "link": "https://thehill.com/policy/international/6263937-icc-passes-us-sanctions-resolution/",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": false
+  },
+  {
+   "hash": "00d0837d33493dcc4da6ee63a01a855c",
+   "published": "2026-12-08T00:51+05:00",
+   "time_tashkent": "00:51",
+   "region": "БВ",
+   "type": "smi",
+   "source": "GNews/Залив: СМИ и агентства",
+   "feed": "GNews/Залив: СМИ и агентства",
+   "paywall": false,
+   "title": "GCC Sec Gen: Iranian attacks and Houthi assaults constitute blatant violation of GCC states’ sovereignty - وكالة أنباء البحرين",
+   "summary": "GCC Sec Gen: Iranian attacks and Houthi assaults constitute blatant violation of GCC states’ sovereignty&nbsp;&nbsp;وكالة أنباء البحرين",
+   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQWVE2dlEwVF9DMEVFQTFKU3gyTTd3R3RLdnlLRnk0d0tsR1lNb1hrREdUQzYwa3JDVVhud2dJeV9oSWNKbVhRZVBPVjJnTDUzTG5nUEItRUJQT1h1Nm9zN0xJOFMyY0ZoQ2NvNTNpbW4tcS1wbkRSYUtmaE9uckc5LWdlWF9ibERwN2h0eC0yai1UUTk0UmxuekM5c25hd3N6bU9BRGFVTC1BUjU3Tks1TTJOMU4zMWpETjkyaTBlN1BtelpwQk1kQ0JIOEtENGlXT3JVNEV1VVBsX3NJTzkxTmJSM29HX0kwdndRRUNlSV91eTgwcEZoRzNhNFA?oc=5",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": false
+  },
+  {
    "hash": "f64f9b7c2d80940981c71a6f4414402a",
    "published": "2026-12-08T00:50+05:00",
    "time_tashkent": "00:50",
@@ -326,6 +657,23 @@
    "confirmed": false
   },
   {
+   "hash": "4031bfb18f7f02ab40c92b2531ea31ee",
+   "published": "2026-12-08T00:49+05:00",
+   "time_tashkent": "00:49",
+   "region": "США",
+   "type": "smi",
+   "source": "The Hill",
+   "feed": "The Hill",
+   "paywall": false,
+   "title": "Live updates: Senate returns with possible shutdown days away; Vance explains use of TikTok settlement",
+   "summary": "Congress will work this week to keep the lights on before government funding expires on Friday. Lawmakers are looking at a giant funding bill that would include a continuing resolution, the farm bill and the annual defense funding bill. Among the com",
+   "link": "https://thehill.com/homenews/administration/6262415-live-updates-trump-government-funding-nvidia/",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": false
+  },
+  {
    "hash": "4ebdeea48f948e2d376ce7e023819552",
    "published": "2026-12-08T00:48+05:00",
    "time_tashkent": "00:48",
@@ -337,10 +685,14 @@
    "title": "Wall Street drops as AI growth worries mount, Tesla tumbles",
    "summary": "",
    "link": "https://www.investing.com/news/economy-news/sp-dow-futures-drift-as-investors-reassess-ai-trade-before-fed-meet-5070398",
-   "also": [],
-   "also_links": [],
-   "sources_count": 1,
-   "confirmed": false
+   "also": [
+    "Reuters"
+   ],
+   "also_links": [
+    "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSGpWN0Y1bUNFR3Y2RHEySTRFTy1JWEhVWmNXSTk2X1YtY2VXNmV5LWVMajJlNlFDQlFuQkU1Rkl1UmtEQW4zaGN0c2NDaVhHU3FfcXdhU01rSmxkQUd2ZG9xWmhhblAtWmV3c2xXczlmZ3hDQW42RWdlaW42SGVSQTRka0R6YlpQTlFKMklkV0RuM0JKMG51RHJZcXdYMGx0N3VfNFE1OUZRa3FxYkE?oc=5"
+   ],
+   "sources_count": 2,
+   "confirmed": true
   },
   {
    "hash": "dfe91a4a55e022e580edd6e4aa5ca828",
@@ -354,10 +706,16 @@
    "title": "Trump warns Democrats against a shutdown",
    "summary": "Ahead of a Friday deadline to avert a shutdown, Trump said Democrats’ “priorities are totally misguided.”",
    "link": "https://www.politico.com/live-updates/2026/12/07/congress/trump-shutdown-democrats-2026-01196326",
-   "also": [],
-   "also_links": [],
-   "sources_count": 1,
-   "confirmed": false
+   "also": [
+    "Hindustan Times",
+    "The Hill"
+   ],
+   "also_links": [
+    "https://news.google.com/rss/articles/CBMikgJBVV95cUxOWlotVlVMWjA5QnRjOENjZXpfZnp5Z2U4V3FxQnh2dkc0TVVNOGJZM0JUd2ZZYmpDVk53VlFIWkpnQkZTOGJyeEx2cjNYRVNvMHh1SzBNcmxTQnRuRTFsY3ZfOEkzeFN0Nk5VV29xanlrazlqZHFZU09MaHQ4cDFKTDdKaVJjTGFBYS1GTFQ5QmIybS1JcEhwQXcwTE53dTF2YXZpSmxyeng2N09sNTdiMnROX3VJXzIzeDhKZGpsZk5yNElxeGhuRGt1dEhUdDFvNkxJSEtGcC1hR3EtQUNsQWpZRzNVVjlEOW00akNxVVFIMEVrUmFtQnpoWTlsWnNIWHZuSWI0SmdwTEoyYTJSRkZR0gGXAkFVX3lxTE53a0l6S0pEYVBEaWtxZ1ZKVVpnVTZ6b01kR29RbE1qVkdTdDhNWnBrQW5zNzVvcWVob3lCWDFPWVlxX0RnbTZiTHpmbFpGamo2elhmY21fWlJnYTNNWDk5aGtWWmlRX3BMM2kwXzlhWFFjc09JRTdFSng2RG1VSTE4SkxEVzZWZk1zOFd5Z19ZYVE3cjZjdzFPd1Y4WVBWQ0ZCbGRCd3lqak9HTlBuRU1qd1dYcldoVE16T2pHck1yU0RMVU1MZGw3TlpqbEpHVjRQdkw0cVZXdjBESUtoa1VYemhDLWd6VmpETktCVmRPYk9ubDdRUllWdlp2dXljU3ZoQ3ZSTFEwZ3dWZ2JOUXBDamlYcm9wRQ?oc=5",
+    "https://thehill.com/homenews/6263993-trump-warns-troop-foreign-aid-withdrawals-shutdown/"
+   ],
+   "sources_count": 3,
+   "confirmed": true
   },
   {
    "hash": "c274edd524cbce8d31b4dbae7d9ed7db",
@@ -405,10 +763,14 @@
    "title": "Belgium police launch hunt for woman who escaped prison disguised as daughter",
    "summary": "Belgium police launch hunt for woman who escaped prison disguised as daughter&nbsp;&nbsp;The Straits Times",
    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOWUNGM1dvckJjMzl6RjRHVlJaNUdqeEU1ZTQ0OU9SSVJxU1ZvTGRpX2ttMmVJYjhKQUJNN1k0d05fS3hBZjFYQ1ZmTXFNdERFVFFCSF90TUE1MDgxbEdYUGQ5eGlxbDdvTllvTnlqMkdIMHExMWNPeTZwWWU2U1oyZ2RQNi1ISzMzQ0xQZEN1OWFzTjJ4QlNfTXhZSHgyZzdvR0pJdEhtS2JNR2U1eUhINFEyVW51X1JXRUxJ?oc=5",
-   "also": [],
-   "also_links": [],
-   "sources_count": 1,
-   "confirmed": false
+   "also": [
+    "Cyprus Mail"
+   ],
+   "also_links": [
+    "https://news.google.com/rss/articles/CBMisgFBVV95cUxPamc5cHRkY19tMUxFcGlQZUNYRUNvOHZ4QVg3UkZ3VXAyRFJub1dJemxIeTFDMl9Pb2I1N004dkpHWkotMWVUcmVEWjB5bEFQQ254aGw4cUtMOFBLdVhYbXRvQmFlY2M1TzlxRDVZaTdIRlpxUmxVRzgxZHdzMEpkTWU2MXdDMmtZaHlhQzF6YnpkM2dHR1djUzBHNGUteTRLZ0ZwUFVqNkNGSjlZdEVmSmRR?oc=5"
+   ],
+   "sources_count": 2,
+   "confirmed": true
   },
   {
    "hash": "159db40fdecb8b790314b6f6e29c2a42",
@@ -422,6 +784,23 @@
    "title": "More than 100 states sign declaration to uphold rules of war amid rising global violations",
    "summary": "Dec 7 (Reuters) - More than 100 states agreed on Monday to a declaration aimed at preserving the rules of war after governments voiced alarm at growing violations in conflicts around the world.\"We are forced to acknowledge that the human cost and wid",
    "link": "https://www.al-monitor.com/originals/2026/12/more-100-states-sign-declaration-uphold-rules-war-amid-rising-global-violations",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": false
+  },
+  {
+   "hash": "cba1c242cccb4df25056b289238eb71e",
+   "published": "2026-12-08T00:46+05:00",
+   "time_tashkent": "00:46",
+   "region": "США",
+   "type": "smi",
+   "source": "AP News",
+   "feed": "GNews/Home-US",
+   "paywall": false,
+   "title": "Tesla and SpaceX call off potentially biggest merger ever after failing to agree on a price",
+   "summary": "Tesla and SpaceX call off potentially biggest merger ever after failing to agree on a price&nbsp;&nbsp;AP NewsKalshi traders caught holding ‘worthless’ Tesla-SpaceX merger tickets after deal talks fail&nbsp;&nbsp;CNBCSpaceX and Tesla abandon merger, ",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQYTdyV29hZkd4dllIMVR5bEJ0XzNrNjFDNUVUTWJ4U21fb0txbk1DSF9qMW83ZnFKREtaZzZDd0dYSThUR1BpdWxURlRjb0huY1l2TDlia3M2ZjNJMXJxWjYzWndoMDlSLV9IaG1QVDdEOEFSaFI3OE14em9VdGd5T1dmQTByMjY5dVRmWGloUVNJLXYtb0Fn?oc=5",
    "also": [],
    "also_links": [],
    "sources_count": 1,
@@ -479,6 +858,23 @@
    "confirmed": false
   },
   {
+   "hash": "2a98ca1137146d36a7d682eb19fe800a",
+   "published": "2026-12-08T00:44+05:00",
+   "time_tashkent": "00:44",
+   "region": "США",
+   "type": "smi",
+   "source": "The Hill",
+   "feed": "The Hill",
+   "paywall": false,
+   "title": "Mississippi governor calls special session for legislative redistricting",
+   "summary": "Mississippi Gov. Tate Reeves (R) announced on Monday that he would be calling a special session to consider redistricting the state’s legislative maps, an announcement that came after the Magnolia State’s lawmakers passed a new state Supreme Court ma",
+   "link": "https://thehill.com/homenews/campaign/6264039-reeves-calls-legislative-redistricting-session/",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": false
+  },
+  {
    "hash": "ed3eb11fb029f88d28b7c31eeef4e3b9",
    "published": "2026-12-08T00:43+05:00",
    "time_tashkent": "00:43",
@@ -507,10 +903,14 @@
    "title": "Hundreds of lithium-ion battery fires prompt Christmas warning",
    "summary": "The Queensland Fire Department says lithium-ion batteries have caused 280 fires this year.",
    "link": "https://www.abc.net.au/news/2026-12-08/qld-lithium-ion-batteries-fire-warning/107471888",
-   "also": [],
-   "also_links": [],
-   "sources_count": 1,
-   "confirmed": false
+   "also": [
+    "Australian Broadcasting Corporation"
+   ],
+   "also_links": [
+    "https://news.google.com/rss/articles/CBMikAFBVV95cUxQeTdESmtQQXp1TUhDU2FUVVpXVTRzbENEaEFlTnhXY09xQWN6YkJPVy0yRjRMVU1hdU1OdHBrWGUwbGdHdVdsb2xpUmxOSjBHOHVKUUJMbVdkSzJteHZTVUt0b0QzRnBOMTZsdnk4SEFZNkNOT1NIczlWNnNxaE04MzRaSVRqaXN3cC1yRmMxdW8?oc=5"
+   ],
+   "sources_count": 2,
+   "confirmed": true
   },
   {
    "hash": "3ba0ced2ee0dc891be2c3b5d15eb8459",
@@ -615,6 +1015,23 @@
    "confirmed": false
   },
   {
+   "hash": "6dfd01d2172060ca36bdfa6b5be9077b",
+   "published": "2026-12-08T00:41+05:00",
+   "time_tashkent": "00:41",
+   "region": "МИР",
+   "type": "pay",
+   "source": "Bloomberg.com",
+   "feed": "GNews/Платные: Bloomberg/WaPo/Economist",
+   "paywall": true,
+   "title": "Nasdaq 100 Falls 2% as Nvidia Leads Tech Selloff: Markets Wrap",
+   "summary": "Nasdaq 100 Falls 2% as Nvidia Leads Tech Selloff: Markets Wrap&nbsp;&nbsp;Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPUkltcHZPbzdfblRtWFl6XzlkMlNDbTJXc3hUc3VvMzFaRmR3Rko2MlZ2QjFmb3JVanFDVUZISDZKcW5zcUE1QU9XSTNVQnc5TnJWRVY5MXhlcVpTVHd4Qk5RYVJlRmthcUFXUnJNcEJkcjF5bkNlUW5XdzdvcUJfeEctU3dnOGNxclJpTFlnTXpmcE5mRVJzSXA1RVBHT2ZpNnpickFXdm5MN1JYUzRoZTEwQ1o?oc=5",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": false
+  },
+  {
    "hash": "a0632d9af2a8379a9acdc6558054af6b",
    "published": "2026-12-08T00:40+05:00",
    "time_tashkent": "00:40",
@@ -711,6 +1128,23 @@
    "title": "'Can't Afford' AI Gaps in National Security, Says Miriam Vogel",
    "summary": "Miriam Vogel, CEO of EqualAI, said that she is seeing a 'gap' in national security in the AI industry, where key tenants of national security are entrusted to one individual in a company such as Nvidia's Jensen Huang. Vogel said that's 'not a place w",
    "link": "https://www.bloomberg.com/news/videos/2026-12-07/-can-t-afford-ai-gaps-in-national-security-says-vogel-video",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": false
+  },
+  {
+   "hash": "a9d38529f6b82de3d13804b3f7480b2b",
+   "published": "2026-12-08T00:37+05:00",
+   "time_tashkent": "00:37",
+   "region": "БВ",
+   "type": "gos",
+   "source": "GNews/Госагентства Ближнего Востока",
+   "feed": "GNews/Госагентства Ближнего Востока",
+   "paywall": false,
+   "title": "Al-Ittihad Loses 4-2 to UAE's Al-Wasl in AFC Champions League Elite - وكالة الأنباء السعودية",
+   "summary": "Al-Ittihad Loses 4-2 to UAE's Al-Wasl in AFC Champions League Elite&nbsp;&nbsp;وكالة الأنباء السعودية",
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9FYldBQzhnb1RtVWRhRlVySjVjSU51M1VpTHQyYkNDemxpMjVVS2pEa3dEOTRMTlFIMnNMbTZKSG1oYUtMVHBJcFRR?oc=5",
    "also": [],
    "also_links": [],
    "sources_count": 1,
@@ -834,10 +1268,14 @@
    "title": "Trump threatens to cut off Ukraine, pull troops from around world if government shuts down",
    "summary": "Trump threatens to cut off Ukraine, pull troops from around world if government shuts down&nbsp;&nbsp;CNNTrump warns shutdown would force troop withdrawals, cuts to foreign aid&nbsp;&nbsp;The HillTrump Threatens Troop, Ukraine Aid Cuts If Government ",
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNN0hUTk1rcGdDeF9IT2kycEJRcUxReGZTQl9zbVNEdHpOcUU1dnVuMFkxbENOYVVTOW44Z0NzdVJ6d094dTJ1cTZrYnk3MV8wUUs3dm5SZWNydkFCeWJYYzRvOHpVLXRLOWNOOEtJVDdoLVJPQ3lhczBsLXFmSEpjYg?oc=5",
-   "also": [],
-   "also_links": [],
-   "sources_count": 1,
-   "confirmed": false
+   "also": [
+    "KIMT"
+   ],
+   "also_links": [
+    "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOUDdkWjI1Z2xMT09jQmJzZmFIcHBxT0k4SGNIdlI4YkFPNjUyMTVSbEVkQ0pCWjZpX2d3VFRZZWhPNG00LWdpeXhILUJmSjNEQ1hZOUU0LTNvc21WSXRPMGpnU3U0R0MwWFdZU2gtazlOaUtmUzVZSnJyYmtKcksxQU1OdUQyNEp0STN1SzlQcmdkR1prTzJINkFJQ1NwUHAtOVhldWpZNFNNQjU0REZYUWxvck1lT0x2SXYxN2dMb2REdVoxTUp1bXRNdUtJOVpQUW5qRUVkdWpSVU1peVRHY0lrMXpUaWtlNmRHMDlSMlBDOGRMWnVfRQ?oc=5"
+   ],
+   "sources_count": 2,
+   "confirmed": true
   },
   {
    "hash": "f33fc5b69faf5739c73d007371182307",
@@ -925,23 +1363,6 @@
    "confirmed": false
   },
   {
-   "hash": "9ba0e732e27f8fdad4ca092c9b9872c8",
-   "published": "2026-12-08T00:28+05:00",
-   "time_tashkent": "00:28",
-   "region": "ЕВ",
-   "type": "smi",
-   "source": "Agerpres",
-   "feed": "GNews/СМИ Польши и Центральной Европы",
-   "paywall": false,
-   "title": "PM Niculescu: Romania deserves OECD membership; trade consensus hoped for soon",
-   "summary": "PM Niculescu: Romania deserves OECD membership; trade consensus hoped for soon&nbsp;&nbsp;Agerpres",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObUR1YWpBZlBLbkxaVXZrcEt1TDVySmU2V0dEZ05tWWJMMzdKVzBoWHR6Q0x5ZEl5bUxfREZ5dk9mS29lNWpyZHFqSW5LOXVpNzBfMmRFNGFRazVLUmdXZ1hEQXBKdGpGWmhENXNPeUNvSDJfbjV4RTZjLTB5Q0I3VzJkNk5NLTVPenJsaUZhS1dybE41VTVVeGRCVm9jeHFkb2t6TThCYnlvZzZlMnppVzRTRXBXbktqdXZHbGppcHNIUQ?oc=5",
-   "also": [],
-   "also_links": [],
-   "sources_count": 1,
-   "confirmed": false
-  },
-  {
    "hash": "6219dbf61e75256ea94d54317772f163",
    "published": "2026-12-08T00:28+05:00",
    "time_tashkent": "00:28",
@@ -970,6 +1391,23 @@
    "title": "Vance Defends His Role in Urging Nvidia Board to Rehire Huang",
    "summary": "Vice President JD Vance defended his role in helping Nvidia Corp.’s Jensen Huang return to the company amid national security concerns, saying that the embattled chief executive officer was not the target of a federal probe.",
    "link": "https://www.bloomberg.com/news/articles/2026-12-07/vance-says-huang-not-facing-probe-amid-questions-on-ceo-s-return",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": false
+  },
+  {
+   "hash": "9ba0e732e27f8fdad4ca092c9b9872c8",
+   "published": "2026-12-08T00:28+05:00",
+   "time_tashkent": "00:28",
+   "region": "ЕВ",
+   "type": "smi",
+   "source": "Agerpres",
+   "feed": "GNews/СМИ Польши и Центральной Европы",
+   "paywall": false,
+   "title": "PM Niculescu: Romania deserves OECD membership; trade consensus hoped for soon",
+   "summary": "PM Niculescu: Romania deserves OECD membership; trade consensus hoped for soon&nbsp;&nbsp;Agerpres",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObUR1YWpBZlBLbkxaVXZrcEt1TDVySmU2V0dEZ05tWWJMMzdKVzBoWHR6Q0x5ZEl5bUxfREZ5dk9mS29lNWpyZHFqSW5LOXVpNzBfMmRFNGFRazVLUmdXZ1hEQXBKdGpGWmhENXNPeUNvSDJfbjV4RTZjLTB5Q0I3VzJkNk5NLTVPenJsaUZhS1dybE41VTVVeGRCVm9jeHFkb2t6TThCYnlvZzZlMnppVzRTRXBXbktqdXZHbGppcHNIUQ?oc=5",
    "also": [],
    "also_links": [],
    "sources_count": 1,
@@ -1146,23 +1584,6 @@
    "confirmed": false
   },
   {
-   "hash": "5824413988812645edab88f206d816b7",
-   "published": "2026-12-08T00:18+05:00",
-   "time_tashkent": "00:18",
-   "region": "ЕВ",
-   "type": "smi",
-   "source": "RTE.ie",
-   "feed": "GNews/СМИ Европы",
-   "paywall": false,
-   "title": "'No such intervention was made by me' - Minister",
-   "summary": "'No such intervention was made by me' - Minister&nbsp;&nbsp;RTE.ie",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOYjQyWUJ1SldxYzc1VjZBczR1aDR5VDlOalh5ckhGdlZfeGdoVzZ6dDVSWXdIX0VQNEtOc0ItLWNBZkxYaGVIYUxiYndMeVU0dWd0RWhCbkpyX1liWmZsQUw3UFNNcDFuVHhpSFVQd2ZUcHpVd2VZdnYwV1ZDVnRMSA?oc=5",
-   "also": [],
-   "also_links": [],
-   "sources_count": 1,
-   "confirmed": false
-  },
-  {
    "hash": "f4ea0e82e39675ebfceeff1dfe00e103",
    "published": "2026-12-08T00:18+05:00",
    "time_tashkent": "00:18",
@@ -1174,6 +1595,23 @@
    "title": "How Making a Simple Painkiller Became a Test of Europe’s Industrial Might",
    "summary": "An effort to produce the active ingredient in Tylenol has turned into an object lesson: Achieving self-sufficiency in critical parts of the economy is really hard.",
    "link": "https://www.wsj.com/health/pharma/how-making-a-simple-painkiller-became-a-test-of-europes-industrial-might-6b9624c8?mod=rss_worldnews",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": false
+  },
+  {
+   "hash": "5824413988812645edab88f206d816b7",
+   "published": "2026-12-08T00:18+05:00",
+   "time_tashkent": "00:18",
+   "region": "ЕВ",
+   "type": "smi",
+   "source": "RTE.ie",
+   "feed": "GNews/СМИ Европы",
+   "paywall": false,
+   "title": "'No such intervention was made by me' - Minister",
+   "summary": "'No such intervention was made by me' - Minister&nbsp;&nbsp;RTE.ie",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOYjQyWUJ1SldxYzc1VjZBczR1aDR5VDlOalh5ckhGdlZfeGdoVzZ6dDVSWXdIX0VQNEtOc0ItLWNBZkxYaGVIYUxiYndMeVU0dWd0RWhCbkpyX1liWmZsQUw3UFNNcDFuVHhpSFVQd2ZUcHpVd2VZdnYwV1ZDVnRMSA?oc=5",
    "also": [],
    "also_links": [],
    "sources_count": 1,
@@ -1277,6 +1715,23 @@
    "confirmed": true
   },
   {
+   "hash": "3afe8131bd8b352349f5409a1694228a",
+   "published": "2026-12-08T00:16+05:00",
+   "time_tashkent": "00:16",
+   "region": "ЕВ",
+   "type": "ofic",
+   "source": "GNews/ЕС и НАТО",
+   "feed": "GNews/ЕС и НАТО",
+   "paywall": false,
+   "title": "PVGIS tool - EU JRC - European Union - re.jrc.ec.europa.eu",
+   "summary": "PVGIS tool - EU JRC - European Union&nbsp;&nbsp;re.jrc.ec.europa.eu",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9KU1pSaW9qc2dwb2RqNDczOGJQbHFtLThRY3lqMVlwYWEwN2d1cTh2Yi01R3Q2S2I2N2xWU0wzM1pCZWI5V2xKT1NBZ29oWHB5VHVKVHZHdjNDODU3LUpPZA?oc=5",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": true
+  },
+  {
    "hash": "acb11b51b1a7d238111e931e3402d7d6",
    "published": "2026-12-08T00:15+05:00",
    "time_tashkent": "00:15",
@@ -1315,6 +1770,23 @@
    "confirmed": false
   },
   {
+   "hash": "b3bd266fb293516ff41fc066e1c1149d",
+   "published": "2026-12-08T00:15+05:00",
+   "time_tashkent": "00:15",
+   "region": "США",
+   "type": "ofic",
+   "source": "U.S. Department of War (.gov)",
+   "feed": "GNews/Власть США",
+   "paywall": false,
+   "title": "Bringing Them Home: The Work Behind a Disinterment",
+   "summary": "Bringing Them Home: The Work Behind a Disinterment&nbsp;&nbsp;U.S. Department of War (.gov)",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcVh1YXVPYjVFMUI4NkJyNk5NNU9Sc3BMUEVWYmc3UGltYXU0OHpxTHFMZU9ZWkxkcWVUdF9hUVFxY2dNWjJBbHpyVlBRcEtlU1Q5ZHFGcGtTRHJfVTNBbWxQcTVBaGFYSXI0M2RSTHJWdkpFaU5ncDVFTmFRWWptNzRqTHpOYWdRVElfekhITUFEVnZYS1pZcXF6c1BDejQ0NXhKWHFYejl5Wi1Iak16RXhUNA?oc=5",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": true
+  },
+  {
    "hash": "2f5e5451babd29229694ba78dc8bb1c0",
    "published": "2026-12-08T00:15+05:00",
    "time_tashkent": "00:15",
@@ -1333,23 +1805,6 @@
     "https://www.cbc.ca/news/world/belgian-woman-prison-escape-swap-daughter-9.7451336?cmp=rss"
    ],
    "sources_count": 2,
-   "confirmed": true
-  },
-  {
-   "hash": "b3bd266fb293516ff41fc066e1c1149d",
-   "published": "2026-12-08T00:15+05:00",
-   "time_tashkent": "00:15",
-   "region": "США",
-   "type": "ofic",
-   "source": "U.S. Department of War (.gov)",
-   "feed": "GNews/Власть США",
-   "paywall": false,
-   "title": "Bringing Them Home: The Work Behind a Disinterment",
-   "summary": "Bringing Them Home: The Work Behind a Disinterment&nbsp;&nbsp;U.S. Department of War (.gov)",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcVh1YXVPYjVFMUI4NkJyNk5NNU9Sc3BMUEVWYmc3UGltYXU0OHpxTHFMZU9ZWkxkcWVUdF9hUVFxY2dNWjJBbHpyVlBRcEtlU1Q5ZHFGcGtTRHJfVTNBbWxQcTVBaGFYSXI0M2RSTHJWdkpFaU5ncDVFTmFRWWptNzRqTHpOYWdRVElfekhITUFEVnZYS1pZcXF6c1BDejQ0NXhKWHFYejl5Wi1Iak16RXhUNA?oc=5",
-   "also": [],
-   "also_links": [],
-   "sources_count": 1,
    "confirmed": true
   },
   {
@@ -1381,6 +1836,23 @@
    "title": "Dozens reported killed in second day of clashes in Somalia",
    "summary": "Heavy fighting in southwestern Somalia has killed at least 20 people, although reports of casualty figures vary widely.",
    "link": "https://www.aljazeera.com/news/2026/12/7/dozens-reported-killed-in-second-day-of-clashes-in-somalia?traffic_source=rss",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": false
+  },
+  {
+   "hash": "1abe9344cdca139a68b6a820252364e2",
+   "published": "2026-12-08T00:13+05:00",
+   "time_tashkent": "00:13",
+   "region": "США",
+   "type": "smi",
+   "source": "MarketWatch",
+   "feed": "GNews/Home-US",
+   "paywall": false,
+   "title": "Stock Market Today: Dow off nearly 300 points, S&P 500 and Nasdaq lower as selloff in Nvidia, Tesla stocks hurt tech — live updates",
+   "summary": "Stock Market Today: Dow off nearly 300 points, S&amp;P 500 and Nasdaq lower as selloff in Nvidia, Tesla stocks hurt tech — live updates&nbsp;&nbsp;MarketWatchStock market today: Nasdaq, S&amp;P 500, and Dow slide as chip stocks fall, bitcoin stabiliz",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxObDhsLVJTTzliZzVfM1FOZXAxUkNfQlJ0RHl6T0xzNkJiaE5laTBqNjBKRTNLS1oxS1YzNUs5YWgtd1hJTFB3MndBdE9PT2dCWlVBTmZXMHA1UU1YSGl5TnN4YzRBeTR4YUd3WUZULXNqa1pwb2F6eEh6X0J4Q2tuc01HZ083UTIxaU9zRV81VlB3ZXZwa0haT28zYm0tVW9wYS1oTUM1bDJNTGNfUEpYVlVKNzFyOU5Xb20tSWNka0dVOGtrUDdnYUNMamNHS29XRjRLaw?oc=5",
    "also": [],
    "also_links": [],
    "sources_count": 1,
@@ -1423,23 +1895,6 @@
    "title": "Carney seeks bigger majority as Canada votes in six byelections",
    "summary": "Carney seeks bigger majority as Canada votes in six byelections&nbsp;&nbsp;RTL Today",
    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQN1lQdk9tSDBlREFjYXU2THNtTmJwcDBVR3RvUHZrVjREUldVNzdhRk9rZzFoYUNNYTZGTDF5NlJ6OGF1ZGxwSW9Yb3ItYmJCWHhYdGlpNExoUWFqdDA3NDMxaEIxcm96aC1EV2loTDQ1alRCM3RIdTRuYVJaOW5xV0JxZ3VUeWpiTldBS1BEV3JwSTJiRnhockpIa24taXBLSDJ3SmJ2aUdrZw?oc=5",
-   "also": [],
-   "also_links": [],
-   "sources_count": 1,
-   "confirmed": false
-  },
-  {
-   "hash": "1abe9344cdca139a68b6a820252364e2",
-   "published": "2026-12-08T00:13+05:00",
-   "time_tashkent": "00:13",
-   "region": "США",
-   "type": "smi",
-   "source": "MarketWatch",
-   "feed": "GNews/Home-US",
-   "paywall": false,
-   "title": "Stock Market Today: Dow off nearly 300 points, S&P 500 and Nasdaq lower as selloff in Nvidia, Tesla stocks hurt tech — live updates",
-   "summary": "Stock Market Today: Dow off nearly 300 points, S&amp;P 500 and Nasdaq lower as selloff in Nvidia, Tesla stocks hurt tech — live updates&nbsp;&nbsp;MarketWatchStock market today: Nasdaq, S&amp;P 500, and Dow slide as chip stocks fall, bitcoin stabiliz",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxObDhsLVJTTzliZzVfM1FOZXAxUkNfQlJ0RHl6T0xzNkJiaE5laTBqNjBKRTNLS1oxS1YzNUs5YWgtd1hJTFB3MndBdE9PT2dCWlVBTmZXMHA1UU1YSGl5TnN4YzRBeTR4YUd3WUZULXNqa1pwb2F6eEh6X0J4Q2tuc01HZ083UTIxaU9zRV81VlB3ZXZwa0haT28zYm0tVW9wYS1oTUM1bDJNTGNfUEpYVlVKNzFyOU5Xb20tSWNka0dVOGtrUDdnYUNMamNHS29XRjRLaw?oc=5",
    "also": [],
    "also_links": [],
    "sources_count": 1,
@@ -1569,23 +2024,6 @@
    "confirmed": true
   },
   {
-   "hash": "3f649a4b783a5016b88f3f173b7b5d9e",
-   "published": "2026-12-08T00:06+05:00",
-   "time_tashkent": "00:06",
-   "region": "МИР",
-   "type": "smi",
-   "source": "WWLTV.com",
-   "feed": "GNews/World-US",
-   "paywall": false,
-   "title": "15 charged in federal racketeering case tied to 10 New Orleans-area murders",
-   "summary": "15 charged in federal racketeering case tied to 10 New Orleans-area murders&nbsp;&nbsp;WWLTV.comAlleged west bank gang Young Glock Slingers indicted on federal RICO charges, authorities say&nbsp;&nbsp;FOX 8 Local First15 charged in New Orleans gang-r",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQaUN1OElzT2ctZTR3b19WMDJQWVhJZmpXMjhsTDdXQ1JOX0dLY19SVmhsdENiSEo4Y25KdFdCMHhGSnB0YUQwRWM0ZUdpcjV5cDFhTTNnVHlvSnYxRGNMZFp3V2RiYk10bEhZdWZsVXNmU2VTSFFoLXExSVBKY3k5SmRIejI5YkhuampIanBoMFY4MDBhQkY3Qjg4VUFOdVEwazlzZERiUHNLT3JwTmNFZndKM194UHdiVTVQRC1aaEVtaXBWVUhqYkRPMGlvMkRpb1VKb2IzbjZkemFRbHZ5dg?oc=5",
-   "also": [],
-   "also_links": [],
-   "sources_count": 1,
-   "confirmed": false
-  },
-  {
    "hash": "af75a171c8e39d00fb5e5711ab16484a",
    "published": "2026-12-08T00:06+05:00",
    "time_tashkent": "00:06",
@@ -1597,6 +2035,23 @@
    "title": "Tinubu greets Oyakhilome on birthday",
    "summary": "Tinubu greets Oyakhilome on birthday&nbsp;&nbsp;Premium Times Nigeria",
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPblNMcW15a1JBTk9OcnY0NGxIZ05fdjVuNlFhN09aVFo0R09qTnlJNEMwU1E5a0oxX2RGV1MySzBsZ3d3bkc2bEp2Smpjb19xR3pqVGE2QVg5Q0psdW9seFJuMHZwX3FLR19SME04cDd0Mjk1c3JMWGkyVU1oSjFaZ0RVNEtETHNRd3dFVzYtYXctQlhnM3FRVnFB?oc=5",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": false
+  },
+  {
+   "hash": "3f649a4b783a5016b88f3f173b7b5d9e",
+   "published": "2026-12-08T00:06+05:00",
+   "time_tashkent": "00:06",
+   "region": "МИР",
+   "type": "smi",
+   "source": "WWLTV.com",
+   "feed": "GNews/World-US",
+   "paywall": false,
+   "title": "15 charged in federal racketeering case tied to 10 New Orleans-area murders",
+   "summary": "15 charged in federal racketeering case tied to 10 New Orleans-area murders&nbsp;&nbsp;WWLTV.comAlleged west bank gang Young Glock Slingers indicted on federal RICO charges, authorities say&nbsp;&nbsp;FOX 8 Local First15 charged in New Orleans gang-r",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQaUN1OElzT2ctZTR3b19WMDJQWVhJZmpXMjhsTDdXQ1JOX0dLY19SVmhsdENiSEo4Y25KdFdCMHhGSnB0YUQwRWM0ZUdpcjV5cDFhTTNnVHlvSnYxRGNMZFp3V2RiYk10bEhZdWZsVXNmU2VTSFFoLXExSVBKY3k5SmRIejI5YkhuampIanBoMFY4MDBhQkY3Qjg4VUFOdVEwazlzZERiUHNLT3JwTmNFZndKM194UHdiVTVQRC1aaEVtaXBWVUhqYkRPMGlvMkRpb1VKb2IzbjZkemFRbHZ5dg?oc=5",
    "also": [],
    "also_links": [],
    "sources_count": 1,
@@ -1633,13 +2088,15 @@
    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOaWZYS3djUzhPQUZfUUxHakEyZjUyZVNIRUpYa3B0bUcyUWNFWDdhWHhDVWxkVjRTNFRhNlh0YU41QjROSXhuQXYzSWQ4ZTlWVDdIM0lYUy1nQVRlWlRZdVJKa214Q196czVuVF9oMHhWRDltejBjN29Ob2VrQ3ZVd2xzbDY?oc=5",
    "also": [
     "RTL Today",
-    "The Hill"
+    "The Hill",
+    "CNA"
    ],
    "also_links": [
     "https://news.google.com/rss/articles/CBMirgFBVV95cUxOcHJvTlBUMDVUZXV3Z29kdGc0QURWWWJzYkh5a1lhd19vNDFxaXV6QUVMMkpsR0UtVVZNc1R2cFo0U1d0Wk5pZmo2ZVlpNG95eVVWT29zSmljS2prZVg3Ri1BbzZaNVJuWEZOa3p6NU5qSHBYalJwaURyOGt6SU1RTjZER3hRRkxTOGVld3FBcmhBbnpIbWZrRzlXc3lYR2ZYZWJSNmYtMWJtZ0kzVHc?oc=5",
-    "https://thehill.com/homenews/administration/6264019-vance-defends-trump-arch-funding/"
+    "https://thehill.com/homenews/administration/6264019-vance-defends-trump-arch-funding/",
+    "https://www.channelnewsasia.com/world/trump-tiktok-settlement-washington-arch-build-6618541"
    ],
-   "sources_count": 3,
+   "sources_count": 4,
    "confirmed": true
   },
   {
@@ -1654,6 +2111,44 @@
    "title": "Britain to give Ukraine more long-range missiles, Burnham says as Zelenskyy visits",
    "summary": "Britain to give Ukraine more long-range missiles, Burnham says as Zelenskyy visits&nbsp;&nbsp;AP News",
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQRF9HRjIzN283ZDBySW1vQUVVcm9OUUd1SVIyaTNhTGxCR2haQnliQmhBb01OTlpKaXBfN3VTMTlqcENZTF8zS1EwQVNZLUxWYVBlaWJ3V1hBTDJ4LWprVWYxeHBXa2sxM3hQeEhQYXJNNHNUTFVQVEI0ZUNpSWF6U3g2ZWNtdDFhODQtYjAwWVhWSmFPWFVqNklwZHhyazg?oc=5",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": false
+  },
+  {
+   "hash": "5eeb36d969d9d8ec1160bddeb331c51f",
+   "published": "2026-12-08T00:05+05:00",
+   "time_tashkent": "00:05",
+   "region": "АТР",
+   "type": "smi",
+   "source": "GNews/Афганистан, Пакистан, Индия",
+   "feed": "GNews/Афганистан, Пакистан, Индия",
+   "paywall": false,
+   "title": "- The Indian Express",
+   "summary": "&nbsp;&nbsp;The Indian Express",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxON1BGT1dxdkVFVXpUV08waVFQUTV2SkwxODR5WGNRRVd5SE9hbE8wMUNmWFRfcE5kWExHRmFPYl9FSGhiYzFacmtTYUxpcGJ2T3lfT1A1N2Z1X1h3WGt1MzY0VXNJWldSZFZKdW9yNXdjd2NqYkdtXzZMYW1FT3NXOWZGeFUyLVFYdUk1Nw?oc=5",
+   "also": [
+    "The Daily Star"
+   ],
+   "also_links": [
+    "https://news.google.com/rss/articles/CBMiygFBVV95cUxNYldyX1VvMi1SMUl5WGc0UmlIb2pLWmR2OHhrSGJoMmZpeVF0c25oVjRuXzNpckNPWDkxbTMwbnczOUhkM3lxbnFETWVpZk9WZlBBTUVWYUl1WEFMejBnWlJxdXE4OGxGVUlXcnBxVG81ek56V1MxX1d6V0RuWVl4QlRyQjRoS1JfaFBQT3ZBS0xqZzBIX2FvbzhjcGI0cEFkbW52TlAxckNGMHNEdERvWk00NEpxcWY0VUtXU3Z1UkF0dW9sOWZlSVVR?oc=5"
+   ],
+   "sources_count": 2,
+   "confirmed": true
+  },
+  {
+   "hash": "4d3c2858d58dec9dd4dd88d73f2e2760",
+   "published": "2026-12-08T00:05+05:00",
+   "time_tashkent": "00:05",
+   "region": "США",
+   "type": "smi",
+   "source": "Axios",
+   "feed": "GNews/СМИ США",
+   "paywall": false,
+   "title": "2028's thirstiest presidential prospect: Ro Khanna",
+   "summary": "2028's thirstiest presidential prospect: Ro Khanna&nbsp;&nbsp;Axios",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBCczFjZU81cEtOSEVINzQ1M3gyXzVWcl96WktXYlphRTJmVlIwRzk3SnBfZXFvMjRIS2NfdlpwVmFXYUxqZ3NzYTktUy1TckVLck5TYVBZc0NQNUF5TTZpSnJsYWxRempvZVRkVkN1ZWtQTDlaNEE?oc=5",
    "also": [],
    "also_links": [],
    "sources_count": 1,
@@ -1681,29 +2176,6 @@
    "confirmed": true
   },
   {
-   "hash": "2258a23c031da4d1ae47455151e6ba38",
-   "published": "2026-12-08T00:04+05:00",
-   "time_tashkent": "00:04",
-   "region": "БВ",
-   "type": "smi",
-   "source": "Rocky Mount Telegram",
-   "feed": "GNews/Mideast",
-   "paywall": false,
-   "title": "Israel’s parliament to vote within 7 days on a coalition government, and other Mideast news",
-   "summary": "Israel’s parliament to vote within 7 days on a coalition government, and other Mideast news&nbsp;&nbsp;Rocky Mount Telegram",
-   "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNREtsTVNoZEZDbTl2emxSRlVsUkY4bXNYd3hkT0lQaGxTdTZxbGd3b3FPYjYySGd1NDJzZV83bmNFRHNnNjVTQVBPV1AxQk5uOGZGdHg1RHNlVGJUZ21QOTFjUTJYbm0zSnBTV3ZvZmNkUmttak5tMU9ydmEwTnA1UEhPaWlOUDJjbHltLUo5RnpfMTFsTGpwaU1TeU5OUFdPUlI5c28xek41cVkySXk3QjdFMmd5T0tpc19UQlNBaUtERUhBcW9CazRHTGExMDJjcmJ4V1A0Njk5OU1OcUhzSGNMUjBnbzVIaEJhZGlkNDF3WWIzcXNZRVlFc0ZjTFZ1d0xyZzk3bWdqcDN5QWFuaw?oc=5",
-   "also": [
-    "Post Register",
-    "GNews/СМИ Ближнего Востока"
-   ],
-   "also_links": [
-    "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNTUh6TkU4OHlOc2hrQkNQcC1BZ1BwMFlwRWdRT3JBWnpwbkNZN1o0TjVseklHeDYxbTRrTmY1d0IwU2pkdkV3VlFlWWozRW5wUi1wc2E3ZkVyeGw0eXhSNjN0V2RfS3hoSzg2RFFXblVSVnpYbFBBNzc4ckNlX0lMTGozbHZHYkJ4b2VHZktpYlprNTFMaktnT1AwS0xScHRGa3c0MFZscnNScDNPemdBcnJPT0QyekxNeU9fdFVoUUI0RFhjakhRbUJSNG9xSzBmR0M1WUx5QVowQkZta3A2YTBiQzBBcF8xTy1JWnQwa1VNclU3RnRRTVVnbFdPdw?oc=5",
-    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE10eVRkXzEybTE0Q3ZpUVExa1JYc2tVc3poY25XaW85VTNBQ3JDQzl2WTFxaWZ1VWhIOFFVaVcxQjYzemoxU1ZCZUVTbkFfY1dI?oc=5"
-   ],
-   "sources_count": 3,
-   "confirmed": true
-  },
-  {
    "hash": "c7f7f8e84dc1599a7fd8ae9ffac07bf2",
    "published": "2026-12-08T00:04+05:00",
    "time_tashkent": "00:04",
@@ -1718,6 +2190,31 @@
    "also": [],
    "also_links": [],
    "sources_count": 1,
+   "confirmed": true
+  },
+  {
+   "hash": "2258a23c031da4d1ae47455151e6ba38",
+   "published": "2026-12-08T00:04+05:00",
+   "time_tashkent": "00:04",
+   "region": "БВ",
+   "type": "smi",
+   "source": "Rocky Mount Telegram",
+   "feed": "GNews/Mideast",
+   "paywall": false,
+   "title": "Israel’s parliament to vote within 7 days on a coalition government, and other Mideast news",
+   "summary": "Israel’s parliament to vote within 7 days on a coalition government, and other Mideast news&nbsp;&nbsp;Rocky Mount Telegram",
+   "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNREtsTVNoZEZDbTl2emxSRlVsUkY4bXNYd3hkT0lQaGxTdTZxbGd3b3FPYjYySGd1NDJzZV83bmNFRHNnNjVTQVBPV1AxQk5uOGZGdHg1RHNlVGJUZ21QOTFjUTJYbm0zSnBTV3ZvZmNkUmttak5tMU9ydmEwTnA1UEhPaWlOUDJjbHltLUo5RnpfMTFsTGpwaU1TeU5OUFdPUlI5c28xek41cVkySXk3QjdFMmd5T0tpc19UQlNBaUtERUhBcW9CazRHTGExMDJjcmJ4V1A0Njk5OU1OcUhzSGNMUjBnbzVIaEJhZGlkNDF3WWIzcXNZRVlFc0ZjTFZ1d0xyZzk3bWdqcDN5QWFuaw?oc=5",
+   "also": [
+    "Post Register",
+    "GNews/СМИ Ближнего Востока",
+    "Boston Herald"
+   ],
+   "also_links": [
+    "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNTUh6TkU4OHlOc2hrQkNQcC1BZ1BwMFlwRWdRT3JBWnpwbkNZN1o0TjVseklHeDYxbTRrTmY1d0IwU2pkdkV3VlFlWWozRW5wUi1wc2E3ZkVyeGw0eXhSNjN0V2RfS3hoSzg2RFFXblVSVnpYbFBBNzc4ckNlX0lMTGozbHZHYkJ4b2VHZktpYlprNTFMaktnT1AwS0xScHRGa3c0MFZscnNScDNPemdBcnJPT0QyekxNeU9fdFVoUUI0RFhjakhRbUJSNG9xSzBmR0M1WUx5QVowQkZta3A2YTBiQzBBcF8xTy1JWnQwa1VNclU3RnRRTVVnbFdPdw?oc=5",
+    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE10eVRkXzEybTE0Q3ZpUVExa1JYc2tVc3poY25XaW85VTNBQ3JDQzl2WTFxaWZ1VWhIOFFVaVcxQjYzemoxU1ZCZUVTbkFfY1dI?oc=5",
+    "https://news.google.com/rss/articles/CBMingFBVV95cUxPQXhEYXpJaXJNamZJanc5aWdnVVZSMnNFbGV3ZlNLRGp6LUlXOVB4ZmFnSjNLTE5ObkQtQ1JYdGRXQm93cGNjS1dkTm5qcVJQUHNYQ25adFo2aXBrSFBuYzlPOXhQZVNZWGZQNEVnTDhHWC1rUFlBM1kxYnVaUEp0MGd5OUxrYmRwbzNHWkItQTAwWVUxRzJMMXhrUThRdw?oc=5"
+   ],
+   "sources_count": 4,
    "confirmed": true
   },
   {
@@ -1769,14 +2266,16 @@
    "also": [
     "Investing.com",
     "Anadolu Ajansı",
-    "Reuters"
+    "Reuters",
+    "SCMP"
    ],
    "also_links": [
     "https://www.investing.com/news/stock-market-news/vance-says-nvidia-ceo-huang-is-not-under-us-investigation-5071638",
     "https://news.google.com/rss/articles/CBMixwFBVV95cUxNYlpMbHhjME9hYVBxb25tckpwdUtlYjM1UlQxd1Y1QllfTkhjVGJ5aEtGYVlWR1JZZ0hGbkhGYTNmMllSYXVjbVVtRVVFa28tZWdJVHZHWDNUTGdHMEkyYmd0NW9MeDRTT0xNcllLcFI1VlJYM01fbkV2LU1FTjdvSXJVenZ5aW9zSlZLVUI5NVA2MFlKRGlsb202Z1FXMDdFbUF3SXFFUjlKQ1BPRXd3cVg0ZnZKdllsU2RwdFpETUN0LUpqTkZj?oc=5",
-    "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcS03ZXV6eEgwdXNUQ0ZvUWdmM3Eza0RJTlhsWTM0cVZPdV9zdnZmNW9lOWF6TjZCN21OVXB1aGVzVk9WZUhDZzdwQ0RIaTdkTGFSUWdHd0J5V1lPeXRfX1MzcTZxRnF5WnZRdVV1Q1o0eGd1MHhnc2hkWGNpcFlUMmVtel9IbU9VMlRrbUZsem5Kc1ZBdnRHOE1LMWQwaENQMlA0YzI5eC1oanl3OUNBSA?oc=5"
+    "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcS03ZXV6eEgwdXNUQ0ZvUWdmM3Eza0RJTlhsWTM0cVZPdV9zdnZmNW9lOWF6TjZCN21OVXB1aGVzVk9WZUhDZzdwQ0RIaTdkTGFSUWdHd0J5V1lPeXRfX1MzcTZxRnF5WnZRdVV1Q1o0eGd1MHhnc2hkWGNpcFlUMmVtel9IbU9VMlRrbUZsem5Kc1ZBdnRHOE1LMWQwaENQMlA0YzI5eC1oanl3OUNBSA?oc=5",
+    "https://www.scmp.com/news/world/united-states-canada/article/3377195/us-told-nvidias-jensen-huang-he-not-under-investigation-vance-says"
    ],
-   "sources_count": 4,
+   "sources_count": 5,
    "confirmed": true
   },
   {
@@ -1842,6 +2341,23 @@
    "title": "Congress announces deal to require aircraft tracking systems after deadly DCA crash",
    "summary": "Congress on Monday announced a new compromise bill that will require all military and civilian aircraft to use tracking systems in a crowded airspace in response to the deadly crash between an Army helicopter and a commercial jet near Washington, D.C",
    "link": "https://thehill.com/policy/transportation/6263766-congress-announces-aviation-safety-bill/",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": false
+  },
+  {
+   "hash": "11efa2f9f8eb2c3d286bd9d09b66ae8b",
+   "published": "2026-12-08T00:00+05:00",
+   "time_tashkent": "00:00",
+   "region": "США",
+   "type": "smi",
+   "source": "YouTube",
+   "feed": "GNews/СМИ США",
+   "paywall": false,
+   "title": "Sen. Chuck Schumer retiring from Senate in 2028",
+   "summary": "Sen. Chuck Schumer retiring from Senate in 2028&nbsp;&nbsp;YouTube",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNWTBLZFVRV2tUSDZWeG5XeFJfR2FkMGJWcHZheWF4TVl0MlNhLV9yOUR4OWRKOWlLYWlVMXl5Mm9qSUlUX0ZBNkN6UTJ2R3gtdXpzQWNSeFFEZXo2UW1zZWcwRF91M3Q2NWhEMlQ0dDZFNGowNFJpRTZETjI5T2ZkMjlfbFNySnhHREpyaXpwY3NtT0FoUTk4UTRXOA?oc=5",
    "also": [],
    "also_links": [],
    "sources_count": 1,
