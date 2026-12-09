@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T03:09:10.068413+05:00",
+  "updated": "2026-12-10T03:21:58.610135+05:00",
   "items": [
     {
       "hash": "67be8f72cced73c9edad52ce301c4dc2",
@@ -281,21 +281,6 @@
       "sources_count": 1
     },
     {
-      "hash": "28cd27ddc183bcb1d1747f67a617e14b",
-      "title": "Число жертв среди гражданского населения Украины достигло самого высокого уровня с момента вторжения в 2022 году",
-      "original_title": "Ukraine Civilian Casualties Rise to Highest Since 2022 Invasion",
-      "rss_summary": "Civilian casualties in Ukraine rose to the highest level since the opening phase of Russia’s 2022 full-scale invasion, according to the United Nations, as Moscow ramps up air strikes.",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-09/ukraine-civilian-casualties-rise-to-highest-since-2022-invasion",
-      "source": "Bloomberg Politics",
-      "score": 7,
-      "score_raw": 10,
-      "weight": 4,
-      "status": "new",
-      "ts": "2026-12-09T23:18:50.293371+05:00",
-      "age_min": 15.1,
-      "sources_count": 1
-    },
-    {
       "hash": "a1ad2eb7af5ca01c5f77e4715010189f",
       "title": "ФРС США повышает процентные ставки, несмотря на чрезвычайное давление Трампа",
       "original_title": "U.S. Fed raises interest rates despite extraordinary Trump pressure",
@@ -395,6 +380,21 @@
         "The Globe and Mail"
       ],
       "sources_count": 2
+    },
+    {
+      "hash": "d843646d39b4340d2953f26a7d18424c",
+      "title": "США призывают трейдеров и судовладельцев отправлять больше нефти через Ормузский пролив",
+      "original_title": "US urges traders and shipowners to send more oil through Strait of Hormuz",
+      "rss_summary": "American officials ask companies to transport larger volumes of crude through the strategic waterway despite attacks by Iran",
+      "link": "https://www.ft.com/content/bee86882-cb78-49b4-8955-45af0e9ea78f?syn-25a6b1a6=1",
+      "source": "FT",
+      "score": 6,
+      "score_raw": 9,
+      "weight": 4,
+      "status": "new",
+      "ts": "2026-12-10T03:17:43.266240+05:00",
+      "age_min": 90.8,
+      "sources_count": 1
     },
     {
       "hash": "20c81a48a01bab4dbf4e538cbbb892e7",
@@ -757,18 +757,33 @@
       "sources_count": 1
     },
     {
-      "hash": "c6089b99001d394ab82522807bead955",
-      "title": "Германия: Мерц обещает защищать права всех, включая меньшинства",
-      "original_title": "Germany: Merz vows to protect rights of everyone, including minorities",
-      "rss_summary": "Germany: Merz vows to protect rights of everyone, including minorities&nbsp;&nbsp;Deutsche WelleWhen the Far Right Wins in Germany, It’s Different&nbsp;&nbsp;The New York TimesGermany's Political Mainstream Prepares for Life With the AfD&nbsp;&nbsp;U.S. News & World ReportFar right takes power in German state for first time since World War Two&nbsp;&nbsp;BBCGermany shaken as AfD wins post as state governor, a first for a far-right party since Nazis&nbsp;&nbsp;AP News",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOR0loNzhPVjB1YThxRHNCZ2pJbUd3MHgxMFFZcmI4enJjZFNFQWRsNzdnTUh6SlZVUDQ4MG5jcndDd0kyR1U3WHBkM3JFQkNMT2RrNlYxenF2b0plR1g4bm1nVUd0TlRVWVJubHY0VDJrMjFqNG5ITlRfOVdKVVZLY1JSV245T3FfLTRFMTduUHQtZjJYVzFYZFlsYjd6eGFWYXRaNXQzWQ?oc=5",
-      "source": "Deutsche Welle",
-      "score": 6,
-      "score_raw": 10,
+      "hash": "8f1b94fcbdd6a38817f83a8644543efc",
+      "title": "Вэнс уравновешивает Силиконовую долину, Китай ястребы в разгроме Nvidia",
+      "original_title": "Vance balances Silicon Valley, China hawks in Nvidia debacle",
+      "rss_summary": "Presented by Equinix {beacon} Technology Technology The Big Story  Vance balances Silicon Valley, China hawks in Nvidia debacle As the Trump administration faces questions about its role in the reinstatement of Nvidia CEO Jensen Huang, Vice President Vance is walking a fine line between his allies in Silicon Valley and China hawks in Washington. ©...",
+      "link": "https://thehill.com/newsletters/technology/6270133-vance-balances-silicon-valley-china-hawks-in-nvidia-debacle/",
+      "source": "The Hill",
+      "score": 5,
+      "score_raw": 8,
       "weight": 4,
       "status": "new",
-      "ts": "2026-12-09T23:18:36.213353+05:00",
-      "age_min": 29.9,
+      "ts": "2026-12-10T03:18:26.697306+05:00",
+      "age_min": 11.9,
+      "sources_count": 1
+    },
+    {
+      "hash": "be3921d1fb30188f9132cbec5294b64c",
+      "title": "Решение Федеральной резервной системы, как оно было: Центральный банк поднимает процентные ставки, политики бросают вызов Трампу с ястребиными прогнозами",
+      "original_title": "Federal Reserve decision as it happened: Central bank lifts interest rates, Policymakers defy Trump with hawkish projections",
+      "rss_summary": "Fed increases borrowing costs for second time in 2026 despite president’s demands for deep cuts",
+      "link": "https://www.ft.com/content/9e89dbbc-e6db-44ba-81f9-fdd5bbde9e6a?syn-25a6b1a6=1",
+      "source": "FT",
+      "score": 5,
+      "score_raw": 7,
+      "weight": 4,
+      "status": "new",
+      "ts": "2026-12-10T03:17:43.258349+05:00",
+      "age_min": 10.9,
       "sources_count": 1
     },
     {
@@ -784,21 +799,6 @@
       "status": "new",
       "ts": "2026-12-10T03:05:26.813192+05:00",
       "age_min": 100.6,
-      "sources_count": 1
-    },
-    {
-      "hash": "b813bae1f2766ceb9bb2e5f77d2e17b7",
-      "title": "Рубио говорит, что давление США лишит Иран возможности платить своим силам безопасности",
-      "original_title": "Rubio says US pressure will leave Iran unable to pay its security forces",
-      "rss_summary": "“That day will come,\" Secretary of State Marco Rubio told Al-Monitor, saying \"economic campaigns take time.\"",
-      "link": "https://www.al-monitor.com/originals/2026/12/rubio-says-us-pressure-will-leave-iran-unable-pay-its-security-forces",
-      "source": "Al-Monitor",
-      "score": 5,
-      "score_raw": 8,
-      "weight": 4,
-      "status": "new",
-      "ts": "2026-12-10T03:05:06.519583+05:00",
-      "age_min": 53.4,
       "sources_count": 1
     }
   ]
