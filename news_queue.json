@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T05:54:01.873474+05:00",
+  "updated": "2026-12-09T06:10:24.830123+05:00",
   "items": [
     {
       "hash": "91857efc2187d28291b2e9ff3d36cd3c",
@@ -66,21 +66,6 @@
       "status": "new",
       "ts": "2026-12-09T04:33:10.389801+05:00",
       "age_min": 111.2,
-      "sources_count": 1
-    },
-    {
-      "hash": "d537fac3731e52ee7ab44506209f998b",
-      "title": "ФРС столкнулась с гневом Трампа, готовясь к очередному повышению процентных ставок",
-      "original_title": "Fed Faces Trump’s Wrath With Another Interest Rate Hike on Tap",
-      "rss_summary": "Kevin Warsh owes his job as chair to the president, but he has vowed to steer the central bank clear of politics.",
-      "link": "https://www.bloomberg.com/news/newsletters/2026-12-08/fed-faces-trump-s-wrath-with-another-interest-rate-hike-on-tap",
-      "source": "Bloomberg Politics",
-      "score": 7,
-      "score_raw": 10,
-      "weight": 4,
-      "status": "new",
-      "ts": "2026-12-09T02:05:02.536514+05:00",
-      "age_min": 1.0,
       "sources_count": 1
     },
     {
@@ -157,6 +142,24 @@
       "ts": "2026-12-09T03:18:41.376425+05:00",
       "age_min": 35.7,
       "sources_count": 1
+    },
+    {
+      "hash": "a88ea23c7f200da7f07821f09d73b3c8",
+      "title": "Эта последняя ошибка Трампа, самого старого президента, когда-либо избранного, вызывает серьезную обеспокоенность.",
+      "original_title": "This latest mistake by Trump, the oldest president ever elected, is seriously concerning",
+      "rss_summary": "It’s one thing for the president to have the diet of a teenage stoner, but it’s another for a geriatric who can’t remember what happened four weeks earlier to have the nuclear codes.",
+      "link": "https://www.smh.com.au/world/north-america/this-latest-mistake-by-trump-the-oldest-president-ever-elected-is-seriously-concerning-20261209-p61kxc.html?ref=rss&utm_medium=rss&utm_source=rss_world",
+      "source": "Sydney Morning Herald",
+      "score": 8,
+      "score_raw": 10,
+      "weight": 3,
+      "status": "new",
+      "ts": "2026-12-09T06:05:31.970079+05:00",
+      "age_min": 8.0,
+      "also": [
+        "The Age"
+      ],
+      "sources_count": 2
     },
     {
       "hash": "398f4bb5644f624923dd702234f7d26e",
@@ -345,24 +348,6 @@
       "sources_count": 2
     },
     {
-      "hash": "7cfd6d3b42e9d2f05e178faf1296972e",
-      "title": "Американский солдат, обвиняемый в том, что заработал 400 тысяч долларов на ставках на захват Мадуро, предстанет перед судом",
-      "original_title": "US soldier accused of making $400K on Maduro capture bets heads to trial",
-      "rss_summary": "The U.S. soldier who prosecutors allege made $400,000 off a Polymarket trade regarding the capture of Venezuelan President Nicolás Maduro is set to head to trial this week in Manhattan.  Gannon Ken Van Dyke was a soldier stationed at Fort Bragg who was accused by federal officials of using classified information to make the prediction...",
-      "link": "https://thehill.com/regulation/court-battles/6267017-soldier-polymarket-insider-trading-trial/",
-      "source": "The Hill",
-      "score": 6,
-      "score_raw": 8,
-      "weight": 4,
-      "status": "new",
-      "ts": "2026-12-09T02:05:20.997186+05:00",
-      "age_min": 23.0,
-      "also": [
-        "Bloomberg Tech"
-      ],
-      "sources_count": 2
-    },
-    {
       "hash": "3413db931a0cfbf851149ee04f52936b",
       "title": "Акции растут в преддверии решения ФРС, поскольку опасения по поводу искусственного интеллекта сохраняются",
       "original_title": "Stocks Rebound Ahead of Fed Decision as AI Concerns Persist",
@@ -379,6 +364,36 @@
         "BigGo Finance"
       ],
       "sources_count": 2
+    },
+    {
+      "hash": "f31ad83dd3a8c949fde3750d3ea9d8de",
+      "title": "Губернатор Фергюсон закрывает CBP доступ к данным водителей штата Вашингтон. Некоторые говорят, что этого недостаточно",
+      "original_title": "Gov. Ferguson shuts down CBP access to WA driver data. Some say it's not enough",
+      "rss_summary": "Gov. Ferguson shuts down CBP access to WA driver data. Some say it's not enough&nbsp;&nbsp;The Seattle TimesGov. Ferguson issues executive order restricting CBP access to Washington driver data&nbsp;&nbsp;KING5.comFerguson's new executive order blocks CBP accounts from state driver, vehicle data&nbsp;&nbsp;KOMOWA Gov. Bob Ferguson blocks federal border protection accounts from state vehicle records&nbsp;&nbsp;KIRO 7 News SeattleGov. Ferguson restricts federal access to driver data after writing ",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZ1lqaUJ0N1VlT1JKRzFUY3dxQTJEcW5TcmJjVEVURHRYRjMyX0pKRm12MTBBd211MDNoVVhscjBhNXFFMEVqR1hnbDZCVnFEWW1YY1VUR3FLclQzUVJmSVFrd1B1XzZNR01HMXVfai1qRWJrTlpXM3ZKa1BkLXppa0x1clJ1Y2M0VnplRXFwdEhmOEo1ck9fcElLWQ?oc=5",
+      "source": "The Seattle Times",
+      "score": 5,
+      "score_raw": 5,
+      "weight": 4,
+      "status": "new",
+      "ts": "2026-12-09T06:05:04.728959+05:00",
+      "age_min": 56.3,
+      "sources_count": 1
+    },
+    {
+      "hash": "131d6d2a0e78cbce8bce34065a330047",
+      "title": "Пелоси призывает к «преобразовательным» действиям на следующем Конгрессе, поскольку она готовится уйти в отставку",
+      "original_title": "Pelosi calls for ‘transformational’ action in next Congress as she prepares to retire",
+      "rss_summary": "Democratic Party titan wants lawmakers to ‘change how our country works so that it works for everyone’",
+      "link": "https://www.ft.com/content/66aef22d-8994-4120-be03-9e99f1e5f94d?syn-25a6b1a6=1",
+      "source": "FT",
+      "score": 5,
+      "score_raw": 7,
+      "weight": 4,
+      "status": "new",
+      "ts": "2026-12-09T06:04:48.896886+05:00",
+      "age_min": 13.7,
+      "sources_count": 1
     },
     {
       "hash": "df6daedbb2861bf75b5db7abda8a995a",
@@ -681,79 +696,52 @@
       "sources_count": 1
     },
     {
-      "hash": "f70c549550d6d73d6df108b7efe07c85",
-      "title": "Трамп объявил теракт в Форт-Худе террористическим актом, насчитал 14 жертв, включая неродившегося ребенка",
-      "original_title": "Trump declares Fort Hood attack act of terrorism, counts 14 victims, including unborn baby",
-      "rss_summary": "Trump declares Fort Hood attack act of terrorism, counts 14 victims, including unborn baby&nbsp;&nbsp;KDNL",
-      "link": "https://news.google.com/rss/articles/CBMigwNBVV95cUxQZDA3SWlhTU14TnhqalgtNUxEXzIzMGh6V1lQTjZ4aENyVmZ1MlRzOWY5eF8ySXBRaUdYOTlPTUtDTjNXNE52LVE0V2dzZDY1OE5fQloxYmJVdl9iWkp2Vkx5ZjdJMktsT3hWRklJZkhFWHZfME0wSlJKSTd6cUxERHNZbTdFUVNlU3ZNUjE3TFNEbFNYRFhpZ29DQVRtR2ZiQWJTNHNQdnVPN2xxbG0tQ1dmbjlQbUpxb2VueFhWaXFfT0ZBWUJoR0Z1V2pSMXo3bjlETEZ6dTNob3hmWUEwTk9NQnJGTW9Rb0dLOUYzajRTak9DVF9mT2d3a1haNUd6aW5TNmgyV3hEWnpJa3Q0WmdxOTNnVzJXVENORUNMR1FEbDdTRWNsR0lBdm5vR0VUNWROb0Z6ZXhwX3pIMmZicmVjenRaTk9xTkZPUXoySDVhcHY3UUJFU2lMdFNxOG9VVXFPY3hzMVZEVGMtaHJUMjhiYVhSRGVGWk8yN0pzRHlhMzg?oc=5",
-      "source": "KDNL",
-      "score": 5,
-      "score_raw": 8,
-      "weight": 4,
+      "hash": "4540a555dc24f4e78f3287dd88e507d2",
+      "title": "Экспорт СПГ может поднять цены на канадский газ до уровня США, а не Азии",
+      "original_title": "LNG Exports Could Lift Canadian Gas Prices to U.S. Levels, Not Asia's",
+      "rss_summary": "Canada's new LNG export plants are likely to raise what Canadians pay for natural gas, but not to anywhere near what Asia and Europe pay. Gas in Alberta now costs less than half the U.S. price and about one-twentieth of what Asian buyers pay for LNG. LNG Canada, the country's only operating export terminal, can ship about 1.8 Bcf/d, less than a tenth of Canadian production. When the Iran war pushed Asian LNG prices to their highest since December 2022 in September, Alberta prices stayed below 2 ",
+      "link": "https://oilprice.com/Energy/Natural-Gas/LNG-Exports-Could-Lift-Canadian-Gas-Prices-to-US-Levels-Not-Asias.html",
+      "source": "OilPrice",
+      "score": 6,
+      "score_raw": 10,
+      "weight": 3,
       "status": "new",
-      "ts": "2026-12-09T02:05:24.825968+05:00",
-      "age_min": 11.4,
+      "ts": "2026-12-09T06:05:38.614783+05:00",
+      "age_min": 5.6,
       "sources_count": 1
     },
     {
-      "hash": "2cadcfed37a055097b8c007df489fab7",
-      "title": "Трамп защищает финансируемый из частных источников бальный зал Белого дома как «подарок Америке»",
-      "original_title": "Trump defends privately funded White House ballroom as a 'gift to America'",
-      "rss_summary": "Trump defends privately funded White House ballroom as a 'gift to America'&nbsp;&nbsp;KATV",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOaWI5OGRhYUlKUFptZ0c1ekJBX3lSSTdRSXB6VDRaUE5teTNReTFuYXBvVVZSbWh6OGUwVEFIVVBOeVlmN0EyVlZrZ25VOFFOZE1Xa0dETUc0TUV4NTVyMWgxSV9mTk9LeU1YNW15VlpvVGVqUnY4TllLRndKNWxFb3htOGNxQWlZcHRHdDF3ZlBEa3RJWWMxdm1OaUlkRDFuSjVwYjNweG1BSGU3clc1eHA4ak11TXkxV3MybThZRHA2eHJsZGd6WnNaWQ?oc=5",
-      "source": "KATV",
-      "score": 5,
+      "hash": "58b3b40ee6628be7e9700946ac97b047",
+      "title": "Самый большой неудачник: война Трампа с миром не будет запланирована",
+      "original_title": "The biggest loser: Trump’s war on the world is not going to plan",
+      "rss_summary": "The biggest loser: Trump’s war on the world is not going to plan&nbsp;&nbsp;The Age",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQbGJOLTdzejZQWjlTYVFkOG5JYWNBbnJpMkJoVU1FUkoyZUNsMWtMZExaeXBVcDlZdVBnRE95REtBcnRfWjd4QjdVRUI4ck1LaGZ2cjdaYTE1cTJ0bWRIZjlMdmt6Q180VFJJVFJ6U05DYUJnNFgzSnFXQ2F5UTlJUEJPeE1YQ1lHNElRTWVmcmV1cVkxcXpQM056X2l6SGMyNjdCb1d4WFA3REROeWJSNTdHaTVPTHdPT3J4X25qdjdiNWpqRHFhaEJPbw?oc=5",
+      "source": "The Age",
+      "score": 6,
+      "score_raw": 10,
+      "weight": 3,
+      "status": "new",
+      "ts": "2026-12-09T06:05:32.532608+05:00",
+      "age_min": 6.8,
+      "sources_count": 1
+    },
+    {
+      "hash": "027316b5bbb65e2d82e9679d34db4ac5",
+      "title": "Внешние державы призвали прекратить разжигание напряженности в проливе",
+      "original_title": "External powers urged to stop fueling Strait tensions",
+      "rss_summary": "External powers urged to stop fueling Strait tensions&nbsp;&nbsp;China Daily Global Edition",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNaVM0ZDNoMXhqN002dFdwTkp6dWg2dTlabGdVNUl2Yi1ZbFEwTGxtTzZuZEdsS1NSOE14a0h3ZHhhckFGalJidHE5VWZQMmIyN0JZRXJaTVRUVGI1b1VtOFF4QVhLdUZVelFjS253cHZYbHR3WThDdW80ZVdRZXk4N0tB?oc=5",
+      "source": "China Daily Global Edition",
+      "score": 6,
       "score_raw": 5,
-      "weight": 4,
+      "weight": 3,
       "status": "new",
-      "ts": "2026-12-09T02:05:24.823725+05:00",
-      "age_min": 106.7,
-      "sources_count": 1
-    },
-    {
-      "hash": "2f20b4c174b7d56e73b8bfd66a375284",
-      "title": "Республиканец в Сенате отвергает угрозу Трампа отказаться от военной поддержки США",
-      "original_title": "Senate Republican rips Trump's threat to pull US military support",
-      "rss_summary": "Senate Republican rips Trump's threat to pull US military support&nbsp;&nbsp;KEYE",
-      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNSndVMWdnd2Y3QjU0TE1YeDRVM2F4SDExLU9NWmQxOUdrZGdjUFV4eXdYeUt0NVhLb0lyV2wybWs0MHlybDNCS1pjQ0czMWY5bHhGN3RoUUpveWNKU0U0al9JM3lLTFg2bXJIclg5cGtoYUdjdlVEN3hQcGpfQXRMU0dwOE56RnVWWFVXV1c0Vm9hd0laZTFwMVVNLUdRV3lpT0V6aDdUVThPVkVmYml3V1Y1cElwQWJsd041SFhyOE90LTJIR3RJVFFpekgydWZ4M194V2ZPcmdiSjg?oc=5",
-      "source": "KEYE",
-      "score": 5,
-      "score_raw": 7,
-      "weight": 4,
-      "status": "new",
-      "ts": "2026-12-09T02:05:24.821556+05:00",
-      "age_min": 15.5,
-      "sources_count": 1
-    },
-    {
-      "hash": "28a20b0139ab394a49f523467f823107",
-      "title": "Обама вспоминает предупреждение Маска об искусственном интеллекте в 2015 году",
-      "original_title": "Obama recounts 2015 warning from Musk on AI",
-      "rss_summary": "Former President Obama said that tech mogul Elon Musk warned him about artificial intelligence (AI) a little over a decade ago during a White House discussion. “In 2015, Elon Musk calls, and this is obviously pre-MAGA, pre-DOGE Elon. This is SpaceX and Tesla and clean energy Elon,” Obama told The New York Times’s Ezra Klein...",
-      "link": "https://thehill.com/policy/technology/6266903-obama-remembers-musk-ai-warning/",
-      "source": "The Hill",
-      "score": 5,
-      "score_raw": 7,
-      "weight": 4,
-      "status": "new",
-      "ts": "2026-12-09T02:05:20.994636+05:00",
-      "age_min": 22.9,
-      "sources_count": 1
-    },
-    {
-      "hash": "70bc971fff660f350e62e5ff4ccf5c61",
-      "title": "Нетаньяху призывает своих сторонников завтра протестовать против новой коалиции возле Кнессета",
-      "original_title": "Netanyahu urges supporters to protest new coalition outside Knesset tomorrow",
-      "rss_summary": "Israeli Prime Minister Benjamin Netanyahu on Tuesday called on his supporters to protest against the new political coalition set up by his political opponent Gadi Eisenkot outside the Knesset Wednesday night. \"We must do everything we can to stop it,\" Israel's longest serving prime minister said in a video message to supporters, according to the...",
-      "link": "https://thehill.com/policy/international/6266838-netanyahu-opposes-eisenkot-coalition/",
-      "source": "The Hill",
-      "score": 5,
-      "score_raw": 7,
-      "weight": 4,
-      "status": "new",
-      "ts": "2026-12-09T02:05:20.989987+05:00",
-      "age_min": 17.7,
-      "sources_count": 1
+      "ts": "2026-12-09T06:05:01.901765+05:00",
+      "age_min": 11.6,
+      "also": [
+        "China Daily"
+      ],
+      "sources_count": 2
     },
     {
       "hash": "b23eac7c54d73e48254bc28b5c9c102a",
@@ -768,6 +756,21 @@
       "status": "new",
       "ts": "2026-12-09T05:33:18.856096+05:00",
       "age_min": 5.3,
+      "sources_count": 1
+    },
+    {
+      "hash": "07dddb5579bd56ac1a6038f0f6046d33",
+      "title": "Фьючерсы на акции США падают из-за повышения ставок ФРС, в центре внимания Nvidia",
+      "original_title": "U.S. stock futures dip with Fed rate hike, Nvidia filing in focus",
+      "rss_summary": "",
+      "link": "https://www.investing.com/news/stock-market-news/us-stock-futures-dip-with-fed-rate-hike-nvidia-filing-in-focus-5075119",
+      "source": "Investing.com",
+      "score": 5,
+      "score_raw": 8,
+      "weight": 3,
+      "status": "new",
+      "ts": "2026-12-09T06:05:38.301971+05:00",
+      "age_min": 26.7,
       "sources_count": 1
     }
   ]
