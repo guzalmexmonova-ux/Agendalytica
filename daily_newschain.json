@@ -2,23 +2,218 @@
  "date": "2026-12-10",
  "window": {
   "from": "2026-12-10T00:00+05:00",
-  "to": "2026-12-10T01:08+05:00"
+  "to": "2026-12-10T01:21+05:00"
  },
- "updated": "2026-12-10T01:08+05:00",
- "count": 130,
+ "updated": "2026-12-10T01:21+05:00",
+ "count": 154,
  "by_region": {
-  "МИР": 12,
-  "США": 39,
-  "ЕВ": 14,
-  "УКР": 2,
-  "БВ": 13,
+  "МИР": 15,
+  "США": 42,
+  "ЕВ": 18,
+  "УКР": 3,
+  "БВ": 16,
   "ЦА": 0,
   "ЮА": 0,
-  "АТР": 16,
+  "АТР": 21,
   "АФР": 0,
-  "РЫН": 34
+  "РЫН": 39
  },
  "items": [
+  {
+   "hash": "b196d7bdc35208e463d5db3ead395550",
+   "published": "2026-12-10T01:11+05:00",
+   "time_tashkent": "01:11",
+   "region": "РЫН",
+   "type": "pay",
+   "source": "Bloomberg",
+   "feed": "Bloomberg",
+   "paywall": true,
+   "title": "US Federal Reserve Raises Benchmark Rate 25 Basis Points",
+   "summary": "Six months into the Fed’s Kevin Warsh era, there is far less forward guidance day-to-day. But there is also more resistance to pressure from President Trump than many had anticipated. (Source: Bloomberg)",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-09/us-federal-reserve-raises-benchmark-rate-25-basis-points-video",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": false
+  },
+  {
+   "hash": "43a9393c93796031611a4e16ff87f223",
+   "published": "2026-12-10T01:11+05:00",
+   "time_tashkent": "01:11",
+   "region": "ЕВ",
+   "type": "smi",
+   "source": "RTE.ie",
+   "feed": "GNews/СМИ Европы",
+   "paywall": false,
+   "title": "Derry postal office evacuated over suspicious package",
+   "summary": "Derry postal office evacuated over suspicious package&nbsp;&nbsp;RTE.ie",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1MWjI4UDFnWWhzQmx3Nlp3WjRUNVV4eTlVeVdnWllPYlppMG1CMTg3bHdJLWV1RDVEWHZDNTUyVWkzaXZYUDV5eGJaOG4xUU85Q1ZZMGFQX3ZHLWNWOTlkNXBrNnp0NlJGTUFpR0FxRjVwNWZBTks1eGdn?oc=5",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": false
+  },
+  {
+   "hash": "f6f63afe256fbe10f918d90d8810744b",
+   "published": "2026-12-10T01:10+05:00",
+   "time_tashkent": "01:10",
+   "region": "БВ",
+   "type": "smi",
+   "source": "Palestine Chronicle",
+   "feed": "GNews/Израиль и Палестина: СМИ",
+   "paywall": false,
+   "title": "Minab School Massacre: Measure Would Force Disclosure of Pentagon Investigation",
+   "summary": "Minab School Massacre: Measure Would Force Disclosure of Pentagon Investigation&nbsp;&nbsp;Palestine Chronicle",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMlV1d3FRLWFCVzZpUnBGcmNjSlU0aUttMGNqUHpqSl9Ddmg1SkdrTkFfTlZSUjNPRzJ6RktjZkt6ZjFPZklSVmNveFZWVGV3WUlsYld1YWJfa3lVWlc3RUR6RU92RERob0pnNC1QNE0zb1FSN0hPOTZTbmRrRTFZRVNYMmxfcHdleU53MWN1MzZpMk9lX1JtbHlMOXNDVW4zZ0twaWpzcHBvUER2UEhFdmx5U2c?oc=5",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": false
+  },
+  {
+   "hash": "c16cc0deb930d3fd8e3c0ee7e3fe43ac",
+   "published": "2026-12-10T01:10+05:00",
+   "time_tashkent": "01:10",
+   "region": "РЫН",
+   "type": "smi",
+   "source": "CNBC World",
+   "feed": "CNBC World",
+   "paywall": false,
+   "title": "House Intel Chair Crawford to press Jensen Huang on Chinese espionage risks",
+   "summary": "Nvidia CEO Jensen Huang is due to appear before the House Intelligence Committee on Thursday for a closed-door, classified hearing.",
+   "link": "https://www.cnbc.com/2026/12/09/house-intel-crawford-jensen-huang-chinese-espionage-nvidia.html",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": false
+  },
+  {
+   "hash": "2f45fe7980e81aefd745275a7a422cb4",
+   "published": "2026-12-10T01:10+05:00",
+   "time_tashkent": "01:10",
+   "region": "ЕВ",
+   "type": "smi",
+   "source": "Euronews",
+   "feed": "Euronews",
+   "paywall": false,
+   "title": "Should Europe rearm no matter the cost? MEPs debate defence on The Ring",
+   "summary": "Crunch talks ahead of the European Union’s long-term budget have put defence firmly on the agenda. Meanwhile, Europe also attempts to swat away hybrid warfare while also ratcheting up support for Ukraine. MEPs Özlem Demirel and Pekka Toveri have a lo",
+   "link": "https://www.euronews.com/2026/12/09/should-europe-rearm-no-matter-the-cost-meps-debate-defence-on-the-ring",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": false
+  },
+  {
+   "hash": "77d9ec4173d2b03b52695c21e067fac8",
+   "published": "2026-12-10T01:09+05:00",
+   "time_tashkent": "01:09",
+   "region": "АТР",
+   "type": "smi",
+   "source": "ABC AU Politics",
+   "feed": "ABC AU Politics",
+   "paywall": false,
+   "title": "Struggling Qld households face weekly budget shortfalls of almost $300",
+   "summary": "Low-income Queensland households' weekly budgets are hundreds of dollars in the red, as support payments and rebates fail to cover the basic cost of living.",
+   "link": "https://www.abc.net.au/news/2026-12-10/qcoss-report-shows-weekly-budget-shortfalls/107480952",
+   "also": [
+    "Australian Broadcasting Corporation"
+   ],
+   "also_links": [
+    "https://news.google.com/rss/articles/CBMilwFBVV95cUxQb0V5UEJpX1FzTXkwNWFaX1pCaFhzLVAwVWRSMng0dGFmbDVULV80V1JLeldtZm5aY1JEUG9oa01rbkgwXzNQdjlLWFl1LWZFVWhqdDkyNjNlNGJUbEdERkF0Z2VqR2Vfdk9XazhqNjJTYmxKZDU4OGswSFUybDAwSmZiX2ZvQ003ZlhsQjJjX3BnbnJDXy1Z?oc=5"
+   ],
+   "sources_count": 2,
+   "confirmed": true
+  },
+  {
+   "hash": "d8840e5c4eeed03d076ae0dd5f805e4b",
+   "published": "2026-12-10T01:08+05:00",
+   "time_tashkent": "01:08",
+   "region": "РЫН",
+   "type": "smi",
+   "source": "CNBC Top",
+   "feed": "CNBC Top",
+   "paywall": false,
+   "title": "Canadian car trips to U.S. in 2026 remain far below pre-Trump period, Democrats say",
+   "summary": "Trump, a major tariff proponent, has imposed multiple import duties on Canada, one of the U.S.'s top trading partners and closest allies.",
+   "link": "https://www.cnbc.com/2026/12/09/trump-tariffs-canada-tourism-congress.html",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": false
+  },
+  {
+   "hash": "485786ec26b3fe39359f05dedf44a271",
+   "published": "2026-12-10T01:07+05:00",
+   "time_tashkent": "01:07",
+   "region": "АТР",
+   "type": "smi",
+   "source": "GNews/Австралия: СМИ",
+   "feed": "GNews/Австралия: СМИ",
+   "paywall": false,
+   "title": "NAB online services restored after cyber attack - https://aapnews.aap.com.au/",
+   "summary": "NAB online services restored after cyber attack&nbsp;&nbsp;https://aapnews.aap.com.au/",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPTmpZR2dHdlBxVzVYOHZHcThSc1lsWFBkMWNiX0VKWG9rd3ZLcWM4NGdKVmpDVTdQY1NWcGZ1TUlLcGhITEVLdWgxeTJITnFoNXlSTGJTTWpyTVlYMkpWaU5XUUFlanYxbE9pNnZXQ3NtMDBZbm1BU0hqVWZDejF5X0RTZmpVZw?oc=5",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": false
+  },
+  {
+   "hash": "2d100aa610d9ae62102eb3a587a56522",
+   "published": "2026-12-10T01:05+05:00",
+   "time_tashkent": "01:05",
+   "region": "РЫН",
+   "type": "pay",
+   "source": "Bloomberg",
+   "feed": "Bloomberg",
+   "paywall": true,
+   "title": "Take Women’s Clubs Out Of The Men’s: Bex Smith",
+   "summary": "Bex Smith, CEO and founder of Crux Football, joins Guy Johnson on “Bloomberg Deals.” They discuss why women’s football clubs deserve to be led by owners who are focused on women’s sports. Smith was part of Bloomberg’s “Women, Money & Power” conferenc",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-09/take-women-s-clubs-out-of-the-men-s-bex-smith-video",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": false
+  },
+  {
+   "hash": "d73f831c3fdb7d66f3fb5ee09f02088e",
+   "published": "2026-12-10T01:04+05:00",
+   "time_tashkent": "01:04",
+   "region": "РЫН",
+   "type": "smi",
+   "source": "CNBC World",
+   "feed": "CNBC World",
+   "paywall": false,
+   "title": "OpenAI announces ChatGPT interventions to limit potentially harmful situations",
+   "summary": "OpenAI developed its new interventions alongside Moonshot, a company that builds technology to identify and disrupt forms of abuse and violence.",
+   "link": "https://www.cnbc.com/2026/12/09/openai-chatgpt-violence-safeguards.html",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": false
+  },
+  {
+   "hash": "6efa8104f1f408142326cc1e80faa4fc",
+   "published": "2026-12-10T01:02+05:00",
+   "time_tashkent": "01:02",
+   "region": "БВ",
+   "type": "smi",
+   "source": "Al Jazeera",
+   "feed": "Al Jazeera",
+   "paywall": false,
+   "title": "US House passes stopgap funding bill as government shutdown looms",
+   "summary": "Unclear if measure, which does not include limits on Iran war funding, will proceed in Senate before Friday deadline.",
+   "link": "https://www.aljazeera.com/news/2026/12/9/us-house-passes-stopgap-funding-bill-as-government-shutdown-looms?traffic_source=rss",
+   "also": [
+    "CBS News"
+   ],
+   "also_links": [
+    "https://news.google.com/rss/articles/CBMilgFBVV95cUxPeVdHRjZ4eTA3NzU2WldjQVpwa1ZnX181c1Jsd1RBSVlkZ0l1SVAwVEtnd1hoNENHNFNhNlB6SnQ4NnhjSVROVnY2dGN2ZDF5VzVUaExoVnRjWl8wZ0x3NVF5a0lFblgwc09MQUlDa2g3Y21DTEtad05ZUkt3ckdyR19mZXhUZlJKWFhKWHRyN0pDamZycHc?oc=5"
+   ],
+   "sources_count": 2,
+   "confirmed": true
+  },
   {
    "hash": "d3f3c3763edfb6741952cd96964fcfbd",
    "published": "2026-12-10T01:02+05:00",
@@ -37,6 +232,23 @@
    "confirmed": false
   },
   {
+   "hash": "76b252333ab5b894c5655ae48b0818b9",
+   "published": "2026-12-10T01:01+05:00",
+   "time_tashkent": "01:01",
+   "region": "США",
+   "type": "smi",
+   "source": "Politico",
+   "feed": "GNews/Home-US",
+   "paywall": false,
+   "title": "House passes shutdown patch as Senate negotiations on larger package flounder",
+   "summary": "House passes shutdown patch as Senate negotiations on larger package flounder&nbsp;&nbsp;PoliticoHouse, Senate tee up dueling proposals to avert government shutdown&nbsp;&nbsp;CNBCWill the government shut down? What to know as funding deadline looms&",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQZUhrcEVkRzZGeE03dTY4ZHRNMTV5ckpsbG8wSEdlOFNVblk0N1FVTThwYzZuWVRCdE1uMDBNYmlfUlI0YmU0TC1XdXNlajZFR3pmcHREaTFRVDBHeHNfNWMzZXA5SV92S0E4eXc5NXZYbl93VXUwN2RjSXd3aEhUWlhTMUFRMHl0dXh4VUxIdy1FR2Z4RXR5bkJNZUc4OGFtWEZyWkFYdTJnSkVwUVlfNGIyV0lFMXF3cDFOSXhXQ0s1d2NTeUhMX0tHYThVa2l4OXVHczgzb3RDNW5D?oc=5",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": false
+  },
+  {
    "hash": "91f4b7ca6abedd95541ea8e7b01aba31",
    "published": "2026-12-10T01:01+05:00",
    "time_tashkent": "01:01",
@@ -48,6 +260,27 @@
    "title": "Cyclist killed in collision with car in Macedon Ranges - ABC News & Headlines",
    "summary": "Cyclist killed in collision with car in Macedon Ranges&nbsp;&nbsp;ABC News & Headlines – Australian Broadcasting Corporation",
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZG9PcV9sRmpYV3kyTzYwZ1RZRDRMZ3lHZEROU1VaazduUHJEcUtaQjFfLS1xSktDeGZfQ2hmTVJZWGJGcWp0bjYyUW9SZExKclBGOHkzeERlLXlKeWxwYVI0d3NDWG1MblVSN3BadTVTOXU1emdiem5ab3NjSUdMR1ZiYW1pY3J6b1U3NVYwQTBMaDh0UEE?oc=5",
+   "also": [
+    "ABC AU Politics"
+   ],
+   "also_links": [
+    "https://www.abc.net.au/news/2026-12-10/cyclist-dies-riddells-creek-macedon-ranges/107482190"
+   ],
+   "sources_count": 2,
+   "confirmed": true
+  },
+  {
+   "hash": "b5322c88627d5c9a59470ae0c1167772",
+   "published": "2026-12-10T01:01+05:00",
+   "time_tashkent": "01:01",
+   "region": "АТР",
+   "type": "smi",
+   "source": "ABC AU Politics",
+   "feed": "ABC AU Politics",
+   "paywall": false,
+   "title": "Live: ASX set to slip after US central bank hikes rates",
+   "summary": "The US Federal Reserve has voted to increase interest rates in the world's largest economy for the second time this year, flagging two more rate hikes in 2027.",
+   "link": "https://www.abc.net.au/news/2026-12-10/live-updates-markets-blog-december-10/107481258",
    "also": [],
    "also_links": [],
    "sources_count": 1,
@@ -71,6 +304,23 @@
    "confirmed": false
   },
   {
+   "hash": "8463d6e35ee846111fb509f6f7186fa9",
+   "published": "2026-12-10T01:00+05:00",
+   "time_tashkent": "01:00",
+   "region": "ЕВ",
+   "type": "smi",
+   "source": "TVP World",
+   "feed": "GNews/СМИ Польши и Центральной Европы",
+   "paywall": false,
+   "title": "'Great deal of luck': Pair escape serious injury as plane crashes by Polish house",
+   "summary": "'Great deal of luck': Pair escape serious injury as plane crashes by Polish house&nbsp;&nbsp;TVP World",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdlNVTmdQS1k5RWlfWGhPQ3lGallscV9VNlJSaGF4Tk03WnNxc2NHaktWOUhCRjh4YlVpbUo2eW5wRUsyME9aWndMdnc4MDRvVXlIR1pCd2VjenNQbVJkbFJmMmlncm1ieFRwZFFwNmhfYTRlaWEwZWVsT2FxM3FaSjI4YjBmVklVWHF6YUpR?oc=5",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": false
+  },
+  {
    "hash": "9370425474df5b16f18042220ca6c1ec",
    "published": "2026-12-10T00:59+05:00",
    "time_tashkent": "00:59",
@@ -82,10 +332,48 @@
    "title": "Fed Chair Warsh Says Inflation Is Too High",
    "summary": "Federal Reserve Chair Kevin Warsh says inflation has remained too high and it's an unfair burden on Americans. He speaks during a news conference after the Fed decided to raise interest rates by a quarter percentage point. (Source: Bloomberg)",
    "link": "https://www.bloomberg.com/news/videos/2026-12-09/fed-chair-warsh-says-inflation-is-too-high-video",
+   "also": [
+    "Business Insider"
+   ],
+   "also_links": [
+    "https://news.google.com/rss/articles/CBMikwFBVV95cUxObnZLM1NTbDAzLXV6azlRMUxrNEF6QURvNGdIY2pNXzliaXNYV29LNU1GbnI5UDZmSHpCUEIzeG91YmU2WS1aTnM2eUhLNWJzXzlEYWxtR195T3RNWS1lXzAxOVlnVlhfcU93Mnh2U1lvVUhuZ1lIdmVRODVkTGlpcXhKMWpLWmFWa0FwMThMUFhjdWc?oc=5"
+   ],
+   "sources_count": 2,
+   "confirmed": true
+  },
+  {
+   "hash": "20d933cef171968c0c369da0d9205fa0",
+   "published": "2026-12-10T00:59+05:00",
+   "time_tashkent": "00:59",
+   "region": "ЕВ",
+   "type": "smi",
+   "source": "RTE.ie",
+   "feed": "GNews/СМИ Европы",
+   "paywall": false,
+   "title": "Bishop John Magee who resigned over Cloyne failures dies",
+   "summary": "Bishop John Magee who resigned over Cloyne failures dies&nbsp;&nbsp;RTE.ie",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBuMGJUWFlyWDFCakZmRUdrdjV2SEtGZm1xT2JoWjF0RWtNdi0xNnZIWHFBbmZDay14eFJnY0w5MVNUMEJwaEtXeFJzYkJOTjBZejBId0k4RmJFRmZEeWZSN0c3QkN2cERpQktwQ1dUdWlQdE5YaGo3Qw?oc=5",
    "also": [],
    "also_links": [],
    "sources_count": 1,
    "confirmed": false
+  },
+  {
+   "hash": "8c05a00c3cd17a529337d3e3d6d4c1a2",
+   "published": "2026-12-10T00:58+05:00",
+   "time_tashkent": "00:58",
+   "region": "УКР",
+   "type": "ofic",
+   "source": "Ukrinform",
+   "feed": "GNews/Украина: власть и СМИ",
+   "paywall": false,
+   "title": "Russian strike hits car park in Kovel, setting lorries ablaze",
+   "summary": "Russian strike hits car park in Kovel, setting lorries ablaze&nbsp;&nbsp;Ukrinform",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONXJYNF9TMkVOVGdjei1kYndwZ3VjWTYyNzNzVEVSTDZOM2dYZEgyUGt4MWFacG0wUVduTFY0RVVuV2MzN0pBRGd0U1R2SUh2bjU3bXAtTjR1bTh5aGZCblFKcEJ5N3EtRW9ibkdXelpqQ2EweEl2czYtNXIxR2FEekQtOWVyWlpxb09mYmZBd3JDZHdKbkVQc2QtUVk2TmhidjlqODR5el9PSG9EeDIxQ2JMUTjSAbQBQVVfeXFMTjVyWDRfUzJFTlRnY3otZGJ3cGd1Y1k2Mjczc1RFUkw2TjNnWGRIMlBreDFhWnBtMFFXbkxWNEVVbldjMzdKQURndFNUdklIdm41N21wLU40dW04eWhmQm5RSnBCeTdxLUVvYm5HV3paakNhMHhJdnM2LTVyMUdhRHpELTllclpacW9PZmJmQXdyQ2R3Sm5FUHNkLVFZNk5oYnY5ajg0eXpfT0hvRHgyMUNiTFE4?oc=5",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": true
   },
   {
    "hash": "aff011f4857bdd1a7e4d84c58797a419",
@@ -99,10 +387,14 @@
    "title": "Fed's Warsh Says He Did Not Receive One of the Emails From White House",
    "summary": "Federal Reserve Chairman Kevin Warsh says he did not receive a message from President Donald Trump ahead of the central bank’s rate-setting vote. He speaks during a news conference after the Fed decided to raise interest rates by a quarter percentage",
    "link": "https://www.bloomberg.com/news/videos/2026-12-09/warsh-says-he-didn-t-receive-emails-from-white-house-video",
-   "also": [],
-   "also_links": [],
-   "sources_count": 1,
-   "confirmed": false
+   "also": [
+    "Bloomberg"
+   ],
+   "also_links": [
+    "https://www.bloomberg.com/news/videos/2026-12-09/warsh-says-fed-is-not-behind-the-curve-on-rates-video"
+   ],
+   "sources_count": 2,
+   "confirmed": true
   },
   {
    "hash": "b9a4445012a821e16a9f56dc565aa694",
@@ -133,6 +425,23 @@
    "title": "US FBI Director Patel traveled to Moscow and met Russian officials, Axios reports",
    "summary": "US FBI Director Patel traveled to Moscow and met Russian officials, Axios reports&nbsp;&nbsp;The Straits Times",
    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQTHZQWHRuLVRkeGJzdVo2UTkxekZvWHRtZ2FRenJjaGcwbGtVTWROTXBDdTNUNTlGbXZUa0l6TjlSY05aRjNuQnVIc1pPUGpIYVNjaWNfWEpMcFk3NVVlMzZvS2VqM2cwOHM5Tm52am1NRGZsSW1kRlRwVXRQdmpDRHhjUjFySE05UmZVZnNic0ZWSTU3YlJYWFJqZkhiN2VLRmRzNXhReGl0Rl83UmdPU1VzM0cwenVmMEVkdXJaZw?oc=5",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": false
+  },
+  {
+   "hash": "19b7324b99dbdf65db01a1f6469d359e",
+   "published": "2026-12-10T00:54+05:00",
+   "time_tashkent": "00:54",
+   "region": "США",
+   "type": "smi",
+   "source": "The Hill",
+   "feed": "The Hill",
+   "paywall": false,
+   "title": "Intel agencies interfered with 'Havana syndrome' medical findings: House panel",
+   "summary": "Republican leaders in the House Intelligence Committee alleged in a newly unclassified report that U.S. intelligence agencies interfered with studies concerning an unexplained neurological condition, called “Havana syndrome.” The committee argued in ",
+   "link": "https://thehill.com/homenews/house/6269624-house-intel-havana-syndrome-report/",
    "also": [],
    "also_links": [],
    "sources_count": 1,
@@ -173,23 +482,6 @@
    "confirmed": true
   },
   {
-   "hash": "c4e35c3c3cc31e74415a3a9ca542946b",
-   "published": "2026-12-10T00:53+05:00",
-   "time_tashkent": "00:53",
-   "region": "ЕВ",
-   "type": "pay",
-   "source": "The Telegraph",
-   "feed": "Telegraph",
-   "paywall": true,
-   "title": "Russia orders underwater cutting machines from China",
-   "summary": "Russia orders underwater cutting machines from China&nbsp;&nbsp;The Telegraph",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUlhvUHlXUThpRjExVm12TGJfN0JpWHNyeWg4Z3RPWGNzWkdBWllicElibWxnRDdobk5JZk80SlBWYlZPaUhSWnpyeHdsUWwzUHRiSmRXZE9FbVhINklTNmVpNl9LM1Jsdl82MVlnWEh6bXZrTTRuU0xGV2hPUFdWT0ZsUG9JU3hTYVNzN3l4RnlvZV9VUGpHbjY4Z2k3eWc?oc=5",
-   "also": [],
-   "also_links": [],
-   "sources_count": 1,
-   "confirmed": false
-  },
-  {
    "hash": "7408599e3967588f75cbaa6d4c2f2e1d",
    "published": "2026-12-10T00:53+05:00",
    "time_tashkent": "00:53",
@@ -205,6 +497,23 @@
    "also_links": [],
    "sources_count": 1,
    "confirmed": true
+  },
+  {
+   "hash": "c4e35c3c3cc31e74415a3a9ca542946b",
+   "published": "2026-12-10T00:53+05:00",
+   "time_tashkent": "00:53",
+   "region": "ЕВ",
+   "type": "pay",
+   "source": "The Telegraph",
+   "feed": "Telegraph",
+   "paywall": true,
+   "title": "Russia orders underwater cutting machines from China",
+   "summary": "Russia orders underwater cutting machines from China&nbsp;&nbsp;The Telegraph",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUlhvUHlXUThpRjExVm12TGJfN0JpWHNyeWg4Z3RPWGNzWkdBWllicElibWxnRDdobk5JZk80SlBWYlZPaUhSWnpyeHdsUWwzUHRiSmRXZE9FbVhINklTNmVpNl9LM1Jsdl82MVlnWEh6bXZrTTRuU0xGV2hPUFdWT0ZsUG9JU3hTYVNzN3l4RnlvZV9VUGpHbjY4Z2k3eWc?oc=5",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": false
   },
   {
    "hash": "b48e1d1a245e6b25884b15665b1306e9",
@@ -296,23 +605,6 @@
    "confirmed": true
   },
   {
-   "hash": "9a2cf38cb54a47034fe59bd9bd22e12c",
-   "published": "2026-12-10T00:49+05:00",
-   "time_tashkent": "00:49",
-   "region": "ЕВ",
-   "type": "smi",
-   "source": "TVP World",
-   "feed": "GNews/СМИ Польши и Центральной Европы",
-   "paywall": false,
-   "title": "Polish president meets King Charles as Warsaw seeks British backing for G20 bid",
-   "summary": "Polish president meets King Charles as Warsaw seeks British backing for G20 bid&nbsp;&nbsp;TVP World",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZGdMdktudElyU0QzTE5ENUZZQmVIRkhadWJ2c1A0SmItS1ZzbURtOFJ2MWlKcUNCYzd1OHNUazVUWFYzSWcyaGd3ZzBhdzZ2V0lOVnQxekVsLVJjQ21telNHeTdqWm1TWG1tMzZnZ1VmSUc0dmpTcmZub3d0UzQzM2xzbktiSXJHTmxmSk13?oc=5",
-   "also": [],
-   "also_links": [],
-   "sources_count": 1,
-   "confirmed": false
-  },
-  {
    "hash": "b2fffa4db36c57ce860ca7c03d8bd30b",
    "published": "2026-12-10T00:49+05:00",
    "time_tashkent": "00:49",
@@ -341,6 +633,40 @@
    "title": "Canberra's median house prices falling, some areas faster than others - ABC News & Headlines",
    "summary": "Canberra's median house prices falling, some areas faster than others&nbsp;&nbsp;ABC News & Headlines – Australian Broadcasting Corporation",
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQc001OUJpTFVXczhKTHFhaHRuOVZKcThyQUg0aHNTUXk1VFJZeVZERjlibEs2WndlTWFXRjBzT0FUa1czOFNLdlRYZ2dYZzRLUTdxNHlsbmx3dFRzSXdhRkFXZlBoLWptcWVFUU9ObHlvV25ZSGNLdjhCNUk1alFKU0d0aVp6OW02bzEwSHNn?oc=5",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": false
+  },
+  {
+   "hash": "10a98afa26cde0c1e647b5b17d106494",
+   "published": "2026-12-10T00:49+05:00",
+   "time_tashkent": "00:49",
+   "region": "АТР",
+   "type": "smi",
+   "source": "Volcano Discovery",
+   "feed": "PH South China Sea",
+   "paywall": false,
+   "title": "Minor mag. 1.9 earthquake - Philippines: 011 km N 75° W of Calatagan (Batangas) on Thursday, Dec 10, 2026, at 03:44 am (Manila time)",
+   "summary": "Minor mag. 1.9 earthquake - Philippines: 011 km N 75° W of Calatagan (Batangas) on Thursday, Dec 10, 2026, at 03:44 am (Manila time)&nbsp;&nbsp;Volcano Discovery",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQR0dodHRBX0FFa2QwQXUxeDdsQkJQa1hLc2E1VlFLVGd3VDhDb1VJWlktZFBvNFBzQklsZ1p0S1pLbTFVTFJtSDdMLVJNaGVSTkFXOGhGWHlfV1hGVGxQbG53aVYxMmRQeHVjUDRDaElqWEI1d19Sd3pmSXloREZuYlNDdF96aG00b2ptdWxfLTg1SF9JeDQxNHBlNzVsU1hsQjBacG1maHVIbTd3YURSbTdiMGVmbmtXWkJ3a3lZbEFjUFg2S1VFNWlHNlBPaHFHZTZadA?oc=5",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": false
+  },
+  {
+   "hash": "9a2cf38cb54a47034fe59bd9bd22e12c",
+   "published": "2026-12-10T00:49+05:00",
+   "time_tashkent": "00:49",
+   "region": "ЕВ",
+   "type": "smi",
+   "source": "TVP World",
+   "feed": "GNews/СМИ Польши и Центральной Европы",
+   "paywall": false,
+   "title": "Polish president meets King Charles as Warsaw seeks British backing for G20 bid",
+   "summary": "Polish president meets King Charles as Warsaw seeks British backing for G20 bid&nbsp;&nbsp;TVP World",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZGdMdktudElyU0QzTE5ENUZZQmVIRkhadWJ2c1A0SmItS1ZzbURtOFJ2MWlKcUNCYzd1OHNUazVUWFYzSWcyaGd3ZzBhdzZ2V0lOVnQxekVsLVJjQ21telNHeTdqWm1TWG1tMzZnZ1VmSUc0dmpTcmZub3d0UzQzM2xzbktiSXJHTmxmSk13?oc=5",
    "also": [],
    "also_links": [],
    "sources_count": 1,
@@ -409,6 +735,27 @@
    "title": "Marco Rubio leaves door open for White House bid",
    "summary": "The secretary of State said he loves his job but did not explicitly commit to staying at the State Department through the end of President Donald Trump’s term.",
    "link": "https://www.politico.com/news/2026/12/09/marco-rubio-door-open-2028-01202151",
+   "also": [
+    "AP"
+   ],
+   "also_links": [
+    "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBtWjlsRjNDdHg1clRteTktSlJJT2dJUGloVXhkYjZhcHZyNnNLYlBwVFdaMFdLTzI5UkxYdXd1UnBRRDZJdzlmZWx3?oc=5"
+   ],
+   "sources_count": 2,
+   "confirmed": true
+  },
+  {
+   "hash": "be185f6706171806a8e1e9e05afbcf28",
+   "published": "2026-12-10T00:47+05:00",
+   "time_tashkent": "00:47",
+   "region": "БВ",
+   "type": "smi",
+   "source": "GNews/СМИ Ближнего Востока",
+   "feed": "GNews/СМИ Ближнего Востока",
+   "paywall": false,
+   "title": "The News Feed - The Times of Israel",
+   "summary": "The News Feed&nbsp;&nbsp;The Times of Israel",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE10eVRkXzEybTE0Q3ZpUVExa1JYc2tVc3poY25XaW85VTNBQ3JDQzl2WTFxaWZ1VWhIOFFVaVcxQjYzemoxU1ZCZUVTbkFfY1dI?oc=5",
    "also": [],
    "also_links": [],
    "sources_count": 1,
@@ -500,23 +847,6 @@
    "confirmed": false
   },
   {
-   "hash": "0c95163ae3e4482a67a4521a0ff63f58",
-   "published": "2026-12-10T00:43+05:00",
-   "time_tashkent": "00:43",
-   "region": "РЫН",
-   "type": "pay",
-   "source": "Bloomberg",
-   "feed": "Bloomberg",
-   "paywall": true,
-   "title": "Dollar Gains as Fed Hikes, Traders Bet on Further Tightening",
-   "summary": "The dollar climbed as the Federal Reserve delivered a widely expected interest-rate hike and signaled further policy tightening is ahead.",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-09/dollar-gains-as-fed-hikes-traders-bet-on-further-tightening",
-   "also": [],
-   "also_links": [],
-   "sources_count": 1,
-   "confirmed": false
-  },
-  {
    "hash": "2ec9691dd1393af9abc62c9497443b39",
    "published": "2026-12-10T00:43+05:00",
    "time_tashkent": "00:43",
@@ -536,6 +866,23 @@
    ],
    "sources_count": 2,
    "confirmed": true
+  },
+  {
+   "hash": "0c95163ae3e4482a67a4521a0ff63f58",
+   "published": "2026-12-10T00:43+05:00",
+   "time_tashkent": "00:43",
+   "region": "РЫН",
+   "type": "pay",
+   "source": "Bloomberg",
+   "feed": "Bloomberg",
+   "paywall": true,
+   "title": "Dollar Gains as Fed Hikes, Traders Bet on Further Tightening",
+   "summary": "The dollar climbed as the Federal Reserve delivered a widely expected interest-rate hike and signaled further policy tightening is ahead.",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-09/dollar-gains-as-fed-hikes-traders-bet-on-further-tightening",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": false
   },
   {
    "hash": "09ae094e817fedae68eaa9d4db5af35d",
@@ -623,23 +970,6 @@
    "confirmed": false
   },
   {
-   "hash": "12ac1fef4d09dbf5e9a9044e0e04eb20",
-   "published": "2026-12-10T00:35+05:00",
-   "time_tashkent": "00:35",
-   "region": "МИР",
-   "type": "smi",
-   "source": "Reuters",
-   "feed": "Reuters",
-   "paywall": false,
-   "title": "Israel's Eisenkot set to oust Netanyahu after sealing deal with religious party",
-   "summary": "Israel's Eisenkot set to oust Netanyahu after sealing deal with religious party&nbsp;&nbsp;Reuters",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOU29ReEU0Mk1mV0NnQ0N6bFF0MHVXOG53N0lEYk5sUG5rN0pHV0JTaW5rNWVKNFJSUDUyeVlhQmdsRUFDT1FHdVBGLUtKRTFaUk10dlZjZHljdkpTU29nQ09sbjNlV1NnRzJVMHVwWEJLMnB4di0yMnNqVmhrTUkzWTNrd2NvaFFPNHkzRTlxUFZ3b3NpbWVzeXFkdVR4UnJkRllfUEdibm0xczhIZGNpcm4xbnZqQQ?oc=5",
-   "also": [],
-   "also_links": [],
-   "sources_count": 1,
-   "confirmed": false
-  },
-  {
    "hash": "c680f433ebbb1bf870aea6e6141814a1",
    "published": "2026-12-10T00:35+05:00",
    "time_tashkent": "00:35",
@@ -657,6 +987,23 @@
    "confirmed": false
   },
   {
+   "hash": "12ac1fef4d09dbf5e9a9044e0e04eb20",
+   "published": "2026-12-10T00:35+05:00",
+   "time_tashkent": "00:35",
+   "region": "МИР",
+   "type": "smi",
+   "source": "Reuters",
+   "feed": "Reuters",
+   "paywall": false,
+   "title": "Israel's Eisenkot set to oust Netanyahu after sealing deal with religious party",
+   "summary": "Israel's Eisenkot set to oust Netanyahu after sealing deal with religious party&nbsp;&nbsp;Reuters",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOU29ReEU0Mk1mV0NnQ0N6bFF0MHVXOG53N0lEYk5sUG5rN0pHV0JTaW5rNWVKNFJSUDUyeVlhQmdsRUFDT1FHdVBGLUtKRTFaUk10dlZjZHljdkpTU29nQ09sbjNlV1NnRzJVMHVwWEJLMnB4di0yMnNqVmhrTUkzWTNrd2NvaFFPNHkzRTlxUFZ3b3NpbWVzeXFkdVR4UnJkRllfUEdibm0xczhIZGNpcm4xbnZqQQ?oc=5",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": false
+  },
+  {
    "hash": "3a665ac2ca8b1df0eff2f81ad99c64db",
    "published": "2026-12-10T00:33+05:00",
    "time_tashkent": "00:33",
@@ -668,23 +1015,6 @@
    "title": "House passes enrollment exemption for multi-employer 401(k)s",
    "summary": "The House passed bipartisan legislation Tuesday that would exempt multi-employer retirement plans from federal automatic enrollment requirements.  The Multi-Employer Plan Auto Enrollment Relief Act would shield multi-employer plans from a Biden admin",
    "link": "https://thehill.com/homenews/house/6269325-multi-employer-auto-enrollment-exemptions/",
-   "also": [],
-   "also_links": [],
-   "sources_count": 1,
-   "confirmed": false
-  },
-  {
-   "hash": "2d334379616ef92b59e3ced3db380e8d",
-   "published": "2026-12-10T00:32+05:00",
-   "time_tashkent": "00:32",
-   "region": "БВ",
-   "type": "smi",
-   "source": "The Times of Israel",
-   "feed": "GNews/СМИ Ближнего Востока",
-   "paywall": false,
-   "title": "São Paulo Governor Honors Hanukkah with Jewish Community Leaders",
-   "summary": "São Paulo Governor Honors Hanukkah with Jewish Community Leaders&nbsp;&nbsp;The Times of Israel",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPRi1fVnJGRF9QRjFZZ0YzNFVZT3VrbTRpc3VPZWVUQ0xxeXZGRHM4WGpGWFltaUxZbk4tMkRWX1Z6OEZlcU1mQ2RRR0xLRHR1VjlpYXhqZWlzQXVoNWdWdkhsVzgzS250T0hmUkNvMjBYSlA4SW8wVWhaN09McEx2YWdhSXR1c0xRdnVBdHRQWVdPUmVVV003N05aLXgydw?oc=5",
    "also": [],
    "also_links": [],
    "sources_count": 1,
@@ -729,6 +1059,23 @@
    "confirmed": false
   },
   {
+   "hash": "2d334379616ef92b59e3ced3db380e8d",
+   "published": "2026-12-10T00:32+05:00",
+   "time_tashkent": "00:32",
+   "region": "БВ",
+   "type": "smi",
+   "source": "The Times of Israel",
+   "feed": "GNews/СМИ Ближнего Востока",
+   "paywall": false,
+   "title": "São Paulo Governor Honors Hanukkah with Jewish Community Leaders",
+   "summary": "São Paulo Governor Honors Hanukkah with Jewish Community Leaders&nbsp;&nbsp;The Times of Israel",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPRi1fVnJGRF9QRjFZZ0YzNFVZT3VrbTRpc3VPZWVUQ0xxeXZGRHM4WGpGWFltaUxZbk4tMkRWX1Z6OEZlcU1mQ2RRR0xLRHR1VjlpYXhqZWlzQXVoNWdWdkhsVzgzS250T0hmUkNvMjBYSlA4SW8wVWhaN09McEx2YWdhSXR1c0xRdnVBdHRQWVdPUmVVV003N05aLXgydw?oc=5",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": false
+  },
+  {
    "hash": "0a3142d1c1ead7997d61fb9009f0233c",
    "published": "2026-12-10T00:32+05:00",
    "time_tashkent": "00:32",
@@ -740,23 +1087,6 @@
    "title": "Jeff Bezos Takes Stake in Liverpool FC",
    "summary": "Bloomberg’s Giles Turner joins Guy Johnson on “Bloomberg Deals.” They discuss the sale of a 38% stake in Liverpool FC to a group that includes Jeff Bezos.\n (Source: Bloomberg)",
    "link": "https://www.bloomberg.com/news/videos/2026-12-09/jeff-bezos-takes-stake-in-liverpool-fc-video",
-   "also": [],
-   "also_links": [],
-   "sources_count": 1,
-   "confirmed": false
-  },
-  {
-   "hash": "52936c3e0220e31df17a2da4497ad774",
-   "published": "2026-12-10T00:30+05:00",
-   "time_tashkent": "00:30",
-   "region": "РЫН",
-   "type": "smi",
-   "source": "CNBC World",
-   "feed": "CNBC World",
-   "paywall": false,
-   "title": "Rivian details new Anthropic Claude AI integration and Tesla-like driving technologies",
-   "summary": "Ahead of its \"Autonomy & AI Day\" event, the EV maker also showed the design for a driverless rideshare vehicle that it expects to deploy with Uber in 2028",
-   "link": "https://www.cnbc.com/2026/12/09/rivian-autonomy-ai-day.html",
    "also": [],
    "also_links": [],
    "sources_count": 1,
@@ -784,6 +1114,23 @@
    "confirmed": true
   },
   {
+   "hash": "52936c3e0220e31df17a2da4497ad774",
+   "published": "2026-12-10T00:30+05:00",
+   "time_tashkent": "00:30",
+   "region": "РЫН",
+   "type": "smi",
+   "source": "CNBC World",
+   "feed": "CNBC World",
+   "paywall": false,
+   "title": "Rivian details new Anthropic Claude AI integration and Tesla-like driving technologies",
+   "summary": "Ahead of its \"Autonomy & AI Day\" event, the EV maker also showed the design for a driverless rideshare vehicle that it expects to deploy with Uber in 2028",
+   "link": "https://www.cnbc.com/2026/12/09/rivian-autonomy-ai-day.html",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": false
+  },
+  {
    "hash": "67be8f72cced73c9edad52ce301c4dc2",
    "published": "2026-12-10T00:29+05:00",
    "time_tashkent": "00:29",
@@ -805,6 +1152,44 @@
    ],
    "sources_count": 3,
    "confirmed": true
+  },
+  {
+   "hash": "c4877a41fffe6ab89761daaf220435c9",
+   "published": "2026-12-10T00:28+05:00",
+   "time_tashkent": "00:28",
+   "region": "США",
+   "type": "pay",
+   "source": "NYT World",
+   "feed": "NYT World",
+   "paywall": true,
+   "title": "Shakedowns and Threats: A Revived Hamas Tries to Show Who’s Boss",
+   "summary": "Though badly weakened by the war with Israel, Hamas is reasserting its rule in Gaza and using heavy-handed tactics to get funds, residents and officials say.",
+   "link": "https://www.nytimes.com/2026/12/09/world/middleeast/gaza-hamas-control-intimidation.html",
+   "also": [
+    "The New York Times"
+   ],
+   "also_links": [
+    "https://news.google.com/rss/articles/CBMikgFBVV95cUxNc0xyajJtMldJZml6MTVTRFNPZWVhTlh3eGs0dldYLUM5Y0VKMk00d0xtSzlndVU3cnhWeWlxbVRyRmZ3YzdENG1ySUFxSjZVQ0tEWUJHUGZZYk5Ra0lvTXZFYmptS1AzekFBZF9vZnh1VXBqaGpseWZranRhSVNVc29tWWxTU2p5WERVV1dlbGQ4QQ?oc=5"
+   ],
+   "sources_count": 2,
+   "confirmed": true
+  },
+  {
+   "hash": "52d7fd384214a19fb41565b7117039a8",
+   "published": "2026-12-10T00:28+05:00",
+   "time_tashkent": "00:28",
+   "region": "США",
+   "type": "smi",
+   "source": "The Hill",
+   "feed": "The Hill",
+   "paywall": false,
+   "title": "After AOC's shocking exit, the left's 2028 pick could be ... Kamala Harris?",
+   "summary": "Alexandria Ocasio-Cortez surprised some political onlookers yesterday when she announced she’s running for Chuck Schumer’s New York Senate seat in 2028.",
+   "link": "https://thehill.com/opinion/robbys-radar/6269608-kamala-harris-2028-aoc/",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": false
   },
   {
    "hash": "b1dc5fa824778412221fb48601264fc4",
@@ -841,34 +1226,17 @@
    "confirmed": false
   },
   {
-   "hash": "c4877a41fffe6ab89761daaf220435c9",
-   "published": "2026-12-10T00:28+05:00",
-   "time_tashkent": "00:28",
-   "region": "США",
+   "hash": "3b532bc21ce7828009060f057db25f70",
+   "published": "2026-12-10T00:27+05:00",
+   "time_tashkent": "00:27",
+   "region": "МИР",
    "type": "pay",
-   "source": "NYT World",
-   "feed": "NYT World",
+   "source": "The New York Times",
+   "feed": "GNews/Платные мировые",
    "paywall": true,
-   "title": "Shakedowns and Threats: A Revived Hamas Tries to Show Who’s Boss",
-   "summary": "Though badly weakened by the war with Israel, Hamas is reasserting its rule in Gaza and using heavy-handed tactics to get funds, residents and officials say.",
-   "link": "https://www.nytimes.com/2026/12/09/world/middleeast/gaza-hamas-control-intimidation.html",
-   "also": [],
-   "also_links": [],
-   "sources_count": 1,
-   "confirmed": false
-  },
-  {
-   "hash": "52d7fd384214a19fb41565b7117039a8",
-   "published": "2026-12-10T00:28+05:00",
-   "time_tashkent": "00:28",
-   "region": "США",
-   "type": "smi",
-   "source": "The Hill",
-   "feed": "The Hill",
-   "paywall": false,
-   "title": "After AOC's shocking exit, the left's 2028 pick could be ... Kamala Harris?",
-   "summary": "Alexandria Ocasio-Cortez surprised some political onlookers yesterday when she announced she’s running for Chuck Schumer’s New York Senate seat in 2028.",
-   "link": "https://thehill.com/opinion/robbys-radar/6269608-kamala-harris-2028-aoc/",
+   "title": "Not Fit to Print: What Steven Cheung’s Attack-Dog Style Revealed About the White House",
+   "summary": "Not Fit to Print: What Steven Cheung’s Attack-Dog Style Revealed About the White House&nbsp;&nbsp;The New York Times",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQSGRsYlp6N2lIR3hHdDBIUTdMWmNOYmlYVEp3QmpPY2pXWXAyWllkUzg1dkhZTGc0bmpnVUVhdTFab0NyXzF0WEFnNlF1bHRjYTEyS0l6RU9sbTdUMzdJQ0IzTGlkVFBzOTE3Q1FqQk1KTUpwWnZ4U2tPU0ZjRXdCRXhpY0t6YlBoMndn?oc=5",
    "also": [],
    "also_links": [],
    "sources_count": 1,
@@ -917,6 +1285,23 @@
    "confirmed": true
   },
   {
+   "hash": "19843cb386a596851e5b61b373d5d69b",
+   "published": "2026-12-10T00:26+05:00",
+   "time_tashkent": "00:26",
+   "region": "США",
+   "type": "pay",
+   "source": "The Globe and Mail",
+   "feed": "Globe & Mail",
+   "paywall": true,
+   "title": "Video: U.S. protesters rally as SCOTUS weighs Trump's third-country deportations",
+   "summary": "Video: U.S. protesters rally as SCOTUS weighs Trump's third-country deportations&nbsp;&nbsp;The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNLUMwRU5qTy02U3FJS0ZseHBEdTRnSW1VR2dLal9McTVrRDlTMnQ4ZTZjRVc1eWYzUlktRFdrdEFTX2U2d2hRT1JRMnRpM3VMN1J3YzdaRlRwVVpqTW5BeGxGYWtkUUd4UU91MFd1bnpkU1c4S3pqZDFHdTZMSU0yX2padVhfdExpekZCRGxVZDU0dUlzT2FyQWRiSTBkdlBrc2lqUmlhbEJvZ3FyVHJPRVM5QXZBdw?oc=5",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": false
+  },
+  {
    "hash": "3d1b027668241b5258c70ce922c1b303",
    "published": "2026-12-10T00:26+05:00",
    "time_tashkent": "00:26",
@@ -945,6 +1330,23 @@
    "title": "Abuse of women and girls through tech is increasing, UK attorney general says",
    "summary": "Exclusive: Ellie Reeves promises support for victims targeted by AI and tech devices in England and WalesWomen and girls are being increasingly “targeted, controlled and abused” by AI and tech devices, the attorney general has said.Ellie Reeves has p",
    "link": "https://www.theguardian.com/technology/2026/dec/09/women-girls-targeted-ai-tech-devices-attorney-general-ellie-reeves",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": false
+  },
+  {
+   "hash": "87acf45a3df3b2f112f9deecc693d3c9",
+   "published": "2026-12-10T00:25+05:00",
+   "time_tashkent": "00:25",
+   "region": "АТР",
+   "type": "smi",
+   "source": "GNews/Афганистан, Пакистан, Индия",
+   "feed": "GNews/Афганистан, Пакистан, Индия",
+   "paywall": false,
+   "title": "- The Indian Express",
+   "summary": "&nbsp;&nbsp;The Indian Express",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPOEFYcGMwclNPelZJUVVTMEl1MFNjQlZRQW1nclNaMFlxRHh3dTNNUVFtZTVQaWNUYzhGSFJoY0d5Z3pneFZ4SDRSVnJvSTV2VzNiaDZfaVV3RVZtYVRtbHhtRHBfT0xRZm9OM0U2U0NpWG5JRW03ekpCZlpnVFM5SXJB?oc=5",
    "also": [],
    "also_links": [],
    "sources_count": 1,
@@ -1053,23 +1455,6 @@
    "confirmed": false
   },
   {
-   "hash": "969001d4911d52c8c0639e4896599371",
-   "published": "2026-12-10T00:22+05:00",
-   "time_tashkent": "00:22",
-   "region": "БВ",
-   "type": "ofic",
-   "source": "GNews/Власть Ближнего Востока",
-   "feed": "GNews/Власть Ближнего Востока",
-   "paywall": false,
-   "title": "From Genocide to “GenoLIE”: How a Word Born from the Shoah Was Weaponized Against Israel - gov.il",
-   "summary": "From Genocide to “GenoLIE”: How a Word Born from the Shoah Was Weaponized Against Israel&nbsp;&nbsp;gov.il",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1lWTd0dGRMRkt4OHpIV25OdldXRlJYaDZNR2pnUDE4OURXS1RRa0JEcmhBc1hHOEVIMjZ2V1dNVGtzWldnWV9SWFNzR3cwZ3RtRV8zekxOdUtpN1dyY0g0YVplOEVQVDY3NjBYX293OEc?oc=5",
-   "also": [],
-   "also_links": [],
-   "sources_count": 1,
-   "confirmed": true
-  },
-  {
    "hash": "82e15a2b64a346b9b2748eeefe31c5c5",
    "published": "2026-12-10T00:22+05:00",
    "time_tashkent": "00:22",
@@ -1085,6 +1470,23 @@
    "also_links": [],
    "sources_count": 1,
    "confirmed": false
+  },
+  {
+   "hash": "969001d4911d52c8c0639e4896599371",
+   "published": "2026-12-10T00:22+05:00",
+   "time_tashkent": "00:22",
+   "region": "БВ",
+   "type": "ofic",
+   "source": "GNews/Власть Ближнего Востока",
+   "feed": "GNews/Власть Ближнего Востока",
+   "paywall": false,
+   "title": "From Genocide to “GenoLIE”: How a Word Born from the Shoah Was Weaponized Against Israel - gov.il",
+   "summary": "From Genocide to “GenoLIE”: How a Word Born from the Shoah Was Weaponized Against Israel&nbsp;&nbsp;gov.il",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1lWTd0dGRMRkt4OHpIV25OdldXRlJYaDZNR2pnUDE4OURXS1RRa0JEcmhBc1hHOEVIMjZ2V1dNVGtzWldnWV9SWFNzR3cwZ3RtRV8zekxOdUtpN1dyY0g0YVplOEVQVDY3NjBYX293OEc?oc=5",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": true
   },
   {
    "hash": "c392edb3c55a1644af1c2961d4d0dafb",
@@ -1123,7 +1525,8 @@
     "The Hindu",
     "CNA",
     "The National",
-    "The Telegraph"
+    "The Telegraph",
+    "Yahoo Finance"
    ],
    "also_links": [
     "https://news.google.com/rss/articles/CBMilAFBVV95cUxOeUhORk1ZMmpuYUQ5Um9CZzAzUUxsSjBfLTVXdDM1NlREUlNlV3UtRVpnZmtnaGE1VmVYVjVWbnNHLWN4UlZRbTNLMDA4Q0JxNThLcXdkUVU4cE9NRmlaVFEyXzJCcjEwcVdYQ0kxS0NuZG5IckNZY0pwWDluZlo5UnM1amp5bkpINHl3ckQ5Wjc3a3NH?oc=5",
@@ -1133,9 +1536,10 @@
     "https://www.thehindu.com/news/international/us-fed-raises-interest-rates-despite-extraordinary-trump-pressure/article71797186.ece",
     "https://www.channelnewsasia.com/world/us-fed-inflation-interest-rates-trump-pressure-6659911",
     "https://news.google.com/rss/articles/CBMilAFBVV95cUxORktJQlJmRncwWF9FWXFVTGhMQ21xa05vZklKeFhJclFGd29TMTU2TkV4M25ySkFiMkdUdjliMHVlMWtscUpkTmdJRE5iSlhuUGNLeWt0Q3RLTExZRTE0N2JOeWVuOUJwRDRNdF9qeUpNLUJIeXgzX1RjX21VdXpIX0pMTHQ5aGNTUnNlRV9XMFZUTl95?oc=5",
-    "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUmtxVkMzTXdDYVFaVXpNVXlGMGp6RmhsQ21tRHFueDdrUDFBVkFFUHp1eGc3WlA5dVZRZUlLWDhvM2Y0TU5lTHhiOFh5cWxmS1l3MFJHU2I2YXJSR1dtZlFDeFhqRC1kWmhMVFdkczhhRUoxVHdEVDZQaDdPZzRKMENmWnpXR2VSUHlyVlNpeEFzYS1VZ1NDUF9HVm81QjNTbjZOU3V3?oc=5"
+    "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUmtxVkMzTXdDYVFaVXpNVXlGMGp6RmhsQ21tRHFueDdrUDFBVkFFUHp1eGc3WlA5dVZRZUlLWDhvM2Y0TU5lTHhiOFh5cWxmS1l3MFJHU2I2YXJSR1dtZlFDeFhqRC1kWmhMVFdkczhhRUoxVHdEVDZQaDdPZzRKMENmWnpXR2VSUHlyVlNpeEFzYS1VZ1NDUF9HVm81QjNTbjZOU3V3?oc=5",
+    "https://news.google.com/rss/articles/CBMijwFBVV95cUxORE55TVRYWWEtZ0FPWUx5RDR1NzY1SWtqU3VHSnJIeUQxRGlBbk9IWmxfMy04Y21IaUE1bG9YNHNNYU9MYklUY2s0R1NCcFFGamFpdkMwSjlUYnFmWDhhMjQ2WXc3eU5tVEN2QW9KWnpnTVpHbTZ3UkRzdXAtcmRuT25STjY1Ql9uQ3ExX0twUQ?oc=5"
    ],
-   "sources_count": 9,
+   "sources_count": 10,
    "confirmed": true
   },
   {
@@ -1279,6 +1683,23 @@
    "confirmed": false
   },
   {
+   "hash": "804e30206da24cd14f8b0e1d26791400",
+   "published": "2026-12-10T00:19+05:00",
+   "time_tashkent": "00:19",
+   "region": "МИР",
+   "type": "smi",
+   "source": "BBC",
+   "feed": "GNews/Агентства и мировые СМИ",
+   "paywall": false,
+   "title": "NI numbers and account information stolen in Hargreaves Lansdown cyber-attack",
+   "summary": "NI numbers and account information stolen in Hargreaves Lansdown cyber-attack&nbsp;&nbsp;BBC",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9hdC0wMFZiLVhLcmE2TndiN2lPSVQwaTlVaGR4ZWFXc2t1eTJ4UFdhREVZWXR3SDJoT2tpbUl6X0VaRXkxcWlZR01NSWh0aDdsMGFsaGtPMmIyNFE?oc=5",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": false
+  },
+  {
    "hash": "7db66828f2d38ca48b547a8680158631",
    "published": "2026-12-10T00:19+05:00",
    "time_tashkent": "00:19",
@@ -1330,23 +1751,6 @@
    "confirmed": false
   },
   {
-   "hash": "5d193a31a563e94ff592464c1fd5f71b",
-   "published": "2026-12-10T00:17+05:00",
-   "time_tashkent": "00:17",
-   "region": "МИР",
-   "type": "pay",
-   "source": "Bloomberg",
-   "feed": "GNews/Платные: Bloomberg/WaPo/Economist",
-   "paywall": true,
-   "title": "Senate Group Opposes E15 Measure in Threat to Farm Bill",
-   "summary": "Senate Group Opposes E15 Measure in Threat to Farm Bill&nbsp;&nbsp;Bloomberg",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPM1ZKa2dsVWZJS1g0aUpfV1NpVlBQYUljX1hPbU9TWmY3RlFVeFlMNXNpN3lNd0htcHBlOHlzQ1lBRFB0VnZMV3p1Sm1zUkFfZWlBWXdGQTVZU2h5bkFxV1VaQTBzUFhSSTdGb1paZVN2T09CZXVfdTIxQ2xYNjVwWmNrdS1INEJ4LUhwWThBal9OMXRKQkMyUkFobUczY1pWbWlOY09ORzhlUQ?oc=5",
-   "also": [],
-   "also_links": [],
-   "sources_count": 1,
-   "confirmed": false
-  },
-  {
    "hash": "4a7725730b86e1320a97802641daa86b",
    "published": "2026-12-10T00:17+05:00",
    "time_tashkent": "00:17",
@@ -1362,6 +1766,23 @@
    "also_links": [],
    "sources_count": 1,
    "confirmed": true
+  },
+  {
+   "hash": "5d193a31a563e94ff592464c1fd5f71b",
+   "published": "2026-12-10T00:17+05:00",
+   "time_tashkent": "00:17",
+   "region": "МИР",
+   "type": "pay",
+   "source": "Bloomberg",
+   "feed": "GNews/Платные: Bloomberg/WaPo/Economist",
+   "paywall": true,
+   "title": "Senate Group Opposes E15 Measure in Threat to Farm Bill",
+   "summary": "Senate Group Opposes E15 Measure in Threat to Farm Bill&nbsp;&nbsp;Bloomberg",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPM1ZKa2dsVWZJS1g0aUpfV1NpVlBQYUljX1hPbU9TWmY3RlFVeFlMNXNpN3lNd0htcHBlOHlzQ1lBRFB0VnZMV3p1Sm1zUkFfZWlBWXdGQTVZU2h5bkFxV1VaQTBzUFhSSTdGb1paZVN2T09CZXVfdTIxQ2xYNjVwWmNrdS1INEJ4LUhwWThBal9OMXRKQkMyUkFobUczY1pWbWlOY09ORzhlUQ?oc=5",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": false
   },
   {
    "hash": "a95b518806c715c8048afd6ead4687d4",
@@ -1467,6 +1888,23 @@
    "confirmed": false
   },
   {
+   "hash": "7b1e4cbb8b4790bd73e32693c50c705e",
+   "published": "2026-12-10T00:14+05:00",
+   "time_tashkent": "00:14",
+   "region": "УКР",
+   "type": "ofic",
+   "source": "The Kyiv Independent",
+   "feed": "GNews/Украина: власть и СМИ",
+   "paywall": false,
+   "title": "Russia sentences 2 young Ukrainian men in occupied Luhansk Oblast",
+   "summary": "Russia sentences 2 young Ukrainian men in occupied Luhansk Oblast&nbsp;&nbsp;The Kyiv Independent",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQb29tSjRScjZ6aEdCa3VNaWVmcE1kNEJQOWY1T3UydFhUbVczbFV1by02bnpXT0ZkeVJUVGxFOEFYdG82ZmRkQ2E0X2MzM2pmUkV2WTYyUWl3c2Vna1hVcTg4TmlVWmwtMzFWaTlxMVVnSW5TRXAtN1VCODZkWVdYUkt3LTZIY2pyRm0zNDY3Q0NzR2RMa24tbGwxZDhwV1VOazU2eVVTX2ZOT0IzMzNNejgwR29Pdw?oc=5",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": true
+  },
+  {
    "hash": "6a7088fbd01f65118111e3dc8851f987",
    "published": "2026-12-10T00:14+05:00",
    "time_tashkent": "00:14",
@@ -1501,23 +1939,6 @@
    "confirmed": false
   },
   {
-   "hash": "7b1e4cbb8b4790bd73e32693c50c705e",
-   "published": "2026-12-10T00:14+05:00",
-   "time_tashkent": "00:14",
-   "region": "УКР",
-   "type": "ofic",
-   "source": "The Kyiv Independent",
-   "feed": "GNews/Украина: власть и СМИ",
-   "paywall": false,
-   "title": "Russia sentences 2 young Ukrainian men in occupied Luhansk Oblast",
-   "summary": "Russia sentences 2 young Ukrainian men in occupied Luhansk Oblast&nbsp;&nbsp;The Kyiv Independent",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQb29tSjRScjZ6aEdCa3VNaWVmcE1kNEJQOWY1T3UydFhUbVczbFV1by02bnpXT0ZkeVJUVGxFOEFYdG82ZmRkQ2E0X2MzM2pmUkV2WTYyUWl3c2Vna1hVcTg4TmlVWmwtMzFWaTlxMVVnSW5TRXAtN1VCODZkWVdYUkt3LTZIY2pyRm0zNDY3Q0NzR2RMa24tbGwxZDhwV1VOazU2eVVTX2ZOT0IzMzNNejgwR29Pdw?oc=5",
-   "also": [],
-   "also_links": [],
-   "sources_count": 1,
-   "confirmed": true
-  },
-  {
    "hash": "2dbad548ffd378c41f1acdec4551c10f",
    "published": "2026-12-10T00:13+05:00",
    "time_tashkent": "00:13",
@@ -1537,23 +1958,6 @@
    ],
    "sources_count": 2,
    "confirmed": true
-  },
-  {
-   "hash": "729665860b50434a3ee5a943384631c6",
-   "published": "2026-12-10T00:12+05:00",
-   "time_tashkent": "00:12",
-   "region": "БВ",
-   "type": "smi",
-   "source": "Il Sole 24 ORE",
-   "feed": "GNews/Mideast",
-   "paywall": false,
-   "title": "Middle East War. Israel: Orthodox-Eisenkot coalition agreement: crackdown on settlement expansion",
-   "summary": "Middle East War. Israel: Orthodox-Eisenkot coalition agreement: crackdown on settlement expansion&nbsp;&nbsp;Il Sole 24 ORE",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNakFVS3JPMHRKYlh2c2tELV90ak0tNTl1bUZ6NXAzcmU3dWdZbk11UWZsc05PQXBDeG5SUV9zT2hfOHBZd2s5bmd2RUNlTnlvaTNCQXZULTJOR0ZzUFJtSkxCcVh6RmVBOGhGTnRFd09aOGZoaXVlWTJCMjNIcUtLNDRpU0dwbmo0VEFUZ3d2dm1wZmJwSjFVRzgzaTRRS19iNlJpeGVwclRIS0szeDZJbndYaklhU3o1NE1fV1NoTUkyUQ?oc=5",
-   "also": [],
-   "also_links": [],
-   "sources_count": 1,
-   "confirmed": false
   },
   {
    "hash": "15e78b699b280ee172fab11b65bdd86e",
@@ -1634,6 +2038,23 @@
    "confirmed": false
   },
   {
+   "hash": "729665860b50434a3ee5a943384631c6",
+   "published": "2026-12-10T00:12+05:00",
+   "time_tashkent": "00:12",
+   "region": "БВ",
+   "type": "smi",
+   "source": "Il Sole 24 ORE",
+   "feed": "GNews/Mideast",
+   "paywall": false,
+   "title": "Middle East War. Israel: Orthodox-Eisenkot coalition agreement: crackdown on settlement expansion",
+   "summary": "Middle East War. Israel: Orthodox-Eisenkot coalition agreement: crackdown on settlement expansion&nbsp;&nbsp;Il Sole 24 ORE",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNakFVS3JPMHRKYlh2c2tELV90ak0tNTl1bUZ6NXAzcmU3dWdZbk11UWZsc05PQXBDeG5SUV9zT2hfOHBZd2s5bmd2RUNlTnlvaTNCQXZULTJOR0ZzUFJtSkxCcVh6RmVBOGhGTnRFd09aOGZoaXVlWTJCMjNIcUtLNDRpU0dwbmo0VEFUZ3d2dm1wZmJwSjFVRzgzaTRRS19iNlJpeGVwclRIS0szeDZJbndYaklhU3o1NE1fV1NoTUkyUQ?oc=5",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": false
+  },
+  {
    "hash": "560d253a2b0afddfa7f9a0615f9d7800",
    "published": "2026-12-10T00:12+05:00",
    "time_tashkent": "00:12",
@@ -1666,10 +2087,31 @@
    "title": "US House votes to avert shutdown as Senate struggles to align on a strategy",
    "summary": "",
    "link": "https://www.investing.com/news/economy-news/us-house-tees-up-vote-to-avert-shutdown-but-senate-pursues-a-different-approach-5075996",
+   "also": [
+    "Reuters"
+   ],
+   "also_links": [
+    "https://news.google.com/rss/articles/CBMixAFBVV95cUxNWGhoMGtNOUp3SEFzV2w2V0lsQUlKUUNxQzhxR1h6SVBILWZzOHROdVJmZXdScVJ6bnlEd2hxYmNiTjZwMTNyVlZ6MnZXelV6TUJGM0NQSDFXdFA1U1JUb1E2cWl1ZnZiME5xZ1FMS2hFdnRScEZ0NE1BRWpCWXlqUkVLM1l5MFZWMEozNzlJVUJTNkk0a1ltNGJLdTh0d2ZSZzFmMjFNU0Y4ZXhqY0NEMlBRcV9tTms2NjFTZFIxVjFmYV9i?oc=5"
+   ],
+   "sources_count": 2,
+   "confirmed": true
+  },
+  {
+   "hash": "0565422fdcfa163aefbcfb841f5b48d9",
+   "published": "2026-12-10T00:11+05:00",
+   "time_tashkent": "00:11",
+   "region": "США",
+   "type": "ofic",
+   "source": "USGS (.gov)",
+   "feed": "GNews/Экономика и безопасность США",
+   "paywall": false,
+   "title": "Media Alert: Low-level Flights to Image Geology over Eastern Georgia and Southwestern South Carolina",
+   "summary": "Media Alert: Low-level Flights to Image Geology over Eastern Georgia and Southwestern South Carolina&nbsp;&nbsp;USGS (.gov)",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQUZqckZwWWNHVFczeUlTSmQ0NFg3ZExCLWlSUGN0RmNFMzFuZHZLYlc3UEpheUo3eTUtQ2pTeFBncTJWd1V1bEJGV0hjLUpkNVRaVFlxMDJlRGpVZzJ2YkJ6TldjZnJoM2c2UWxmZ19qUVN5UGNkVXJtZWR2X3FSTGxEMjltSUpWZk5hRTN3dDBlM0YzN256Q0NXVXNDaEFQaG9SNW5SZlg2dlJDR3hsSU53NA?oc=5",
    "also": [],
    "also_links": [],
    "sources_count": 1,
-   "confirmed": false
+   "confirmed": true
   },
   {
    "hash": "cabd3f2d349fc8bb22e0fe63b9c1355c",
@@ -1704,23 +2146,6 @@
    "also_links": [],
    "sources_count": 1,
    "confirmed": false
-  },
-  {
-   "hash": "0565422fdcfa163aefbcfb841f5b48d9",
-   "published": "2026-12-10T00:11+05:00",
-   "time_tashkent": "00:11",
-   "region": "США",
-   "type": "ofic",
-   "source": "USGS (.gov)",
-   "feed": "GNews/Экономика и безопасность США",
-   "paywall": false,
-   "title": "Media Alert: Low-level Flights to Image Geology over Eastern Georgia and Southwestern South Carolina",
-   "summary": "Media Alert: Low-level Flights to Image Geology over Eastern Georgia and Southwestern South Carolina&nbsp;&nbsp;USGS (.gov)",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQUZqckZwWWNHVFczeUlTSmQ0NFg3ZExCLWlSUGN0RmNFMzFuZHZLYlc3UEpheUo3eTUtQ2pTeFBncTJWd1V1bEJGV0hjLUpkNVRaVFlxMDJlRGpVZzJ2YkJ6TldjZnJoM2c2UWxmZ19qUVN5UGNkVXJtZWR2X3FSTGxEMjltSUpWZk5hRTN3dDBlM0YzN256Q0NXVXNDaEFQaG9SNW5SZlg2dlJDR3hsSU53NA?oc=5",
-   "also": [],
-   "also_links": [],
-   "sources_count": 1,
-   "confirmed": true
   },
   {
    "hash": "2e6c85caf23e1820e3687b00fad357af",
@@ -1869,6 +2294,23 @@
    "confirmed": false
   },
   {
+   "hash": "1dd844b436efebb884241ca68ba368f6",
+   "published": "2026-12-10T00:07+05:00",
+   "time_tashkent": "00:07",
+   "region": "АТР",
+   "type": "smi",
+   "source": "The Straits Times",
+   "feed": "GNews/ЮВА, Австралия, Океания",
+   "paywall": false,
+   "title": "Russian strike on shopping centre in northern Ukraine injures 20, president says",
+   "summary": "Russian strike on shopping centre in northern Ukraine injures 20, president says&nbsp;&nbsp;The Straits Times",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNc1h0WGxlUXZsZWplNlNvNTBESlBTOFpuSzBLWDhDR0N5VmtqbHZxRHpYWVktRmFONUxGS0dJT0V0ZFRxWTQ1TnE3ZUZvZ2dNRmMwdVFUU2FfYkY2RHNSeXh4bkRhdk5LeHRSTjAzeUFEYklnVW83LVc2M2Y5cHloQ25qMmxQM1g5RnBZRS1WSWJOZzgyTmNPMll3WEg1TWhROGVUYkJra0RZQXJuQ3Z6Z0d4d3ZNZ25Fa0w5RmVn?oc=5",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": false
+  },
+  {
    "hash": "d64b5572e57f701a60df006714477817",
    "published": "2026-12-10T00:07+05:00",
    "time_tashkent": "00:07",
@@ -1901,23 +2343,6 @@
    "title": "Here's what higher interest rates mean for your finances",
    "summary": "Here's what higher interest rates mean for your finances&nbsp;&nbsp;USA Today",
    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQZXlmd0dZdTBpZ0R2T0wtaGU1X2ZmNzhfeHBNOXE3c0tfOFNkUTE2LV9kMVhIOWtDRTFQZmMzeG94ZGt1VjhDYU4zRnhEcS1HRUEwSkRocGRvQngwR2hYMU0wa29PaXdUSHVpeTlQb3o2UW1NT1gxLU1ydHNnd2VTcjZsa0ZzM0tHYnVibUtZbElpdkt1cHlFZDhNX1ZDLUdmRnBWcHhqeDhQaExPWmtpSDVod1V4ZVZsM0hkNFVCdkFSQmNKNUlGLVdSUmlHQkJq?oc=5",
-   "also": [],
-   "also_links": [],
-   "sources_count": 1,
-   "confirmed": false
-  },
-  {
-   "hash": "1dd844b436efebb884241ca68ba368f6",
-   "published": "2026-12-10T00:07+05:00",
-   "time_tashkent": "00:07",
-   "region": "АТР",
-   "type": "smi",
-   "source": "The Straits Times",
-   "feed": "GNews/ЮВА, Австралия, Океания",
-   "paywall": false,
-   "title": "Russian strike on shopping centre in northern Ukraine injures 20, president says",
-   "summary": "Russian strike on shopping centre in northern Ukraine injures 20, president says&nbsp;&nbsp;The Straits Times",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNc1h0WGxlUXZsZWplNlNvNTBESlBTOFpuSzBLWDhDR0N5VmtqbHZxRHpYWVktRmFONUxGS0dJT0V0ZFRxWTQ1TnE3ZUZvZ2dNRmMwdVFUU2FfYkY2RHNSeXh4bkRhdk5LeHRSTjAzeUFEYklnVW83LVc2M2Y5cHloQ25qMmxQM1g5RnBZRS1WSWJOZzgyTmNPMll3WEg1TWhROGVUYkJra0RZQXJuQ3Z6Z0d4d3ZNZ25Fa0w5RmVn?oc=5",
    "also": [],
    "also_links": [],
    "sources_count": 1,
@@ -1963,7 +2388,8 @@
     "Euronews",
     "The Hindu",
     "CNA",
-    "The Globe and Mail"
+    "The Globe and Mail",
+    "EL PAÍS English"
    ],
    "also_links": [
     "https://www.investing.com/news/forex-news/asian-currencies-hold-steady-kiwi-gains-after-rbnz-hike-5075297",
@@ -1976,27 +2402,11 @@
     "https://www.euronews.com/2026/12/09/federal-reserve-raises-rates-and-signals-more-hikes-in-2027-despite-trumps-call-for-cuts",
     "https://www.thehindu.com/news/international/us-fed-raises-interest-rates-despite-extraordinary-trump-pressure/article71797186.ece",
     "https://www.channelnewsasia.com/world/us-fed-raises-interest-rates-despite-extraordinary-trump-pressure-6659911",
-    "https://news.google.com/rss/articles/CBMijwJBVV95cUxQNVBwRUdUd0ZLRDV0NFBBRm4tSTlQd3EtMUQwcFp2dHFtbnNvX0k0bnpwNHd2R0t5dzFneHFCMktkNExPOXJhbjZYYU1tZzFrWW82c3QzUVRJQjRhRWJlMV9OT0VHX012RmFkbm1PUEh2alNCMDZCcmluYVAtdFh6THE3ZVN4VlBNSk9va1NOT0xCcGRiRDZKb1B0b1A2NWZMU3VIeTNpTDZfVGcxbWY4Y1k3RTY3eFZlUDFwS3RtNU9kazhyMEE0LXpybGt6bms3bG9uc09Qd2RiU29nS1pvN3hLNDF1Ti16Tkg3YTF5MFBweUNkOUxlQ043OXJZbUE2bldvQkFPTVZyQk5BeGlZ?oc=5"
+    "https://news.google.com/rss/articles/CBMijwJBVV95cUxQNVBwRUdUd0ZLRDV0NFBBRm4tSTlQd3EtMUQwcFp2dHFtbnNvX0k0bnpwNHd2R0t5dzFneHFCMktkNExPOXJhbjZYYU1tZzFrWW82c3QzUVRJQjRhRWJlMV9OT0VHX012RmFkbm1PUEh2alNCMDZCcmluYVAtdFh6THE3ZVN4VlBNSk9va1NOT0xCcGRiRDZKb1B0b1A2NWZMU3VIeTNpTDZfVGcxbWY4Y1k3RTY3eFZlUDFwS3RtNU9kazhyMEE0LXpybGt6bms3bG9uc09Qd2RiU29nS1pvN3hLNDF1Ti16Tkg3YTF5MFBweUNkOUxlQ043OXJZbUE2bldvQkFPTVZyQk5BeGlZ?oc=5",
+    "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOWGQwakZnd1lmTFlzQTZ2MTMycjM4aE5oT0NaR3VrYk8yaFcwdTB2NFU5NXFTeThfZU9NU1RmX1FoZzQ4WWx4QWNrREYwN3NxdFZZZWdEMUNLTHBtVEJJR1BmQW5rMU5ydzN1RnFfMnJoT2V1eWxPUGNfb3NKWmh6blhKTGJRaEs3MEJiY2JfNzh3cWNiVUxZNlRZUjY3czcxLV9GN0cxSUVPNE1nVGJXWDRIcHd2aDNNYkNGZkQtbFJNczR2dUl4dmE4MUFMb1dpT05qa2RR0gHqAUFVX3lxTE5FT3RNT0lobGhaMnBEa3lPOTVOR2FyWkJFX21TVXptY0tmQWlpbHVhT3JWRldGbVE2clRmNkxjNVBUV3BvcFFpU0NvaVV4RnkwQkVqR2dBN2VLcWJZbndfRzBOU2VpN2ZCTG84QzBiMVJSWFBsOFV3THNJQXVLbEM4eHB2Q1p4OEw1TmxkVjBNcmhLRU9JVFRjeFByYWdlaF9ROWxpWm5mS0FyZ2U3TGdPaDJJenVqQW9NZVZvOE9JWWt3OXkwc1pobDdlQUVhWWdKMFgxNDZxNlZBV2JRQkdKRGU4dnlKVzJTdw?oc=5"
    ],
-   "sources_count": 12,
+   "sources_count": 13,
    "confirmed": true
-  },
-  {
-   "hash": "14ee6d9054d1d559ada4089292676e6f",
-   "published": "2026-12-10T00:04+05:00",
-   "time_tashkent": "00:04",
-   "region": "МИР",
-   "type": "smi",
-   "source": "Guardian",
-   "feed": "Guardian",
-   "paywall": false,
-   "title": "Canada unveils new ‘North Star’ foreign policy plan to reduce reliance on US",
-   "summary": "First major update in two decades focuses on Ottawa’s ‘cornerstone’ relations with Europe, and underlines importance of China and IndiaCanada says it will no longer be “overly reliant on any one partner” in its first new foreign policy plan in two de",
-   "link": "https://www.theguardian.com/world/2026/dec/09/canada-north-star-foreign-policy-plan-reliance-us",
-   "also": [],
-   "also_links": [],
-   "sources_count": 1,
-   "confirmed": false
   },
   {
    "hash": "14cba55eb6feddebf84d84fe3b4b1cde",
@@ -2050,6 +2460,23 @@
    "confirmed": false
   },
   {
+   "hash": "14ee6d9054d1d559ada4089292676e6f",
+   "published": "2026-12-10T00:04+05:00",
+   "time_tashkent": "00:04",
+   "region": "МИР",
+   "type": "smi",
+   "source": "Guardian",
+   "feed": "Guardian",
+   "paywall": false,
+   "title": "Canada unveils new ‘North Star’ foreign policy plan to reduce reliance on US",
+   "summary": "First major update in two decades focuses on Ottawa’s ‘cornerstone’ relations with Europe, and underlines importance of China and IndiaCanada says it will no longer be “overly reliant on any one partner” in its first new foreign policy plan in two de",
+   "link": "https://www.theguardian.com/world/2026/dec/09/canada-north-star-foreign-policy-plan-reliance-us",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": false
+  },
+  {
    "hash": "a7d76c5f133dfed2be7e5485c681f306",
    "published": "2026-12-10T00:04+05:00",
    "time_tashkent": "00:04",
@@ -2078,10 +2505,16 @@
    "title": "Supreme Court questions Trump’s 24-hour deportations to third countries",
    "summary": "Justices heard the first of three major cases on the president’s aggressive immigration policies",
    "link": "https://www.ft.com/content/fe9d6b12-2ce1-49b2-86c6-b351903a84f6?syn-25a6b1a6=1",
-   "also": [],
-   "also_links": [],
-   "sources_count": 1,
-   "confirmed": false
+   "also": [
+    "Reuters",
+    "AP News"
+   ],
+   "also_links": [
+    "https://news.google.com/rss/articles/CBMiygFBVV95cUxNbGtiQkZTclkzRWF3eXVxT2FlRVJRcWJ6a05zMWVoTERwMHVZUWoxekNMOFYySjc4Q1dvWEZ5alZVbHpqbHdnQmJubnVoMzFzZ2k5ZlF4bWJWd0NTRXpPaGZGcHhVZU0tbW00VjduZnFFMFdwdDFDTjhPTDdqNnNWdC16NzdhdTBHRGZPMXhNQTFxNmEybjhKSVVMSmMzcVZJaVRNejhRUEFJRjh6N05uZlRuNXlPaHNwR3k4bEVCQnVMMkhpY055YlBn?oc=5",
+    "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMG5sc3BxbU1waEpldXRhQjJQNzRvUnRQcFVwbWxJZUZlSTZ5NHJacVB5RUJSWVQtQ18zVFJMbzMxa244bm1QQ2JycWVmM3RpbGxmNWxKS3Z3ajJZMFNqV0czVkpoYTg0Qy1JcndoTTB2SUhEMmI5U2tQT0NNQmlxNFF0SDY2QmR5ek9EY1VHODMySHlOcHFHYUtHeDZXWVlPbVhfRnpsOA?oc=5"
+   ],
+   "sources_count": 3,
+   "confirmed": true
   },
   {
    "hash": "6887d768620c8d9c62b8f0dcecf73c7f",
@@ -2116,6 +2549,23 @@
    "also_links": [],
    "sources_count": 1,
    "confirmed": true
+  },
+  {
+   "hash": "37e978b0ccc3071da2e0544c62c34e54",
+   "published": "2026-12-10T00:02+05:00",
+   "time_tashkent": "00:02",
+   "region": "МИР",
+   "type": "smi",
+   "source": "AFP.com",
+   "feed": "AFP",
+   "paywall": false,
+   "title": "UAE Convenes Global Leaders to Advance Water Security and Maternal and Child Health at 2026 UN Water Conference",
+   "summary": "UAE Convenes Global Leaders to Advance Water Security and Maternal and Child Health at 2026 UN Water Conference&nbsp;&nbsp;AFP.com",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTEFoTVp0Z0JzYnotcy1IblNiRm16ZWR0TE1HR3I4LVJTdXRtOGg4cWxFOXpjcjlIUTAzRW9hTFZQZW8tS0d6NEhUMUpXQU5BVlk5RG9wVVlYS1RZMi1KV0s1VmM5eXF4UnJFOEljWXU1TUJacXNJeGVKN01tTWZKZnk1WGxmOWpPWlVmdWVxU0s3RHJwUGhWMXhPSlVlc0ttMnV3LWp6NDB6WlU5VU84a0NtWWYwRkpB?oc=5",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": false
   },
   {
    "hash": "936d70f6ee59c677c941bbde16134f78",
@@ -2167,6 +2617,31 @@
    "also_links": [],
    "sources_count": 1,
    "confirmed": false
+  },
+  {
+   "hash": "6c40e5b044454a788f179d6d4ed0f11a",
+   "published": "2026-12-10T00:01+05:00",
+   "time_tashkent": "00:01",
+   "region": "АТР",
+   "type": "smi",
+   "source": "Japan Wire by Kyodo News",
+   "feed": "GNews/Япония",
+   "paywall": false,
+   "title": "BREAKING NEWS: U.S. Fed raises key interest rate amid signs of persistent inflation",
+   "summary": "BREAKING NEWS: U.S. Fed raises key interest rate amid signs of persistent inflation&nbsp;&nbsp;Japan Wire by Kyodo News",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBXaHV5VnlOdWJua0VHVHk4OU0xa243dGdrVFNhZ1A2X0M1aWVqcTdqVjFlZWJENGtZaDJyN2gyMkEwYzdKYjdZTGhhYUp0RjJUaUtsREhIYVNtQQ?oc=5",
+   "also": [
+    "China Daily",
+    "GNews/CentralBanks",
+    "Yonhap"
+   ],
+   "also_links": [
+    "https://news.google.com/rss/articles/CBMifkFVX3lxTE9zU0xqcnUtVFVqWHdMLWxUa0hLYVJHaGtOTDg0NEtjdWF5V3RGOFZ6b2IxRjduanhxdFJ0ODVuQjJvd3Vybkdjc0x3YUkzbHhZQUh1bjAydldqY1ViVVNpbTN4OHNkdDBwcEdfWWhGOGhsRVF1QXl4eFFPS0drUQ?oc=5",
+    "https://news.google.com/rss/articles/CBMitAFBVV95cUxOemRqUWpIMHhHVjNBVVJ0QVViRm5qWEJKWnBCWDZGNWdNRGhHVnQ2Snp2T2hpS3ZTLWoyVS03eUNjZGM2YnV6V05lcm1icm5RZ1ZnT2hBUXVkU0tDZ1VYTVYxekFzV1N1LXZ3MU5GZnBwbU5pdnVqcVhUVXUxS1ZucjlxVFpkLXpJSzktei1Ha1pZUF9PN0prc19IOWJGVmt4QnJuU1NlY0NyOXNtQWZCSlVnNTjSAboBQVVfeXFMTmlqX2NPWnU3TlNWOUU0MlkzR2FmUzZ4eGo2VDFJSXljSnRvTFhlSnJQUUl4aVdEdjM1NEtyclVFa1dCZS1YTXFGcTNpWDZnYmFjRl9wc3Y5bU1fejNPcGpIZGhudDhTY3RGRlBEdU1ZcWRYeWh3Q2toUUNCQ0ZrM2FLRjJWcFl0a0FOUUJyN1hWM2pTcGFNUEQ5b0hXLXNFcHNUdF9LZHFuTnNqYk5NOGJoTWpmY050Tlln?oc=5",
+    "https://en.yna.co.kr/view/AEN20261210000551315"
+   ],
+   "sources_count": 4,
+   "confirmed": true
   },
   {
    "hash": "f15e5bdf9d5f8898b569a7da5bea5ae0",
@@ -2252,29 +2727,21 @@
    "confirmed": false
   },
   {
-   "hash": "6c40e5b044454a788f179d6d4ed0f11a",
-   "published": "2026-12-10T00:01+05:00",
-   "time_tashkent": "00:01",
-   "region": "АТР",
+   "hash": "00971b4cb128fe0d2779fcfe86959edf",
+   "published": "2026-12-10T00:00+05:00",
+   "time_tashkent": "00:00",
+   "region": "США",
    "type": "smi",
-   "source": "Japan Wire by Kyodo News",
-   "feed": "GNews/Япония",
+   "source": "The Hill",
+   "feed": "The Hill",
    "paywall": false,
-   "title": "BREAKING NEWS: U.S. Fed raises key interest rate amid signs of persistent inflation",
-   "summary": "BREAKING NEWS: U.S. Fed raises key interest rate amid signs of persistent inflation&nbsp;&nbsp;Japan Wire by Kyodo News",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBXaHV5VnlOdWJua0VHVHk4OU0xa243dGdrVFNhZ1A2X0M1aWVqcTdqVjFlZWJENGtZaDJyN2gyMkEwYzdKYjdZTGhhYUp0RjJUaUtsREhIYVNtQQ?oc=5",
-   "also": [
-    "China Daily",
-    "GNews/CentralBanks",
-    "Yonhap"
-   ],
-   "also_links": [
-    "https://news.google.com/rss/articles/CBMifkFVX3lxTE9zU0xqcnUtVFVqWHdMLWxUa0hLYVJHaGtOTDg0NEtjdWF5V3RGOFZ6b2IxRjduanhxdFJ0ODVuQjJvd3Vybkdjc0x3YUkzbHhZQUh1bjAydldqY1ViVVNpbTN4OHNkdDBwcEdfWWhGOGhsRVF1QXl4eFFPS0drUQ?oc=5",
-    "https://news.google.com/rss/articles/CBMitAFBVV95cUxOemRqUWpIMHhHVjNBVVJ0QVViRm5qWEJKWnBCWDZGNWdNRGhHVnQ2Snp2T2hpS3ZTLWoyVS03eUNjZGM2YnV6V05lcm1icm5RZ1ZnT2hBUXVkU0tDZ1VYTVYxekFzV1N1LXZ3MU5GZnBwbU5pdnVqcVhUVXUxS1ZucjlxVFpkLXpJSzktei1Ha1pZUF9PN0prc19IOWJGVmt4QnJuU1NlY0NyOXNtQWZCSlVnNTjSAboBQVVfeXFMTmlqX2NPWnU3TlNWOUU0MlkzR2FmUzZ4eGo2VDFJSXljSnRvTFhlSnJQUUl4aVdEdjM1NEtyclVFa1dCZS1YTXFGcTNpWDZnYmFjRl9wc3Y5bU1fejNPcGpIZGhudDhTY3RGRlBEdU1ZcWRYeWh3Q2toUUNCQ0ZrM2FLRjJWcFl0a0FOUUJyN1hWM2pTcGFNUEQ5b0hXLXNFcHNUdF9LZHFuTnNqYk5NOGJoTWpmY050Tlln?oc=5",
-    "https://en.yna.co.kr/view/AEN20261210000551315"
-   ],
-   "sources_count": 4,
-   "confirmed": true
+   "title": "Will there be an Eisenkot honeymoon with America?",
+   "summary": "Replacing Benjamin Netanyahu with Gadi Eisenkot offers Israel a chance to restore bipartisan support in Washington, though his success will depend on managing his relationship with President Trump and addressing the regional threat posed by Iran.",
+   "link": "https://thehill.com/opinion/international/6267831-trump-eisengot-iran-strategy/",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": false
   },
   {
    "hash": "272134bac7d31c7c0b5c21a71d2fc77e",
@@ -2298,17 +2765,17 @@
    "confirmed": true
   },
   {
-   "hash": "00971b4cb128fe0d2779fcfe86959edf",
+   "hash": "b2818b46b703500e9f64cd2dee7069df",
    "published": "2026-12-10T00:00+05:00",
    "time_tashkent": "00:00",
-   "region": "США",
+   "region": "АТР",
    "type": "smi",
-   "source": "The Hill",
-   "feed": "The Hill",
+   "source": "The Age",
+   "feed": "The Age",
    "paywall": false,
-   "title": "Will there be an Eisenkot honeymoon with America?",
-   "summary": "Replacing Benjamin Netanyahu with Gadi Eisenkot offers Israel a chance to restore bipartisan support in Washington, though his success will depend on managing his relationship with President Trump and addressing the regional threat posed by Iran.",
-   "link": "https://thehill.com/opinion/international/6267831-trump-eisengot-iran-strategy/",
+   "title": "Confidence in LNP sours on key election battleground issue",
+   "summary": "Confidence in LNP sours on key election battleground issue&nbsp;&nbsp;The Age",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQRkJrTGdyWVlDWHFvMjUteXpMLUZlSU9tVG9TdldNeUhGVVdsdkxtQWxkVGNMdFdPc2JBSDhLTzBKclU5dFJnTU5DR0RhNkx0cGg1SWtyZVdJTjlpZmo4Zk5uZGVtSVJlRUxvRlY2R1Mtdi1wSk4tU292U25jSGRJbGl5aUZCU3Iyd2hVMTEwTFRYTVVlM2Y1SXAyMnhVNDE0WFZNMHdFaDRxMHJlaVU0YTNtNUtvRm1Wc2JNeWUwY2hWclU?oc=5",
    "also": [],
    "also_links": [],
    "sources_count": 1,
@@ -2381,23 +2848,6 @@
    "title": "Pro-European politicians promise to deliver stability even though they helped normalise far-right extremes",
    "summary": "Pro-European politicians promise to deliver stability even though they helped normalise far-right extremes&nbsp;&nbsp;EUobserver",
    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNTGlQZjN0QkhYaFJtSmNZVjRBRlBaTmd3NENXQ0VDZV9fX1lBQkNyMmdOZmY1TVpNNG1JTjZTby1qSVMxOHBnWkdjVDRMajd0Rm5CT3AzTVBQNzU5dVZkNE1KcjlaZ2c1T1NHQ0ZWeGJnQTBrYmFCRUFobk03anJfZmFHREtnWXZGMVpHYkM4NHVHVDFvX2Jfbk5nR3VvdXhsR0V6ZmZlY0hQU1FPdjNhcmNYLWxYc2U5a0lmUkxjb1JTcnRFdnd0b20tekxFVEtMcERN?oc=5",
-   "also": [],
-   "also_links": [],
-   "sources_count": 1,
-   "confirmed": false
-  },
-  {
-   "hash": "b2818b46b703500e9f64cd2dee7069df",
-   "published": "2026-12-10T00:00+05:00",
-   "time_tashkent": "00:00",
-   "region": "АТР",
-   "type": "smi",
-   "source": "The Age",
-   "feed": "The Age",
-   "paywall": false,
-   "title": "Confidence in LNP sours on key election battleground issue",
-   "summary": "Confidence in LNP sours on key election battleground issue&nbsp;&nbsp;The Age",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQRkJrTGdyWVlDWHFvMjUteXpMLUZlSU9tVG9TdldNeUhGVVdsdkxtQWxkVGNMdFdPc2JBSDhLTzBKclU5dFJnTU5DR0RhNkx0cGg1SWtyZVdJTjlpZmo4Zk5uZGVtSVJlRUxvRlY2R1Mtdi1wSk4tU292U25jSGRJbGl5aUZCU3Iyd2hVMTEwTFRYTVVlM2Y1SXAyMnhVNDE0WFZNMHdFaDRxMHJlaVU0YTNtNUtvRm1Wc2JNeWUwY2hWclU?oc=5",
    "also": [],
    "also_links": [],
    "sources_count": 1,
