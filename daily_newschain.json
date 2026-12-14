@@ -2,23 +2,214 @@
  "date": "2026-12-14",
  "window": {
   "from": "2026-12-14T00:00+05:00",
-  "to": "2026-12-14T09:24+05:00"
+  "to": "2026-12-14T09:38+05:00"
  },
- "updated": "2026-12-14T09:24+05:00",
- "count": 954,
+ "updated": "2026-12-14T09:38+05:00",
+ "count": 968,
  "by_region": {
-  "МИР": 130,
-  "США": 101,
+  "МИР": 132,
+  "США": 102,
   "ЕВ": 111,
-  "УКР": 11,
-  "БВ": 145,
+  "УКР": 13,
+  "БВ": 148,
   "ЦА": 9,
-  "ЮА": 22,
+  "ЮА": 25,
   "АТР": 300,
   "АФР": 26,
-  "РЫН": 99
+  "РЫН": 102
  },
  "items": [
+  {
+   "hash": "36790b1a84f7ef398012fd326d3e167e",
+   "published": "2026-12-14T09:32+05:00",
+   "time_tashkent": "09:32",
+   "region": "БВ",
+   "type": "gos",
+   "source": "GNews/Иран, Ирак, Сирия, Йемен: госСМИ",
+   "feed": "GNews/Иран, Ирак, Сирия, Йемен: госСМИ",
+   "paywall": false,
+   "title": "Saudi aggression targets two fuel stations in Hodeida - وكالة سبأ",
+   "summary": "Saudi aggression targets two fuel stations in Hodeida&nbsp;&nbsp;وكالة سبأ",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE96ZXpVZHFBVVYtTmpTczNhcXZGcFJiTHpGS1VCOXZ5cTBVelc1Rnd2eWtzRjR3VC1iai1vU2FxUjBBOXJtVk5zYUNhdWZVZTg?oc=5",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": false
+  },
+  {
+   "hash": "6cac04ab2af7f2388049ae81d34e7211",
+   "published": "2026-12-14T09:32+05:00",
+   "time_tashkent": "09:32",
+   "region": "АТР",
+   "type": "smi",
+   "source": "NHKニュース",
+   "feed": "GNews/Япония",
+   "paywall": false,
+   "title": "With Isabella Bird — Part 5: On the Road to Aomori - Journeys in Japan | NHK WORLD-JAPAN",
+   "summary": "With Isabella Bird — Part 5: On the Road to Aomori - Journeys in Japan | NHK WORLD-JAPAN&nbsp;&nbsp;NHKニュース",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0wV09yX3YxNUFJMEp2THhUVlVGUU81a2IySGtsZzFRX2ZTTTVkcFVYN3BRZVJya2JLb1RXYzlvQTMzMjIzUEVtcmg5c1UyTFBwaTloWkdhbVRTVnpGRXc?oc=5",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": false
+  },
+  {
+   "hash": "4756ce4ed99c1666d9f406b354bb610c",
+   "published": "2026-12-14T09:30+05:00",
+   "time_tashkent": "09:30",
+   "region": "БВ",
+   "type": "gos",
+   "source": "GNews/Иран, Ирак, Сирия, Йемен: госСМИ",
+   "feed": "GNews/Иран, Ирак, Сирия, Йемен: госСМИ",
+   "paywall": false,
+   "title": "Saudi enemy targets communications network in Al-Adan village, Taiz - وكالة سبأ",
+   "summary": "Saudi enemy targets communications network in Al-Adan village, Taiz&nbsp;&nbsp;وكالة سبأ",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB1dlQxQi02cUMzczI3QWNITW1NeW5YWEhISlNkQkltWkZOQ0ZsT3hNSjFFNmFnTDhuTlVqc1dFd3o3SElQWjRMNzZhNC1kdE0?oc=5",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": false
+  },
+  {
+   "hash": "82f96ace5788a849953c37fa255875fe",
+   "published": "2026-12-14T09:30+05:00",
+   "time_tashkent": "09:30",
+   "region": "АТР",
+   "type": "smi",
+   "source": "SMH Politics",
+   "feed": "SMH Politics",
+   "paywall": false,
+   "title": "Under Trump, US detains more Australians than any other country",
+   "summary": "The number of Australians requiring consular assistance after being detained by US immigration authorities surged 70 per cent last financial year.",
+   "link": "https://www.smh.com.au/politics/federal/under-trump-us-detain-more-australians-than-any-other-country-20261214-p61m75.html?ref=rss&utm_medium=rss&utm_source=rss_politics_federal",
+   "also": [
+    "The Age"
+   ],
+   "also_links": [
+    "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOR25IRk0xcjJFbi15Uk0wYTVGY2ZGaVN4RS1kd0x3RGJEM2pHSUlLeGJEMEIzeV91dWR6MEZieUU3bk9NRWpUSEQ2TzBDOGRYTTUwb1ZkMFFrU1FXMHg1LWhTTkRScndySG1yQ1VYd21uVzhXajMtY3YxcHpUcmM2WVBOTEswWXc3UkRadG5WZFM3U0lIU1VoR2NBd3JZWmFJbW01WTdUNFZBWTNmV0toQS1OazlqWXAxY2ZFejhNbU1RTVE?oc=5"
+   ],
+   "sources_count": 2,
+   "confirmed": true
+  },
+  {
+   "hash": "0f29d571005412adf8fa26c97a0aab14",
+   "published": "2026-12-14T09:28+05:00",
+   "time_tashkent": "09:28",
+   "region": "ЮА",
+   "type": "smi",
+   "source": "The Daily Star",
+   "feed": "GNews/Пакистан, Индия, Бангладеш: СМИ",
+   "paywall": false,
+   "title": "12 banks at risk if top borrowers default",
+   "summary": "12 banks at risk if top borrowers default&nbsp;&nbsp;The Daily Star",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSFp3em0xbG03aGNkVzktX0E2LWl5RkZqS0puM203ZFlHci1xRkV6VV9pbkMzbGVnanpURFVCSkdhTzRib01KaU56bl9NWW0wdHlabE9ocEdmZ1dTbk9yS0FxRTh6ZjBoRVBmMUVXRVBad2tPaTNYT0s5QkNmQWRsYkEzTU5VNTYybTJ2UzVGdmJlczQtaV9JVmZ5RHVEUQ?oc=5",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": false
+  },
+  {
+   "hash": "cee2b880f23b965097801375cb408a4f",
+   "published": "2026-12-14T09:27+05:00",
+   "time_tashkent": "09:27",
+   "region": "АТР",
+   "type": "gos",
+   "source": "China Daily",
+   "feed": "GNews/Китай: власть и госСМИ",
+   "paywall": false,
+   "title": "Bigger paychecks, stronger demand: China’s 2027 economic priority",
+   "summary": "Bigger paychecks, stronger demand: China’s 2027 economic priority&nbsp;&nbsp;China Daily",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE83MFVCSWRad2tLYTgybERhWlVPMUwyMHJkc1Z4U0VuTEhZbXh0RXZnWTR3RGMyOWstNHdSS3NkQnlZRTIzU3Nmb3NUZUlVRzk3MUdQTVpqNGVDMUQ1OExOX19JX3RNbFNEMXIxcFJ3Q0NCaDhkVVUzeXk1NHFFQQ?oc=5",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": false
+  },
+  {
+   "hash": "7e8b301b438580879e34dd557bb2b863",
+   "published": "2026-12-14T09:27+05:00",
+   "time_tashkent": "09:27",
+   "region": "АТР",
+   "type": "gos",
+   "source": "China Daily",
+   "feed": "GNews/Китай: власть и госСМИ",
+   "paywall": false,
+   "title": "Major winter storm hits central and eastern China",
+   "summary": "Major winter storm hits central and eastern China&nbsp;&nbsp;China Daily",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5uQlZNQWZPYUxJM2JVY20tX0lFeENUTmtiX21fWE92UEl5bUJEeVJZazA1MnlncU9xR0UyYUFreTVvdUY3MEU4eml3MkJiUTRvSXNPRGpKVEJNdWNhakxPNzV6TlNHbktJWnVrbExoVmN1ZV9HbDBfbjRXMVRlUQ?oc=5",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": false
+  },
+  {
+   "hash": "1b18cbaab857e4d408da5507fefb49fc",
+   "published": "2026-12-14T09:26+05:00",
+   "time_tashkent": "09:26",
+   "region": "АТР",
+   "type": "smi",
+   "source": "SCMP",
+   "feed": "SCMP",
+   "paywall": false,
+   "title": "Take plenum’s spirit of ‘strict discipline’ to heart, John Lee tells officials",
+   "summary": "Hong Kong’s governing team must uphold strict discipline and boost efficiency as the city implements its first five-year plan, the chief executive has said, calling these, along with a strong sense of responsibility, the qualities local governance ne",
+   "link": "https://www.scmp.com/news/hong-kong/politics/article/3377944/take-plenums-spirit-strict-discipline-heart-john-lee-tells-officials",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": false
+  },
+  {
+   "hash": "98e0063c5bdb94ad4edc73d0fb569c41",
+   "published": "2026-12-14T09:25+05:00",
+   "time_tashkent": "09:25",
+   "region": "АТР",
+   "type": "smi",
+   "source": "The Age",
+   "feed": "The Age",
+   "paywall": false,
+   "title": "Golden Dragon ramps up gold hunt in red-hot WA Murchison",
+   "summary": "Golden Dragon ramps up gold hunt in red-hot WA Murchison&nbsp;&nbsp;The Age",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQWS01TkJjQklENVVhOVVnbGo5VkpDdmlTWEJhd1JIQVZKeXdNZVhwenB2eWRiT29fQzNHZHp5LWRVeFVJZ2psVS1NQjYtTGd2OFF4aUdIRW5IR3RsM2pPZkN2QzdsRHpYbTM0TGdYekNIcHZMNmw2Q0xmMXI1aUpQdkU1LUZ1bXE0VWc3emZUMzRuMEV3eGR1Vnc0ODVzNGhBRkF5SkQwbExEeEhNMGMtcXN3ZTMwWkhKd0VaUVVvaw?oc=5",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": false
+  },
+  {
+   "hash": "460a1f05731fcd7a09b116803a0220b4",
+   "published": "2026-12-14T09:21+05:00",
+   "time_tashkent": "09:21",
+   "region": "АТР",
+   "type": "smi",
+   "source": "The Korea Herald",
+   "feed": "GNews/Корея и КНДР",
+   "paywall": false,
+   "title": "Korean man arrested after two weeks with woman's body in Pattaya",
+   "summary": "Korean man arrested after two weeks with woman's body in Pattaya&nbsp;&nbsp;The Korea Herald",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1kMjNvRWwwZFhxVk5INmtISk9MbVdkV0p2YUdvdmcxUHR4MU42NkhhcE9lMi1zdWtyel9VTm5ERGpKOGZWZzI3NHBCNmJLMGVzbExvZkxvYw?oc=5",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": false
+  },
+  {
+   "hash": "106f01c96a2def480aa6117c20dfd4da",
+   "published": "2026-12-14T09:21+05:00",
+   "time_tashkent": "09:21",
+   "region": "АТР",
+   "type": "gos",
+   "source": "China Daily",
+   "feed": "GNews/Китай: власть и госСМИ",
+   "paywall": false,
+   "title": "Exhibition on Japan's invasion of Northeast China opens in Liaoning",
+   "summary": "Exhibition on Japan's invasion of Northeast China opens in Liaoning&nbsp;&nbsp;China Daily",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBQbUZqaGV0d0N3ai1JTjU4WmoxY2FYUzVoNEJ3RG95azBYRXdjNzBTOEljbE5fVnZXcGRUcFZxUkQydjVtOGpVU1VId1B2OTBKbmpZSzBVb05xX09rRGhiUUt5Vmt0ZWhuTG5xSjN5ZEJNYldVNHBGSXNnR2pfQQ?oc=5",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": false
+  },
   {
    "hash": "2b2972a0477aead8d9dd1ff9068d83e0",
    "published": "2026-12-14T09:20+05:00",
@@ -31,6 +222,40 @@
    "title": "Nancy Ip reappointed as HKUST president - 香港電台新聞網",
    "summary": "Nancy Ip reappointed as HKUST president&nbsp;&nbsp;香港電台新聞網",
    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPenVsaXBjS2lOVFY1cWN2bWVMOHBJSENPTWZ3TTh5OFpVdnF0LVE2dy1LT2dmTGo3WTBXbWhfQ2kwbzEzT003cUtVM3htMGVRZTVlbUY0aExlNG1kTFRMUjdYcXdUcDlJU3pSQXRUb3h1NHc2OXZfMFBySFM1LTJ0SlBNTm9VcUk?oc=5",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": false
+  },
+  {
+   "hash": "dc3e0af7b00ea74ee19b19b5488e0e34",
+   "published": "2026-12-14T09:17+05:00",
+   "time_tashkent": "09:17",
+   "region": "РЫН",
+   "type": "smi",
+   "source": "Investing.com",
+   "feed": "Investing.com",
+   "paywall": false,
+   "title": "Asia FX muted as dollar holds near 21-mth high ahead of c.bank-packed week",
+   "summary": "",
+   "link": "https://www.investing.com/news/forex-news/asia-fx-muted-as-dollar-holds-near-21mth-high-ahead-of-cbankpacked-week-5084273",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": false
+  },
+  {
+   "hash": "9d49a72a3730bd5a214aec909932b1ec",
+   "published": "2026-12-14T09:16+05:00",
+   "time_tashkent": "09:16",
+   "region": "РЫН",
+   "type": "smi",
+   "source": "Livemint",
+   "feed": "GNews/CentralBanks",
+   "paywall": false,
+   "title": "Gold prices: Impact of past Fed interest rate decisions indicate how yellow metal could fare in future — Check outlook",
+   "summary": "Gold prices: Impact of past Fed interest rate decisions indicate how yellow metal could fare in future — Check outlook&nbsp;&nbsp;Livemint",
+   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPX3kxQ2dBeTlwUzVqR1hkSU43OVJOMFFaY0FUUm1lc3RxclRYOGszNWd3cTFpc2RIWllsU2Z0cU8ycjJ1emlQdl9COV95VVJPZEFQVnRtcnJ0Q29qVEtMdWNoYlVFbFF0NE9ONEZBc2Z6THFMQjJRd2FtQ3k0Nmxrc0ktbzlyT21LRGNON0tfcUNRdHJhTlV3R2tyQVNuWTBCM3ZqQUd2Y1I5bTdFRU5vaE9Nc3JQb2xzWGJCNkJPWUNTbUZjdWNWenF4R0FTTTNWSFVLd2E5d1k3eE1mdUQ3eXJHR0tZXzFlZ1h6aUhsTEdaT2IyN3U3eERB0gH_AUFVX3lxTE5IaEpCZ3JCcElNNTRSODVRT1BzOVdtakZhck0zT0R2Zi15bXRJSnRvU0dtOU1OWlcxd2tWZ1hNNzAtNkh5VDBybmlEN2dwUUtJdS1TaFZIMExpVnVmRUxFTlpXSGVMVXlTTU9NZUdldkprczc1ck1mWWQ1VVdDSTFCd3dIZjZXT09zLVk1Qkhad3dHTFdjU21meFM0SldCSVZQVVdtOXlVZ1NQTVc0QlNNN2wzVi1QM0szOXVMZlNKWGRMb0JDNDloeHdoMERwZmswaWt1VU55endQOFVBeXlUQ2JJQ1RtaVNrVGxFOEtVX2FrUXAxek9OX25HRUZKcw?oc=5",
    "also": [],
    "also_links": [],
    "sources_count": 1,
@@ -52,6 +277,29 @@
    "also_links": [],
    "sources_count": 1,
    "confirmed": false
+  },
+  {
+   "hash": "9043cae173d540b520e3dac67d103033",
+   "published": "2026-12-14T09:16+05:00",
+   "time_tashkent": "09:16",
+   "region": "МИР",
+   "type": "smi",
+   "source": "Reuters",
+   "feed": "Reuters",
+   "paywall": false,
+   "title": "Vietnam licences Trump Tower project in Hanoi",
+   "summary": "Vietnam licences Trump Tower project in Hanoi&nbsp;&nbsp;Reuters",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTlhrN09IUzFvc3dyU1FDaFA4UVlQOGVqMVVKQnhONUlkcEpJYU9rdmU4S2JfODlqdlA4VlhqZEQtZktyS2pHRkY3REVESnBicjkxOG9FTHNsUk1FUWR4MWFXTGVWaEpHaVpnelRkaUpObVRvTWdZRnQ2UGplbGRNR2xNTjdDMERxbG9QR2NlUjNfTVJsMm43TDlsTDZpQQ?oc=5",
+   "also": [
+    "AP News",
+    "Investing.com"
+   ],
+   "also_links": [
+    "https://news.google.com/rss/articles/CBMijgFBVV95cUxQWUFiZEpmVHFxVUx5cW5SY3NlMGdwYzNuaTBWX1lzanJwVzlyYjctdTB4b05hWWhycFZWejdWT083Sk9wcDU5S3pFb0RKcG15SjlJT1hkUVA3eHliaVMtajV0S3RvNk51T290Vnd6ZVZ6SU81WC1adEdIRFJtaVNvcDhFaGpQV3JvZjUxWDRB?oc=5",
+    "https://www.investing.com/news/economy-news/vietnam-licences-trump-tower-project-in-hanoi-5084275"
+   ],
+   "sources_count": 3,
+   "confirmed": true
   },
   {
    "hash": "4d7b943a1a80db19d151d0e532618fb8",
@@ -82,6 +330,40 @@
    "title": "Stocks rise as traders hold out hope for ‘Santa rally’",
    "summary": "Asian equities are in positive territory and Wall Street is poised to gain at start of last full trading week of 2026",
    "link": "https://www.ft.com/content/aa064e99-6c4b-4173-bdac-d3c1f9fa7070?syn-25a6b1a6=1",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": false
+  },
+  {
+   "hash": "e898d866270aa97f0af06dfac08e9337",
+   "published": "2026-12-14T09:15+05:00",
+   "time_tashkent": "09:15",
+   "region": "РЫН",
+   "type": "pay",
+   "source": "Bloomberg Tech",
+   "feed": "Bloomberg Tech",
+   "paywall": true,
+   "title": "India’s Black Box Announces $500 Million US Data Center Deal",
+   "summary": "Black Box Ltd. announced a deal worth more than $500 million with an unnamed global company for a large-scale US data center infrastructure project, the largest contract in the Indian firm’s history.",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-14/india-s-black-box-announces-500-million-us-data-center-deal",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": false
+  },
+  {
+   "hash": "c1f9c4e2e7b98f0b49fdf2023b3b2dc6",
+   "published": "2026-12-14T09:09+05:00",
+   "time_tashkent": "09:09",
+   "region": "ЮА",
+   "type": "smi",
+   "source": "The Hindu",
+   "feed": "The Hindu",
+   "paywall": false,
+   "title": "Who are the ministers in Gadi Eisenkot’s new Israel government?",
+   "summary": "Eisenkot, who ousted longest-serving PM Benjamin Netanyahu, leads the 38th Israeli government. Liran Avisar Ben Horin is slated to become Israel’s first female finance minister",
+   "link": "https://www.thehindu.com/news/international/gadi-eisenkotisraelprime-minister-whoare-ministers-in-new-government/article71803014.ece",
    "also": [],
    "also_links": [],
    "sources_count": 1,
@@ -173,6 +455,23 @@
    "confirmed": false
   },
   {
+   "hash": "5e048de6726c3541f33af1ecb5180dc6",
+   "published": "2026-12-14T09:03+05:00",
+   "time_tashkent": "09:03",
+   "region": "МИР",
+   "type": "pay",
+   "source": "Bloomberg.com",
+   "feed": "GNews/Платные: Bloomberg/WaPo/Economist",
+   "paywall": true,
+   "title": "Thai Airways Appoints First Woman CEO in 66-Year History",
+   "summary": "Thai Airways Appoints First Woman CEO in 66-Year History&nbsp;&nbsp;Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVWlybWN0U1BLSGhidFg3Zi13S1dKbmZCaGZOZ3A3OVctR2FkQzRXZU9kUUJvWVlHaFFHZHFLNFhuemVaWW5YMWs4R0pQNFJHa3dWaDBKQ1c3a2gwbGFpUU9UamtQSndocFBWdVlxLU43Vm9GY2s4cFhUNXBlaDdUZWhIWktMc05TVXl2WWNmZ3VVYmxSTmMtSmVDTndQbTI3aGJqcEVGaFE2N1U?oc=5",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": false
+  },
+  {
    "hash": "1ce8c3020e8c5c9afbe902cc6adbc361",
    "published": "2026-12-14T09:02+05:00",
    "time_tashkent": "09:02",
@@ -201,6 +500,23 @@
    "title": "LDP loses 14 seats in Ibaraki assembly election",
    "summary": "LDP loses 14 seats in Ibaraki assembly election&nbsp;&nbsp;The Japan Times",
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxObHMweWMzMU1Jb0x4NUFSaFpBZTBMZ3o0NUdqU3lmMlBEWHZhclB6dkprMXFfX3RpUUYtaWhiRDYyVklnVFoxVzZDQndHaHp1MHFGcms3N00zeHBjSFZPaHRNemZ5elJpdmhWMkM1UTBsZEFISEdVREcwTUpKQ1NmVEFPU2VjUHdRQzZXM1I2WkNOX25o?oc=5",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": false
+  },
+  {
+   "hash": "bf7e38434973fc710bf9fa3c0f012b20",
+   "published": "2026-12-14T09:00+05:00",
+   "time_tashkent": "09:00",
+   "region": "РЫН",
+   "type": "pay",
+   "source": "Bloomberg",
+   "feed": "Bloomberg",
+   "paywall": true,
+   "title": "Amundi, William Blair Bet on More Gains in Africa’s Local Debt Markets",
+   "summary": "Money managers from Amundi SA to William Blair BV are positioning for further gains in Africa’s frontier debt markets in 2027 after a banner year for some of the continent’s local-currency bonds.",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-14/amundi-william-blair-bet-on-more-gains-in-africa-s-local-debt-markets",
    "also": [],
    "also_links": [],
    "sources_count": 1,
@@ -239,23 +555,6 @@
    "title": "Cambridge Learning Now in Southeast Asia: XCL Education Malaysia Secures Exclusive Partnership with Downing College, University of Cambridge",
    "summary": "Cambridge Learning Now in Southeast Asia: XCL Education Malaysia Secures Exclusive Partnership with Downing College, University of Cambridge&nbsp;&nbsp;Taiwan News",
    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9yQzN0T0IxOW9DOGQ2b19VNnlDaVpBY0gtNnJBRFM1YXZORWVFUUI1SmpsLVZoS2dpSVp6TUR5d21mal9zWjhzZjlBcVVMWWVpN2FZdFhLdFo?oc=5",
-   "also": [],
-   "also_links": [],
-   "sources_count": 1,
-   "confirmed": false
-  },
-  {
-   "hash": "bf7e38434973fc710bf9fa3c0f012b20",
-   "published": "2026-12-14T09:00+05:00",
-   "time_tashkent": "09:00",
-   "region": "РЫН",
-   "type": "pay",
-   "source": "Bloomberg",
-   "feed": "Bloomberg",
-   "paywall": true,
-   "title": "Amundi, William Blair Bet on More Gains in Africa’s Local Debt Markets",
-   "summary": "Money managers from Amundi SA to William Blair BV are positioning for further gains in Africa’s frontier debt markets in 2027 after a banner year for some of the continent’s local-currency bonds.",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-14/amundi-william-blair-bet-on-more-gains-in-africa-s-local-debt-markets",
    "also": [],
    "also_links": [],
    "sources_count": 1,
@@ -328,6 +627,23 @@
    "title": "(LEAD) Unification minister nominee calls for restoring 2018 inter-Korean military pact",
    "summary": "SEOUL, Dec. 14 (Yonhap) -- Unification Minister nominee Hong Ihk-pyo on Monday s...",
    "link": "https://en.yna.co.kr/view/AEN20261214003751315",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": false
+  },
+  {
+   "hash": "ee5d4f178659af1d7be1582907ca3837",
+   "published": "2026-12-14T08:54+05:00",
+   "time_tashkent": "08:54",
+   "region": "ЮА",
+   "type": "smi",
+   "source": "The Daily Star",
+   "feed": "GNews/Пакистан, Индия, Бангладеш: СМИ",
+   "paywall": false,
+   "title": "Minister urges imams to speak against potential AL sabotage during Juma sermons",
+   "summary": "Minister urges imams to speak against potential AL sabotage during Juma sermons&nbsp;&nbsp;The Daily Star",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQTkpYMndWN1hSd0pYV3owU0lEM0Z5NVlMemlqMnV2My14Tk5OZHc4TkZJNUJWWmhLU3dBYVJsLXdfZGJlVVM1MmxUVzV4ZlVvZVBCc29zaFpRRF94MFRHdVJrQVdrLS1SZllZT1FvS0FDc2RNZVQtYVpnT2hIeXRTMVpmVkVCZUlkUHAzLUR6UHJqcTVUVHhoV0JCWHh0eVc5eW5hUThuc1VzVjhjMTdjVVdQdFhQOXZBUjFrTlo2Z28tdE1LTHA3LUx3VlQ?oc=5",
    "also": [],
    "also_links": [],
    "sources_count": 1,
@@ -628,23 +944,6 @@
    "confirmed": false
   },
   {
-   "hash": "49cd380f455d2d2dc2db0f9b87ec3116",
-   "published": "2026-12-14T08:39+05:00",
-   "time_tashkent": "08:39",
-   "region": "АТР",
-   "type": "smi",
-   "source": "Rappler",
-   "feed": "Rappler",
-   "paywall": false,
-   "title": "Budget watchdogs flag proposed P25-M COP pavilion insertion during bicam",
-   "summary": "The People's Budget Coalition warns that approving the proposed amendment of Cagayan de Oro 2nd District congressman Rufus Rodriguez ‘may open the floodgates for totally new bicam insertions, similar to the flood control insertions before’",
-   "link": "https://www.rappler.com/philippines/watchdogs-flag-rufus-rodriguez-cop-pavilion-2027-budget-bicam-insertion/",
-   "also": [],
-   "also_links": [],
-   "sources_count": 1,
-   "confirmed": false
-  },
-  {
    "hash": "3d524840c4669480acf8a020ca41c10f",
    "published": "2026-12-14T08:39+05:00",
    "time_tashkent": "08:39",
@@ -673,6 +972,23 @@
    "title": "Microsoft president warns lack of public trust could hold back AI innovation",
    "summary": "Microsoft's Brad Smith urged Congress to move faster on AI safeguards, warning that safety risks could undermine public trust and hold back innovation.",
    "link": "https://www.cnbc.com/2026/12/14/microsoft-ai-safety-public-trust.html",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": false
+  },
+  {
+   "hash": "49cd380f455d2d2dc2db0f9b87ec3116",
+   "published": "2026-12-14T08:39+05:00",
+   "time_tashkent": "08:39",
+   "region": "АТР",
+   "type": "smi",
+   "source": "Rappler",
+   "feed": "Rappler",
+   "paywall": false,
+   "title": "Budget watchdogs flag proposed P25-M COP pavilion insertion during bicam",
+   "summary": "The People's Budget Coalition warns that approving the proposed amendment of Cagayan de Oro 2nd District congressman Rufus Rodriguez ‘may open the floodgates for totally new bicam insertions, similar to the flood control insertions before’",
+   "link": "https://www.rappler.com/philippines/watchdogs-flag-rufus-rodriguez-cop-pavilion-2027-budget-bicam-insertion/",
    "also": [],
    "also_links": [],
    "sources_count": 1,
@@ -751,27 +1067,6 @@
    "confirmed": true
   },
   {
-   "hash": "7a746678726d223f414e8d202baf6685",
-   "published": "2026-12-14T08:32+05:00",
-   "time_tashkent": "08:32",
-   "region": "АТР",
-   "type": "smi",
-   "source": "Australian Broadcasting Corporation",
-   "feed": "GNews/Австралия: СМИ",
-   "paywall": false,
-   "title": "Victoria Police cracking down on firebugs during summer danger period - ABC News & Headlines",
-   "summary": "Victoria Police cracking down on firebugs during summer danger period&nbsp;&nbsp;ABC News & Headlines – Australian Broadcasting Corporation",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNnJ0Y05CMjFtZjd6V1hqUEFyanB4SXRVdFFZdWp5NHgwQ0pfTUNDSWFEeTE3TndfMjRXRXJrWHd5cVhSZzZrbzZuanBqTkRFZmFvU2l3ZHlWUWZCWm80WGtkR1ZCLXIwaXl2MmRDa3Iya0NoWG93Z2ZJSzU2Zk83MTE5dmVGVVRlVlVtS0RrcFBQN3lYZXQ4YlpZUVdvcUwt?oc=5",
-   "also": [
-    "AP"
-   ],
-   "also_links": [
-    "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9NOEllM0V6d2pNSU82SmxCRmNYRWxZaWJ0bC1XNFRZMUNlRFZIRC1rT2ZHUG12Mmw5dUg5ZHRxS3dHN1U?oc=5"
-   ],
-   "sources_count": 2,
-   "confirmed": true
-  },
-  {
    "hash": "9c56b993d098ed9959f4cf6565f30e34",
    "published": "2026-12-14T08:32+05:00",
    "time_tashkent": "08:32",
@@ -806,6 +1101,27 @@
    "confirmed": false
   },
   {
+   "hash": "7a746678726d223f414e8d202baf6685",
+   "published": "2026-12-14T08:32+05:00",
+   "time_tashkent": "08:32",
+   "region": "АТР",
+   "type": "smi",
+   "source": "Australian Broadcasting Corporation",
+   "feed": "GNews/Австралия: СМИ",
+   "paywall": false,
+   "title": "Victoria Police cracking down on firebugs during summer danger period - ABC News & Headlines",
+   "summary": "Victoria Police cracking down on firebugs during summer danger period&nbsp;&nbsp;ABC News & Headlines – Australian Broadcasting Corporation",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNnJ0Y05CMjFtZjd6V1hqUEFyanB4SXRVdFFZdWp5NHgwQ0pfTUNDSWFEeTE3TndfMjRXRXJrWHd5cVhSZzZrbzZuanBqTkRFZmFvU2l3ZHlWUWZCWm80WGtkR1ZCLXIwaXl2MmRDa3Iya0NoWG93Z2ZJSzU2Zk83MTE5dmVGVVRlVlVtS0RrcFBQN3lYZXQ4YlpZUVdvcUwt?oc=5",
+   "also": [
+    "AP"
+   ],
+   "also_links": [
+    "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9NOEllM0V6d2pNSU82SmxCRmNYRWxZaWJ0bC1XNFRZMUNlRFZIRC1rT2ZHUG12Mmw5dUg5ZHRxS3dHN1U?oc=5"
+   ],
+   "sources_count": 2,
+   "confirmed": true
+  },
+  {
    "hash": "5bf0372d2ef6925fa7ac068e1c7a294e",
    "published": "2026-12-14T08:31+05:00",
    "time_tashkent": "08:31",
@@ -821,6 +1137,29 @@
    "also_links": [],
    "sources_count": 1,
    "confirmed": false
+  },
+  {
+   "hash": "b98384cf4e1081b39376fdbc9e77f79f",
+   "published": "2026-12-14T08:30+05:00",
+   "time_tashkent": "08:30",
+   "region": "РЫН",
+   "type": "smi",
+   "source": "Investing.com",
+   "feed": "Investing.com",
+   "paywall": false,
+   "title": "China’s Xi says EU’s trade diversification push should not mean excluding China",
+   "summary": "",
+   "link": "https://www.investing.com/news/economic-indicators/chinas-xi-says-eus-trade-diversification-push-should-not-mean-excluding-china-5084244",
+   "also": [
+    "The Straits Times",
+    "Reuters"
+   ],
+   "also_links": [
+    "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZnl0UHpBbWsyNW10QVlsell2N3FPWGZMcmw3WVl5NGF2VHNaQXpTNHR5M2pfWWQtVTQ4LUQyWlBRUElDaEpwVGZtdnR3NElQREM3ZzhlMEcxVFNlYjBTcVV3VklSV2xka3ZRY1RNVS1vX1ltRzZkVTBfZXl0ZFZaVVFPd1N1Mjg2T2JMd2FPdFF4YXROU1VuNlJOVUY2SmN6NlhWV19FUVltVmdPdk1raQ?oc=5",
+    "https://news.google.com/rss/articles/CBMimAFBVV95cUxPeFpoUlQ5VVNnY1U3aVhEdDVpOEVSZlBfLWRVeURZTlZobzVsNVdYNF9CbWd5YndQVlFKY0pzT0FYQTVDWkJOS1g1b3dpR05YSzFxcFQxTW1iMFltNi1pZEZraXRoSkpVcTRqT2RYbkVFVEY4MUZFZnlSZVFCNGpLb0NtVWpQdnhPQ05SVmNyOGUwaG9fQnJERA?oc=5"
+   ],
+   "sources_count": 3,
+   "confirmed": true
   },
   {
    "hash": "41efc3612621f4a9e2199a6052430d22",
@@ -859,29 +1198,6 @@
    "also_links": [],
    "sources_count": 1,
    "confirmed": false
-  },
-  {
-   "hash": "b98384cf4e1081b39376fdbc9e77f79f",
-   "published": "2026-12-14T08:30+05:00",
-   "time_tashkent": "08:30",
-   "region": "РЫН",
-   "type": "smi",
-   "source": "Investing.com",
-   "feed": "Investing.com",
-   "paywall": false,
-   "title": "China’s Xi says EU’s trade diversification push should not mean excluding China",
-   "summary": "",
-   "link": "https://www.investing.com/news/economic-indicators/chinas-xi-says-eus-trade-diversification-push-should-not-mean-excluding-china-5084244",
-   "also": [
-    "The Straits Times",
-    "Reuters"
-   ],
-   "also_links": [
-    "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZnl0UHpBbWsyNW10QVlsell2N3FPWGZMcmw3WVl5NGF2VHNaQXpTNHR5M2pfWWQtVTQ4LUQyWlBRUElDaEpwVGZtdnR3NElQREM3ZzhlMEcxVFNlYjBTcVV3VklSV2xka3ZRY1RNVS1vX1ltRzZkVTBfZXl0ZFZaVVFPd1N1Mjg2T2JMd2FPdFF4YXROU1VuNlJOVUY2SmN6NlhWV19FUVltVmdPdk1raQ?oc=5",
-    "https://news.google.com/rss/articles/CBMimAFBVV95cUxPeFpoUlQ5VVNnY1U3aVhEdDVpOEVSZlBfLWRVeURZTlZobzVsNVdYNF9CbWd5YndQVlFKY0pzT0FYQTVDWkJOS1g1b3dpR05YSzFxcFQxTW1iMFltNi1pZEZraXRoSkpVcTRqT2RYbkVFVEY4MUZFZnlSZVFCNGpLb0NtVWpQdnhPQ05SVmNyOGUwaG9fQnJERA?oc=5"
-   ],
-   "sources_count": 3,
-   "confirmed": true
   },
   {
    "hash": "270b7d01c78aaaacc1740675d44ef321",
@@ -1018,6 +1334,23 @@
    "also_links": [],
    "sources_count": 1,
    "confirmed": false
+  },
+  {
+   "hash": "8d9a0e71c13a0c0f55055815556a35ec",
+   "published": "2026-12-14T08:21+05:00",
+   "time_tashkent": "08:21",
+   "region": "УКР",
+   "type": "ofic",
+   "source": "Ukrinform",
+   "feed": "GNews/Украина: власть и СМИ",
+   "paywall": false,
+   "title": "Bethlehem Peace Flame arrives in Uzhhorod and Lviv",
+   "summary": "Bethlehem Peace Flame arrives in Uzhhorod and Lviv&nbsp;&nbsp;Ukrinform",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxObGMzakJINno3dmY4Rjd6Rzd3cFVyTFp2a29sWERXeHQ0MFIzdVJLazBMajBIUFJzc05RSnVPakRsbURHWlhPX3IxOVB3QUE3SWJNTzN6a0I0ZFl3aTdkX3JxQVBPVWN2WDZiSmQ0WGlKMGVlOXVlelkyRWRWMUJQTzZUWmFyRHpWWDJZUnNOeEZmX3FGNjIteTU2R1ZtQjd1ektmU2h4b9IBrAFBVV95cUxQRXFKbnhMdGVHdU9EY2dQUkZDRWlUUXpFS1Jtcm1CR2NTeU1WdjVIVnBrZEdtSEd5NUhWT2pvQ3daZG85djI0VDJhTFZ6ZkhaNHN5OVdFRy1adjRzeGU5d0hZUjQ1aWJYRWpVc3piZFgtVFlRb0hVc1NVOXBpanlSUFMwY1k1MC01V2h1aWlLRUoweFNrMkVCUk9CNlBsQjYtMmF6SU1pUDhJMTZr?oc=5",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": true
   },
   {
    "hash": "e615a2f1050be95c99360aaef5aa1389",
@@ -1326,23 +1659,6 @@
    "confirmed": false
   },
   {
-   "hash": "97495e8c214568d5fe3a3ce15a1f653c",
-   "published": "2026-12-14T08:03+05:00",
-   "time_tashkent": "08:03",
-   "region": "МИР",
-   "type": "smi",
-   "source": "AP News",
-   "feed": "AP",
-   "paywall": false,
-   "title": "AUSTRALIA: los prodigios del billar que llevan sus habilidades al escenario internacional",
-   "summary": "AUSTRALIA: los prodigios del billar que llevan sus habilidades al escenario internacional&nbsp;&nbsp;AP News",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQXzh5X25tQTB1R29rZERpSC1rU0xxUnAtY3BQU1BEdUVsSWZDQ0g2NENENUd3b1N5T2l1bnI2azZfUXVEOUpVYi1hcWNyYUNsQ1ItN2R2ZU1OQVZtZmt4c1lYOVI0LXUxWkNGRVREdWFWb0ZDMUVxT3ZwUmstZ0dNNmlQRV9UZmYzQnp6OU95VFhPcmk3MnItNWxjQ3hkLVY5M0Z1a0w2bFQyeVBObkhmZmd5ampsdWY0aDZOeUJmeVNBRlJ4a1hLbGhMcHU5d3hoOEM1SHRIYmVEaWpXaWlN?oc=5",
-   "also": [],
-   "also_links": [],
-   "sources_count": 1,
-   "confirmed": false
-  },
-  {
    "hash": "8175702bf6f323f66b2394ffb40e58a9",
    "published": "2026-12-14T08:03+05:00",
    "time_tashkent": "08:03",
@@ -1354,6 +1670,29 @@
    "title": "Trump again urges Saudi Arabia to normalize relations with Israel",
    "summary": "Trump again urges Saudi Arabia to normalize relations with Israel&nbsp;&nbsp;AP News",
    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaFdfcEcyRlg4QWNySVFGUUpVbV9EajFLOW9haG5iTDF5RGpyQkpBVHM4a2tKZHprdmwwclE4dmtyZVlLTjI4dU5JMC11MXh5SXBGaUF4dFNDdmd3cXQyS2M4WXJzb1IyaVFNenRnWkh2eE1FTk53T29sbGJwLVlqd3lCb1E2dmRUME1lLUN2Rk5sODVQSHdzRzMwa1BSV1hEMEpOYl95aGZrZw?oc=5",
+   "also": [
+    "WPLG Local 10",
+    "GNews/СМИ Ближнего Востока"
+   ],
+   "also_links": [
+    "https://news.google.com/rss/articles/CBMitgFBVV95cUxONHkzY3k2enBuTlhvVUZFcWhzMXNmamVaWUVkdlQxQV9yS1ZnU0ZLbVpEdU1IZ2dFQ01MeUJGVFVjX0F2MmdWVmdGc1hxR0lzUW9Nd3EySnB6endqX1oxNnpsVjVXQkVaYUZIX1FOdVNIcEpweGtiT091VzR3VV9VY3FqRUh0bjBuVFJSVXcwTmlQZ2ZMTjZzRDVLX1l0Rmc2c29ocXUtT3dlNnJQR1lSS2ZvMHF2dw?oc=5",
+    "https://news.google.com/rss/articles/CBMifEFVX3lxTE55elNtRzBhSUJFS0FnLXB3OGVhODZmdThsZzRNc0w3ZzM2YzhFbGNGTWM1SXhoUUQxT3RQei0wM0xUbE1BU2JnOFJ4M19WQzlNdlE4OTJ1N3IyUExvZi1oTlhEX1cwaksybTNKMXVHSmtBWXRoTVdYdE00WDU?oc=5"
+   ],
+   "sources_count": 3,
+   "confirmed": true
+  },
+  {
+   "hash": "97495e8c214568d5fe3a3ce15a1f653c",
+   "published": "2026-12-14T08:03+05:00",
+   "time_tashkent": "08:03",
+   "region": "МИР",
+   "type": "smi",
+   "source": "AP News",
+   "feed": "AP",
+   "paywall": false,
+   "title": "AUSTRALIA: los prodigios del billar que llevan sus habilidades al escenario internacional",
+   "summary": "AUSTRALIA: los prodigios del billar que llevan sus habilidades al escenario internacional&nbsp;&nbsp;AP News",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQXzh5X25tQTB1R29rZERpSC1rU0xxUnAtY3BQU1BEdUVsSWZDQ0g2NENENUd3b1N5T2l1bnI2azZfUXVEOUpVYi1hcWNyYUNsQ1ItN2R2ZU1OQVZtZmt4c1lYOVI0LXUxWkNGRVREdWFWb0ZDMUVxT3ZwUmstZ0dNNmlQRV9UZmYzQnp6OU95VFhPcmk3MnItNWxjQ3hkLVY5M0Z1a0w2bFQyeVBObkhmZmd5ampsdWY0aDZOeUJmeVNBRlJ4a1hLbGhMcHU5d3hoOEM1SHRIYmVEaWpXaWlN?oc=5",
    "also": [],
    "also_links": [],
    "sources_count": 1,
@@ -1392,10 +1731,14 @@
    "title": "Thank You, Mr. Netanyahu — Take a Well-Deserved Break, and Come Back Stronger",
    "summary": "Thank You, Mr. Netanyahu — Take a Well-Deserved Break, and Come Back Stronger&nbsp;&nbsp;The Times of Israel",
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOM0dheVZqSjFDdUVadzVqZVZDRUxzaFIzSDBXZlEybGxpaTNxeGFlZnp2YXpwRDZ0dWpVLW45QzB2VTQyalRPV1pfeG5GZGx3enZSNjc1VTdkVmp2Unk2WHhVRzd2cmhPVnVfSnJpdnF1eHMtN0pNckFreExxRG5aNzNyd0RRQXZJLW5ZTG5CYW50ODlTSVRlQnNfaTM3cUxURmc5LUx2Rng?oc=5",
-   "also": [],
-   "also_links": [],
-   "sources_count": 1,
-   "confirmed": false
+   "also": [
+    "AP News"
+   ],
+   "also_links": [
+    "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBXTllFQUh1RklaanJvME5aZjcyVWdOMW5tM0xxcV9pQTBWbExzaDJWYmdSUmZYeEpfcjQzdGhjTGlVRTZaWWcxTlRvVXZTWHJmX3g4?oc=5"
+   ],
+   "sources_count": 2,
+   "confirmed": true
   },
   {
    "hash": "3b961b0898bc89df53dc07c72210b905",
@@ -1752,6 +2095,44 @@
    "confirmed": false
   },
   {
+   "hash": "e7159e39bd83d1e3d37b4386621605c1",
+   "published": "2026-12-14T07:54+05:00",
+   "time_tashkent": "07:54",
+   "region": "АТР",
+   "type": "smi",
+   "source": "Australian Broadcasting Corporation",
+   "feed": "GNews/Австралия: СМИ",
+   "paywall": false,
+   "title": "Woman charged with murder after 28-year-old partner's death in hospital - ABC News & Headlines",
+   "summary": "Woman charged with murder after 28-year-old partner's death in hospital&nbsp;&nbsp;ABC News & Headlines – Australian Broadcasting Corporation",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPSVBXVFRadEUxZEw0QWh3VHdOOGYwN1hxeUhiVTNMZk9vWHJZRGJ1cEhleF9MbE9Za3FzRGE5aGk5QS1RczhyQVB3eTdsRVVpMGxtbks2UEtHMHZQM290OE9UQTVyV1A0Z0tFWFRDbW9HbjRnQ2h6QzdGZzFrZWxOb3NUVGxBZEFfdzZQSTY5Y1RTSThoYlc1Z1F5ZTRiZjg0dnVjWVNHSDZhUQ?oc=5",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": false
+  },
+  {
+   "hash": "a429eb976c9e27d3b76ef3c944fb108b",
+   "published": "2026-12-14T07:53+05:00",
+   "time_tashkent": "07:53",
+   "region": "РЫН",
+   "type": "smi",
+   "source": "Vietnam.vn",
+   "feed": "GNews/CentralBanks",
+   "paywall": false,
+   "title": "Foreign exchange rates, USD/VND exchange rate today, December 14th: Will the US dollar continue to maintain its strength in the international currency market?",
+   "summary": "Foreign exchange rates, USD/VND exchange rate today, December 14th: Will the US dollar continue to maintain its strength in the international currency market?&nbsp;&nbsp;Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPQ0w4YkZGTzFBUUFtZGRJWHBodndKQjNwYkcxR2FWbW1wM0I5enNmLUxMa0FtMDRhclBVZkUtYzdkOWN0ajVKbHFVR3JKdkw5d25vVDJUTGZweGk5X3Zyak1CaWlXbURWd05RaEVfWXB4SFpBaHpEM0JYazhTcFBtV3lBRHc5UFB2OWJmQ1NxQ2RLb21jVVZqV2ZUY0VVaTBEX0VWR192ODB1azlVbWNmZWJxQXhWNlh6YXhRWW05UjE1TDVCcWsxUlRjQ2hJSW1JTWtV?oc=5",
+   "also": [
+    "Aktualita.co"
+   ],
+   "also_links": [
+    "https://news.google.com/rss/articles/CBMif0FVX3lxTFBUbDZCOWl5TmxlQWt5dDI4dDIxaldwcTRvWm5tUkxMRUJRbG1JTVl3WVBBaEstZGZNY2FSN0QwZ05OSlY0Wjg2QUdhM2pjNzZzWVZfYWNRY0RYWGhTb3JFdHF1Yko2SnFOR0tMcDMwRXowVXgtOG1FY3lvVldvSTA?oc=5"
+   ],
+   "sources_count": 2,
+   "confirmed": true
+  },
+  {
    "hash": "ce8b22b3cb04e91342f14591bf29fff8",
    "published": "2026-12-14T07:53+05:00",
    "time_tashkent": "07:53",
@@ -1790,25 +2171,21 @@
    "confirmed": false
   },
   {
-   "hash": "a429eb976c9e27d3b76ef3c944fb108b",
+   "hash": "dcf1dbe6c84b08023234358340c6d6cf",
    "published": "2026-12-14T07:53+05:00",
    "time_tashkent": "07:53",
-   "region": "РЫН",
+   "region": "АТР",
    "type": "smi",
-   "source": "Vietnam.vn",
-   "feed": "GNews/CentralBanks",
+   "source": "Australian Broadcasting Corporation",
+   "feed": "GNews/Австралия: СМИ",
    "paywall": false,
-   "title": "Foreign exchange rates, USD/VND exchange rate today, December 14th: Will the US dollar continue to maintain its strength in the international currency market?",
-   "summary": "Foreign exchange rates, USD/VND exchange rate today, December 14th: Will the US dollar continue to maintain its strength in the international currency market?&nbsp;&nbsp;Vietnam.vn",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPQ0w4YkZGTzFBUUFtZGRJWHBodndKQjNwYkcxR2FWbW1wM0I5enNmLUxMa0FtMDRhclBVZkUtYzdkOWN0ajVKbHFVR3JKdkw5d25vVDJUTGZweGk5X3Zyak1CaWlXbURWd05RaEVfWXB4SFpBaHpEM0JYazhTcFBtV3lBRHc5UFB2OWJmQ1NxQ2RLb21jVVZqV2ZUY0VVaTBEX0VWR192ODB1azlVbWNmZWJxQXhWNlh6YXhRWW05UjE1TDVCcWsxUlRjQ2hJSW1JTWtV?oc=5",
-   "also": [
-    "Aktualita.co"
-   ],
-   "also_links": [
-    "https://news.google.com/rss/articles/CBMif0FVX3lxTFBUbDZCOWl5TmxlQWt5dDI4dDIxaldwcTRvWm5tUkxMRUJRbG1JTVl3WVBBaEstZGZNY2FSN0QwZ05OSlY0Wjg2QUdhM2pjNzZzWVZfYWNRY0RYWGhTb3JFdHF1Yko2SnFOR0tMcDMwRXowVXgtOG1FY3lvVldvSTA?oc=5"
-   ],
-   "sources_count": 2,
-   "confirmed": true
+   "title": "'ISIS bride' who returned to Sydney granted bail amid alleged terror links - ABC News & Headlines",
+   "summary": "'ISIS bride' who returned to Sydney granted bail amid alleged terror links&nbsp;&nbsp;ABC News & Headlines – Australian Broadcasting Corporation",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONEgyT3RlSDRYNUVCcUZsbzFVWm84Uk80ZTh4dGlkWk5XeUFsU2lZQ0hvcWRZRU9YTVJ4eEcwZlVjOGZQU1RqSlBaVjFSNGtkRE50elJ1dHlYWFFtYlIzX2kzeUV5SjB2OGl3M2dNZ2hYNzZmUXF3R09vNjcyMlA1eDJjTmk2cHo2REp5NjFZNXNVVjNHUVNJd1UyUXY3N2hs?oc=5",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": false
   },
   {
    "hash": "0634a05fb44207f5f5e1c6e32fc658c4",
@@ -2128,23 +2505,6 @@
    "confirmed": false
   },
   {
-   "hash": "7b833d00d6707751ad0b166be5ce9029",
-   "published": "2026-12-14T07:39+05:00",
-   "time_tashkent": "07:39",
-   "region": "АТР",
-   "type": "smi",
-   "source": "The Korea Herald",
-   "feed": "GNews/Корея и КНДР",
-   "paywall": false,
-   "title": "Jobs, costs eclipse climate for Gen Z",
-   "summary": "Jobs, costs eclipse climate for Gen Z&nbsp;&nbsp;The Korea Herald",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBlbjNZcE9IVmx1U0tnQkV4TmoyTjNxNGFBY3pNS0NWT3FFWDRwRU1ta3F2QlV0cTJTeW0tcm1lZFJTNV9uMGg1RlZleWYwTGF5RTN3YWswMA?oc=5",
-   "also": [],
-   "also_links": [],
-   "sources_count": 1,
-   "confirmed": false
-  },
-  {
    "hash": "c04bf7b3bae9ee1aa90fc16a592cbe72",
    "published": "2026-12-14T07:39+05:00",
    "time_tashkent": "07:39",
@@ -2164,6 +2524,23 @@
    ],
    "sources_count": 2,
    "confirmed": true
+  },
+  {
+   "hash": "7b833d00d6707751ad0b166be5ce9029",
+   "published": "2026-12-14T07:39+05:00",
+   "time_tashkent": "07:39",
+   "region": "АТР",
+   "type": "smi",
+   "source": "The Korea Herald",
+   "feed": "GNews/Корея и КНДР",
+   "paywall": false,
+   "title": "Jobs, costs eclipse climate for Gen Z",
+   "summary": "Jobs, costs eclipse climate for Gen Z&nbsp;&nbsp;The Korea Herald",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBlbjNZcE9IVmx1U0tnQkV4TmoyTjNxNGFBY3pNS0NWT3FFWDRwRU1ta3F2QlV0cTJTeW0tcm1lZFJTNV9uMGg1RlZleWYwTGF5RTN3YWswMA?oc=5",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": false
   },
   {
    "hash": "5e3670d7b28602de1cef1ff7baa33482",
@@ -2327,23 +2704,6 @@
    "confirmed": false
   },
   {
-   "hash": "63e1905f5d776f4e59df44abee2ef868",
-   "published": "2026-12-14T07:31+05:00",
-   "time_tashkent": "07:31",
-   "region": "АТР",
-   "type": "smi",
-   "source": "Taiwan News",
-   "feed": "GNews/Тайвань и Гонконг",
-   "paywall": false,
-   "title": "Sino Jet Becomes the Only Operator Member of IBAC's Industry Partner Programme in Asia-Pacific",
-   "summary": "Sino Jet Becomes the Only Operator Member of IBAC's Industry Partner Programme in Asia-Pacific&nbsp;&nbsp;Taiwan News",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA3X0c5YVlxeHVCb2l4b0ZJaGZNV2tRRWt4TmRFeFlwazNMaUlmQ1pMdVdBM0dzRnJ3ODFhNGVlWldvZEhya04yS05JWW1XTFYwa0dXOTdGWHE?oc=5",
-   "also": [],
-   "also_links": [],
-   "sources_count": 1,
-   "confirmed": false
-  },
-  {
    "hash": "04307711b9a76f93d91bc516694854d0",
    "published": "2026-12-14T07:31+05:00",
    "time_tashkent": "07:31",
@@ -2378,17 +2738,34 @@
    "confirmed": false
   },
   {
-   "hash": "2092d98601208ed131e337c82f5a8ea4",
-   "published": "2026-12-14T07:29+05:00",
-   "time_tashkent": "07:29",
-   "region": "МИР",
+   "hash": "63e1905f5d776f4e59df44abee2ef868",
+   "published": "2026-12-14T07:31+05:00",
+   "time_tashkent": "07:31",
+   "region": "АТР",
    "type": "smi",
-   "source": "Guardian",
-   "feed": "Guardian",
+   "source": "Taiwan News",
+   "feed": "GNews/Тайвань и Гонконг",
    "paywall": false,
-   "title": "Coalition secures largest parliamentary majority in Victoria’s history as final lower house seats decided",
-   "summary": "Liberal and National parties win 74 of 88 seats in Legislative Assembly as Labor reduced to just three while the Greens take nine and One Nation twoFull Victorian election results: votes tracker and seat countsGet our daily political email, free app ",
-   "link": "https://www.theguardian.com/australia-news/2026/dec/14/victoria-election-final-seats-count-coalition-secures-majority-in-history-labor-wiped-out",
+   "title": "Sino Jet Becomes the Only Operator Member of IBAC's Industry Partner Programme in Asia-Pacific",
+   "summary": "Sino Jet Becomes the Only Operator Member of IBAC's Industry Partner Programme in Asia-Pacific&nbsp;&nbsp;Taiwan News",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA3X0c5YVlxeHVCb2l4b0ZJaGZNV2tRRWt4TmRFeFlwazNMaUlmQ1pMdVdBM0dzRnJ3ODFhNGVlWldvZEhya04yS05JWW1XTFYwa0dXOTdGWHE?oc=5",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": false
+  },
+  {
+   "hash": "b9151c5838662189430a324b80b5112e",
+   "published": "2026-12-14T07:30+05:00",
+   "time_tashkent": "07:30",
+   "region": "США",
+   "type": "smi",
+   "source": "Variety",
+   "feed": "GNews/Home-US",
+   "paywall": false,
+   "title": "Jake Reiner Speaks Out on Deaths of Parents Rob and Michele One Year Later, Says ‘There Was No Argument’ With Brother Nick at Conan O’Brien Party",
+   "summary": "Jake Reiner Speaks Out on Deaths of Parents Rob and Michele One Year Later, Says ‘There Was No Argument’ With Brother Nick at Conan O’Brien Party&nbsp;&nbsp;VarietyA year after his parents’ deaths, Jake Reiner takes up Rob and Michele’s fight to free",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOcHBWTUluUEZjM0Z5T25OWjZ1ak41bjBIc0pCb3NGT2FTdUhXTzhRNTB4VFNHNWZwSnNOTEdReVdLMmZXek1aSTZFX1FkcjFmVWxKRzExdUFhcUd6cUZ1a0lpWFNZa0UyYl9Od29wbThtRTlqMkJFeVYzLVBmc0hrYlVwNGFCUHcyVXJiSDdiNUlQbVF1RWR3Vjlsbw?oc=5",
    "also": [],
    "also_links": [],
    "sources_count": 1,
@@ -2410,6 +2787,23 @@
    "also_links": [],
    "sources_count": 1,
    "confirmed": true
+  },
+  {
+   "hash": "2092d98601208ed131e337c82f5a8ea4",
+   "published": "2026-12-14T07:29+05:00",
+   "time_tashkent": "07:29",
+   "region": "МИР",
+   "type": "smi",
+   "source": "Guardian",
+   "feed": "Guardian",
+   "paywall": false,
+   "title": "Coalition secures largest parliamentary majority in Victoria’s history as final lower house seats decided",
+   "summary": "Liberal and National parties win 74 of 88 seats in Legislative Assembly as Labor reduced to just three while the Greens take nine and One Nation twoFull Victorian election results: votes tracker and seat countsGet our daily political email, free app ",
+   "link": "https://www.theguardian.com/australia-news/2026/dec/14/victoria-election-final-seats-count-coalition-secures-majority-in-history-labor-wiped-out",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": false
   },
   {
    "hash": "20c2c6df72fd14435d389da51e234e8c",
@@ -2480,6 +2874,29 @@
    "confirmed": false
   },
   {
+   "hash": "64c45ddc3eb1693414ecc130308943e4",
+   "published": "2026-12-14T07:25+05:00",
+   "time_tashkent": "07:25",
+   "region": "РЫН",
+   "type": "pay",
+   "source": "Bloomberg",
+   "feed": "Bloomberg",
+   "paywall": true,
+   "title": "Another Record Year for Indian IPOs",
+   "summary": "India has set an IPO fundraising record for a third straight year with the tally set to climb further. Next year is shaping up to be another busy one with 116 companies cleared to go public and another 90 awaiting approval. Here’s what Bloomberg’s An",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-14/another-record-year-for-indian-ipos-video",
+   "also": [
+    "The Indian Express",
+    "GNews/Афганистан, Пакистан, Индия"
+   ],
+   "also_links": [
+    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9FTWZSVnE2ZElJLXdqTnJfd3VDTG9LUjFsejJzTjZNbjFKandjM3RrV19JTHM1YzFlTjBwR1M4N0lCYXlVekxybGlpYUNEN3Br?oc=5",
+    "https://news.google.com/rss/articles/CBMijwFBVV95cUxQd2lLTEdCTlg4WkJtM0N3NVl1ZHJJcEVLNVBqZm1wS05Ra3g1S0gtUWJXMmdBelFENDA5bGxaWW1SM3NBWnFPRVVpLWxyNS1GdHcwZUs2eXh6ODJ3ZFZTQUprOW1BcjhLMlF2WHFQcFVkN0ZFRWEzRkd1QlBPMEx2eDlXQXpOMy16N1o5UnVtdw?oc=5"
+   ],
+   "sources_count": 3,
+   "confirmed": true
+  },
+  {
    "hash": "938a3cc6f9af1f6c8b67105cc62fa64f",
    "published": "2026-12-14T07:25+05:00",
    "time_tashkent": "07:25",
@@ -2529,29 +2946,6 @@
    "also_links": [],
    "sources_count": 1,
    "confirmed": false
-  },
-  {
-   "hash": "64c45ddc3eb1693414ecc130308943e4",
-   "published": "2026-12-14T07:25+05:00",
-   "time_tashkent": "07:25",
-   "region": "РЫН",
-   "type": "pay",
-   "source": "Bloomberg",
-   "feed": "Bloomberg",
-   "paywall": true,
-   "title": "Another Record Year for Indian IPOs",
-   "summary": "India has set an IPO fundraising record for a third straight year with the tally set to climb further. Next year is shaping up to be another busy one with 116 companies cleared to go public and another 90 awaiting approval. Here’s what Bloomberg’s An",
-   "link": "https://www.bloomberg.com/news/videos/2026-12-14/another-record-year-for-indian-ipos-video",
-   "also": [
-    "The Indian Express",
-    "GNews/Афганистан, Пакистан, Индия"
-   ],
-   "also_links": [
-    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9FTWZSVnE2ZElJLXdqTnJfd3VDTG9LUjFsejJzTjZNbjFKandjM3RrV19JTHM1YzFlTjBwR1M4N0lCYXlVekxybGlpYUNEN3Br?oc=5",
-    "https://news.google.com/rss/articles/CBMijwFBVV95cUxQd2lLTEdCTlg4WkJtM0N3NVl1ZHJJcEVLNVBqZm1wS05Ra3g1S0gtUWJXMmdBelFENDA5bGxaWW1SM3NBWnFPRVVpLWxyNS1GdHcwZUs2eXh6ODJ3ZFZTQUprOW1BcjhLMlF2WHFQcFVkN0ZFRWEzRkd1QlBPMEx2eDlXQXpOMy16N1o5UnVtdw?oc=5"
-   ],
-   "sources_count": 3,
-   "confirmed": true
   },
   {
    "hash": "1c345b4cffc72fc51b023ef6a71380ef",
@@ -2653,6 +3047,23 @@
    "confirmed": true
   },
   {
+   "hash": "edb6a5d1bd88c3626b0afd716992e1aa",
+   "published": "2026-12-14T07:19+05:00",
+   "time_tashkent": "07:19",
+   "region": "РЫН",
+   "type": "smi",
+   "source": "Vietnam.vn",
+   "feed": "GNews/CentralBanks",
+   "paywall": false,
+   "title": "Stock market this week: VN-Index awaits capital inflow, hoping to return to the 1,700 point mark.",
+   "summary": "Stock market this week: VN-Index awaits capital inflow, hoping to return to the 1,700 point mark.&nbsp;&nbsp;Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNYVRRMmdxcWg4dnFXbHo5dHlqaDlraUdPZmtycWx1dXV6b25Ya2JxcUkwUEV4TlZWd01qM09hNUNpQUN5SkwxZ3pDWXE1NTNzVjlYMGgxTmVyeFlZazBwSjZ0SEM0ZGNSTHN6Vnh1aFJBNVYwcVVwRkhGSWl1eFZqaEFuTlp1SS1DR2FaRmJzV2dXSzd0R1o0U2ZGOEx1V25OVzZjVklwQ3ROamloQUE?oc=5",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": false
+  },
+  {
    "hash": "dac7279e7e56abaa587a81beb665a6db",
    "published": "2026-12-14T07:19+05:00",
    "time_tashkent": "07:19",
@@ -2698,23 +3109,6 @@
    "title": "Right-wing firebrand Lang detained after 'fleeing a riot' at site of deadly US shooting",
    "summary": "Right-wing firebrand Lang detained after 'fleeing a riot' at site of deadly US shooting&nbsp;&nbsp;Reuters",
    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOb2ZRWWtwVC0zTEFnWWtOTWJndXpPTjBQU3ppLUpYV24xc1Vja0V1RnBJYUJOd0tnN1NsQ0pjZzk4dWloblM2bnZub3k0RlJfVW0xRWhYejBCczM3bXFNRV9TMUVTenNQbUlPeEthdTZseWJiUTVMT00tTE9wamNNemozZWZTSlBNYXdqWFJlaDZXTEFVOUY5dUZNWXlhOGNmSk5kZFhoN0VBZGdDYnJMeWxKaEl2T1ZILXNv?oc=5",
-   "also": [],
-   "also_links": [],
-   "sources_count": 1,
-   "confirmed": false
-  },
-  {
-   "hash": "edb6a5d1bd88c3626b0afd716992e1aa",
-   "published": "2026-12-14T07:19+05:00",
-   "time_tashkent": "07:19",
-   "region": "РЫН",
-   "type": "smi",
-   "source": "Vietnam.vn",
-   "feed": "GNews/CentralBanks",
-   "paywall": false,
-   "title": "Stock market this week: VN-Index awaits capital inflow, hoping to return to the 1,700 point mark.",
-   "summary": "Stock market this week: VN-Index awaits capital inflow, hoping to return to the 1,700 point mark.&nbsp;&nbsp;Vietnam.vn",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNYVRRMmdxcWg4dnFXbHo5dHlqaDlraUdPZmtycWx1dXV6b25Ya2JxcUkwUEV4TlZWd01qM09hNUNpQUN5SkwxZ3pDWXE1NTNzVjlYMGgxTmVyeFlZazBwSjZ0SEM0ZGNSTHN6Vnh1aFJBNVYwcVVwRkhGSWl1eFZqaEFuTlp1SS1DR2FaRmJzV2dXSzd0R1o0U2ZGOEx1V25OVzZjVklwQ3ROamloQUE?oc=5",
    "also": [],
    "also_links": [],
    "sources_count": 1,
@@ -2793,6 +3187,31 @@
    "confirmed": false
   },
   {
+   "hash": "cf13238eac12e4b49eb236b579d9b322",
+   "published": "2026-12-14T07:16+05:00",
+   "time_tashkent": "07:16",
+   "region": "РЫН",
+   "type": "smi",
+   "source": "GNews/CentralBanks",
+   "feed": "GNews/CentralBanks",
+   "paywall": false,
+   "title": "Near $3,700: Gold retreats under pressure from hawkish Fed outlook - www.tmgm.com",
+   "summary": "Near $3,700: Gold retreats under pressure from hawkish Fed outlook&nbsp;&nbsp;www.tmgm.com",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOb1FEODVCdlBmV00zRXo1UDgzXzdjaFRxWktzV0t2dWd4N3dfQllWaHFHbFdsMWY3RXlTSWpZMm9Yd2c0OUtpWVlHbkJnT0x1c0VaVm1YclZYYmw4NEw0cE54dGFTRmhyWjBrbXc1LWI3SFh3VHd2VUI0NXBfbk5zTmVNeEttS0JaNkF4TVFJakdEWEY0UHVVNlJBbDJ3VktRemlQYUtMa1YwMk5nWmhlR0g4b0U2T2FjcGhFWW9JcTRvdw?oc=5",
+   "also": [
+    "FXStreet",
+    "GNews/Gold",
+    "Investing.com"
+   ],
+   "also_links": [
+    "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQ3VfWVpJbWRRQ3c3RlhGd1NlWGRYR0NwbkxRSHg5cVYyZ01ROEdyNzRqYnpGdGZqTW91cnU2QjNpQmI0TUFBSTNmQzd4dnA5dnNNQzBpV21CRWRMVnNLSVFfWkhfMGVkdExLRXNDSE5aZFZJaHJKS3Nra1hGZGJOWWlhT1JhN2ZWaDBRWFhFa3BqMVNDbmM2ZFJ0TUV1R0xCUGc?oc=5",
+    "https://news.google.com/rss/articles/CBMiU0FVX3lxTE12QW9JQ1hVWjVEZXJOcDRoSEVSdU9ORTYwa3A1T2s5d0NtbG5PR3NaTGpBQ29qOTBmTnRteUhubzJSLVBpRVFXUmQ1eFlaWGxXMmhn?oc=5",
+    "https://www.investing.com/news/commodities-news/gold-slips-as-stronger-dollar-hawkish-fed-outlook-weigh-5084267"
+   ],
+   "sources_count": 4,
+   "confirmed": true
+  },
+  {
    "hash": "34d3ee7b4171c13162572d22bf5e5d2a",
    "published": "2026-12-14T07:16+05:00",
    "time_tashkent": "07:16",
@@ -2850,31 +3269,6 @@
    "also_links": [],
    "sources_count": 1,
    "confirmed": false
-  },
-  {
-   "hash": "cf13238eac12e4b49eb236b579d9b322",
-   "published": "2026-12-14T07:16+05:00",
-   "time_tashkent": "07:16",
-   "region": "РЫН",
-   "type": "smi",
-   "source": "GNews/CentralBanks",
-   "feed": "GNews/CentralBanks",
-   "paywall": false,
-   "title": "Near $3,700: Gold retreats under pressure from hawkish Fed outlook - www.tmgm.com",
-   "summary": "Near $3,700: Gold retreats under pressure from hawkish Fed outlook&nbsp;&nbsp;www.tmgm.com",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOb1FEODVCdlBmV00zRXo1UDgzXzdjaFRxWktzV0t2dWd4N3dfQllWaHFHbFdsMWY3RXlTSWpZMm9Yd2c0OUtpWVlHbkJnT0x1c0VaVm1YclZYYmw4NEw0cE54dGFTRmhyWjBrbXc1LWI3SFh3VHd2VUI0NXBfbk5zTmVNeEttS0JaNkF4TVFJakdEWEY0UHVVNlJBbDJ3VktRemlQYUtMa1YwMk5nWmhlR0g4b0U2T2FjcGhFWW9JcTRvdw?oc=5",
-   "also": [
-    "FXStreet",
-    "GNews/Gold",
-    "Investing.com"
-   ],
-   "also_links": [
-    "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQ3VfWVpJbWRRQ3c3RlhGd1NlWGRYR0NwbkxRSHg5cVYyZ01ROEdyNzRqYnpGdGZqTW91cnU2QjNpQmI0TUFBSTNmQzd4dnA5dnNNQzBpV21CRWRMVnNLSVFfWkhfMGVkdExLRXNDSE5aZFZJaHJKS3Nra1hGZGJOWWlhT1JhN2ZWaDBRWFhFa3BqMVNDbmM2ZFJ0TUV1R0xCUGc?oc=5",
-    "https://news.google.com/rss/articles/CBMiU0FVX3lxTE12QW9JQ1hVWjVEZXJOcDRoSEVSdU9ORTYwa3A1T2s5d0NtbG5PR3NaTGpBQ29qOTBmTnRteUhubzJSLVBpRVFXUmQ1eFlaWGxXMmhn?oc=5",
-    "https://www.investing.com/news/commodities-news/gold-slips-as-stronger-dollar-hawkish-fed-outlook-weigh-5084267"
-   ],
-   "sources_count": 4,
-   "confirmed": true
   },
   {
    "hash": "12e2578717ac11bef463cfa149ce0b84",
@@ -3300,6 +3694,27 @@
    "confirmed": false
   },
   {
+   "hash": "e3b86081d089ab1aa45baa579f6bb84f",
+   "published": "2026-12-14T07:00+05:00",
+   "time_tashkent": "07:00",
+   "region": "РЫН",
+   "type": "pay",
+   "source": "Bloomberg",
+   "feed": "Bloomberg",
+   "paywall": true,
+   "title": "Blackstone Hires BCG’s Jindal to Lead AI Deployment in Asia",
+   "summary": "Blackstone Inc. hired Gaurav Jindal, a partner at Boston Consulting Group in India, for a newly created role to help incorporate and deploy artificial intelligence across its portfolio companies in Asia.",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-14/blackstone-hires-bcg-s-jindal-to-lead-ai-deployment-in-asia",
+   "also": [
+    "Bloomberg.com"
+   ],
+   "also_links": [
+    "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZVFqU2pTeUJvbENxc3YzdGVzbkdrNWlBS3RRa2dzOEY5eXF1eEJWTDFUSjJiWnhKQjVhampyTUprN0JpbzhnVTg2Qm14R3dqdGFiazR1WWFJN2ZTMTFCTmFrOWNVV0RHdXo3OHB4bEJLSEZ1Ti1mcURybGVSQlB0MW85NDRYZ1I1T0UxWXFzdExSSklBOTRVQmFFQ3F2U2tqMG55QnV4Qk1xd29nZmpn?oc=5"
+   ],
+   "sources_count": 2,
+   "confirmed": true
+  },
+  {
    "hash": "0075b65422121a8dc4a3561e4ede4445",
    "published": "2026-12-14T07:00+05:00",
    "time_tashkent": "07:00",
@@ -3429,27 +3844,6 @@
    "also_links": [],
    "sources_count": 1,
    "confirmed": false
-  },
-  {
-   "hash": "e3b86081d089ab1aa45baa579f6bb84f",
-   "published": "2026-12-14T07:00+05:00",
-   "time_tashkent": "07:00",
-   "region": "РЫН",
-   "type": "pay",
-   "source": "Bloomberg",
-   "feed": "Bloomberg",
-   "paywall": true,
-   "title": "Blackstone Hires BCG’s Jindal to Lead AI Deployment in Asia",
-   "summary": "Blackstone Inc. hired Gaurav Jindal, a partner at Boston Consulting Group in India, for a newly created role to help incorporate and deploy artificial intelligence across its portfolio companies in Asia.",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-14/blackstone-hires-bcg-s-jindal-to-lead-ai-deployment-in-asia",
-   "also": [
-    "Bloomberg.com"
-   ],
-   "also_links": [
-    "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZVFqU2pTeUJvbENxc3YzdGVzbkdrNWlBS3RRa2dzOEY5eXF1eEJWTDFUSjJiWnhKQjVhampyTUprN0JpbzhnVTg2Qm14R3dqdGFiazR1WWFJN2ZTMTFCTmFrOWNVV0RHdXo3OHB4bEJLSEZ1Ti1mcURybGVSQlB0MW85NDRYZ1I1T0UxWXFzdExSSklBOTRVQmFFQ3F2U2tqMG55QnV4Qk1xd29nZmpn?oc=5"
-   ],
-   "sources_count": 2,
-   "confirmed": true
   },
   {
    "hash": "af3e90ce598f5d2ba195e2700584121c",
@@ -3740,6 +4134,23 @@
    "confirmed": false
   },
   {
+   "hash": "ae96dae060d23e4ba2aa7b4032bfbdef",
+   "published": "2026-12-14T06:47+05:00",
+   "time_tashkent": "06:47",
+   "region": "РЫН",
+   "type": "smi",
+   "source": "Investing.com",
+   "feed": "Investing.com",
+   "paywall": false,
+   "title": "Oil ticks higher after hitting 4-mth lows as oversupply concerns dominate",
+   "summary": "",
+   "link": "https://www.investing.com/news/commodities-news/oil-ticks-higher-after-hitting-4mth-lows-as-oversupply-concerns-dominate-5084179",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": false
+  },
+  {
    "hash": "502fb6114bb82a6f2452582c8446497b",
    "published": "2026-12-14T06:47+05:00",
    "time_tashkent": "06:47",
@@ -3768,23 +4179,6 @@
    "title": "Elderly woman falls to death from eighth-floor flat",
    "summary": "Elderly woman falls to death from eighth-floor flat&nbsp;&nbsp;Dawn",
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPN2hCcG5md0hrT3Z1LWhiZ0dldlRTSlI0SnkwbDA5WC12MEJpamRZMUtBM2dxLTFSU3o3ZEYtRkp5NVlQNHRkZlVIVG1kTUhoVm9VVVdzTG1LdEptdy0xUzhWZ0tySEloOWNUT2N1enRFZ0NKRGdEbE9DN2xmc09MZ2R0S21LRjJMRlktOEtR?oc=5",
-   "also": [],
-   "also_links": [],
-   "sources_count": 1,
-   "confirmed": false
-  },
-  {
-   "hash": "ae96dae060d23e4ba2aa7b4032bfbdef",
-   "published": "2026-12-14T06:47+05:00",
-   "time_tashkent": "06:47",
-   "region": "РЫН",
-   "type": "smi",
-   "source": "Investing.com",
-   "feed": "Investing.com",
-   "paywall": false,
-   "title": "Oil ticks higher after hitting 4-mth lows as oversupply concerns dominate",
-   "summary": "",
-   "link": "https://www.investing.com/news/commodities-news/oil-ticks-higher-after-hitting-4mth-lows-as-oversupply-concerns-dominate-5084179",
    "also": [],
    "also_links": [],
    "sources_count": 1,
@@ -4203,44 +4597,6 @@
    "confirmed": true
   },
   {
-   "hash": "bbb883446607e6d00c2f2fc58c196409",
-   "published": "2026-12-14T06:39+05:00",
-   "time_tashkent": "06:39",
-   "region": "МИР",
-   "type": "smi",
-   "source": "Reuters",
-   "feed": "Reuters",
-   "paywall": false,
-   "title": "Gold holds steady with inflation data in focus",
-   "summary": "Gold holds steady with inflation data in focus&nbsp;&nbsp;Reuters",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSXRObjVLaVl3djVRaFFNb2tlNm1ZM0hCNF9QN05aRVo4dk9FRGJlSmw2c3JqVUpuQzNzRUJyLVBmb3hTZzA4WkxqWEhDS0pOZjJoZXhJRU9SbDNaTVRwYjU1dUFnTEpobWl1WGtsWnJITEx1d1kweDBoSlFyanJTa0NYdGcyRUdteWZtNW1WMTdKcTBOenc?oc=5",
-   "also": [
-    "Welcome to the United Nations"
-   ],
-   "also_links": [
-    "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPQmo0TVB5MHFzUW11TF9iZk5xVGlJZWlqSjBnRmdWeWVSRzRIc3ZkY29jcGZpSF8wOW9qYmRsSkZpRlVWcWRYeEJTQW1GcXlqZ3RGM1dBNnVXLURJQ3NlOE5PaEkzSzdKMDJSNFRzcC1aMDREYkxPSHZpNjQwUWU3RGxFTXJ1bEgzZ1dUVzlIbHNSb1B5R0FRTnZIbGIyYngwaU9qNXRBLVZob0RNRExNOVFEcmNWc3hRakZWM2NiVnA?oc=5"
-   ],
-   "sources_count": 2,
-   "confirmed": true
-  },
-  {
-   "hash": "e04f61f8ee2ddf254b896e799188725a",
-   "published": "2026-12-14T06:39+05:00",
-   "time_tashkent": "06:39",
-   "region": "ЕВ",
-   "type": "ofic",
-   "source": "GNews/ЕС и НАТО",
-   "feed": "GNews/ЕС и НАТО",
-   "paywall": false,
-   "title": "Civil Society Dialogue meeting on the EU-CPTPP Trade and Investment Dialogue - policy.trade.ec.europa.eu",
-   "summary": "Civil Society Dialogue meeting on the EU-CPTPP Trade and Investment Dialogue&nbsp;&nbsp;policy.trade.ec.europa.eu",
-   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQR0Nqdlg4Qlc4TTJpV3kwQkhzcWF2RkM2U3pPZHBWODR1UXF4VHVyVHNtX1h3X01kUk1KRkdJemhSOGl2ODlKa05vOUkwYV9vU2k0YWVjTkkyazQ5VjhDYUZvY3hhUFlCNjEtY0tUX2o1UFZnOU9YQ0pnbDl3TVNPTWtnd3ZIQ2NwTUVlY0sweW1BOElvR1V1MXBxVXdkRGNRQ2Y3OE13d3NEeWxibzRXN2p1TlRjUjRZcUNyV0ZLdkFzczFtLXRGVEtxTlpTYl92YXFIOVJIcW1fRnUyWHpfSlI0MA?oc=5",
-   "also": [],
-   "also_links": [],
-   "sources_count": 1,
-   "confirmed": true
-  },
-  {
    "hash": "4f7db255db94504ddbb0631ba0feebc6",
    "published": "2026-12-14T06:39+05:00",
    "time_tashkent": "06:39",
@@ -4262,6 +4618,46 @@
    "confirmed": true
   },
   {
+   "hash": "bbb883446607e6d00c2f2fc58c196409",
+   "published": "2026-12-14T06:39+05:00",
+   "time_tashkent": "06:39",
+   "region": "МИР",
+   "type": "smi",
+   "source": "Reuters",
+   "feed": "Reuters",
+   "paywall": false,
+   "title": "Gold holds steady with inflation data in focus",
+   "summary": "Gold holds steady with inflation data in focus&nbsp;&nbsp;Reuters",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSXRObjVLaVl3djVRaFFNb2tlNm1ZM0hCNF9QN05aRVo4dk9FRGJlSmw2c3JqVUpuQzNzRUJyLVBmb3hTZzA4WkxqWEhDS0pOZjJoZXhJRU9SbDNaTVRwYjU1dUFnTEpobWl1WGtsWnJITEx1d1kweDBoSlFyanJTa0NYdGcyRUdteWZtNW1WMTdKcTBOenc?oc=5",
+   "also": [
+    "Welcome to the United Nations",
+    "Business Recorder"
+   ],
+   "also_links": [
+    "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPQmo0TVB5MHFzUW11TF9iZk5xVGlJZWlqSjBnRmdWeWVSRzRIc3ZkY29jcGZpSF8wOW9qYmRsSkZpRlVWcWRYeEJTQW1GcXlqZ3RGM1dBNnVXLURJQ3NlOE5PaEkzSzdKMDJSNFRzcC1aMDREYkxPSHZpNjQwUWU3RGxFTXJ1bEgzZ1dUVzlIbHNSb1B5R0FRTnZIbGIyYngwaU9qNXRBLVZob0RNRExNOVFEcmNWc3hRakZWM2NiVnA?oc=5",
+    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1KYVhZT2taOWFuRDdpb1JUa0dXWkxFazNPYnRrRUZRYmczTzB3eFFnMk44TEpvNHl2eTFKY3p0akhyV1pIcGhIR21uZlBtMlMt0gFWQVVfeXFMT0RvbGJWcDdpRHNUSElhWFdtUkpHU2Itc0ctVkpGcGgwN2pXLVNLaDBRS1Z2YVpIUXR6aE4xMDgwTjVYUTVDRE9RUDl0Vk1RODJqVzc0Mnc?oc=5"
+   ],
+   "sources_count": 3,
+   "confirmed": true
+  },
+  {
+   "hash": "e04f61f8ee2ddf254b896e799188725a",
+   "published": "2026-12-14T06:39+05:00",
+   "time_tashkent": "06:39",
+   "region": "ЕВ",
+   "type": "ofic",
+   "source": "GNews/ЕС и НАТО",
+   "feed": "GNews/ЕС и НАТО",
+   "paywall": false,
+   "title": "Civil Society Dialogue meeting on the EU-CPTPP Trade and Investment Dialogue - policy.trade.ec.europa.eu",
+   "summary": "Civil Society Dialogue meeting on the EU-CPTPP Trade and Investment Dialogue&nbsp;&nbsp;policy.trade.ec.europa.eu",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQR0Nqdlg4Qlc4TTJpV3kwQkhzcWF2RkM2U3pPZHBWODR1UXF4VHVyVHNtX1h3X01kUk1KRkdJemhSOGl2ODlKa05vOUkwYV9vU2k0YWVjTkkyazQ5VjhDYUZvY3hhUFlCNjEtY0tUX2o1UFZnOU9YQ0pnbDl3TVNPTWtnd3ZIQ2NwTUVlY0sweW1BOElvR1V1MXBxVXdkRGNRQ2Y3OE13d3NEeWxibzRXN2p1TlRjUjRZcUNyV0ZLdkFzczFtLXRGVEtxTlpTYl92YXFIOVJIcW1fRnUyWHpfSlI0MA?oc=5",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": true
+  },
+  {
    "hash": "664b03e7e52e9cdbb00399f72fc4860d",
    "published": "2026-12-14T06:37+05:00",
    "time_tashkent": "06:37",
@@ -4273,6 +4669,23 @@
    "title": "Scenery of dawn redwood wetland in Kunming, SW China's Yunnan",
    "summary": "Scenery of dawn redwood wetland in Kunming, SW China's Yunnan&nbsp;&nbsp;People's Daily Online",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBtUnAyTzFUc3VTakVJc0pfcHEzSmQ0bkJsQlE0T3BraDU5cEw5aEhobUVJcXpLUXVzZ3ZqZ3ZwYmVqWE1XYXAtVVFBUDMtYk1TUFlkU0wwR1RZbjYxcHhHWWh2VQ?oc=5",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": false
+  },
+  {
+   "hash": "7448ad5650e49bef0d197a1d79a20bdc",
+   "published": "2026-12-14T06:35+05:00",
+   "time_tashkent": "06:35",
+   "region": "РЫН",
+   "type": "smi",
+   "source": "GNews/CentralBanks",
+   "feed": "GNews/CentralBanks",
+   "paywall": false,
+   "title": "For the third time in 32 years, a Fed rate hike and falling prices coincided in the same week. What exactly is the mark… - 深潮TechFlow",
+   "summary": "For the third time in 32 years, a Fed rate hike and falling prices coincided in the same week. What exactly is the mark…&nbsp;&nbsp;深潮TechFlow",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE42RWd2NUs1WFE4UzZvWl9kVUtqWTlRaDZmMVMwNjVRM3ozT25pUWVzZ0ViZkpTeU5saFpqckFuVl96bTBUVHFmQjMxVmNxNjZZSWltaGdqMXRjVjFKcTllZktjWmdlcG56RjJGSmszYUIzV2tMYUJTcmtuWWFGZw?oc=5",
    "also": [],
    "also_links": [],
    "sources_count": 1,
@@ -4313,40 +4726,6 @@
    "confirmed": false
   },
   {
-   "hash": "7448ad5650e49bef0d197a1d79a20bdc",
-   "published": "2026-12-14T06:35+05:00",
-   "time_tashkent": "06:35",
-   "region": "РЫН",
-   "type": "smi",
-   "source": "GNews/CentralBanks",
-   "feed": "GNews/CentralBanks",
-   "paywall": false,
-   "title": "For the third time in 32 years, a Fed rate hike and falling prices coincided in the same week. What exactly is the mark… - 深潮TechFlow",
-   "summary": "For the third time in 32 years, a Fed rate hike and falling prices coincided in the same week. What exactly is the mark…&nbsp;&nbsp;深潮TechFlow",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE42RWd2NUs1WFE4UzZvWl9kVUtqWTlRaDZmMVMwNjVRM3ozT25pUWVzZ0ViZkpTeU5saFpqckFuVl96bTBUVHFmQjMxVmNxNjZZSWltaGdqMXRjVjFKcTllZktjWmdlcG56RjJGSmszYUIzV2tMYUJTcmtuWWFGZw?oc=5",
-   "also": [],
-   "also_links": [],
-   "sources_count": 1,
-   "confirmed": false
-  },
-  {
-   "hash": "3b84d9a3e4c187f1a1c4fbc89f74d8a9",
-   "published": "2026-12-14T06:34+05:00",
-   "time_tashkent": "06:34",
-   "region": "АТР",
-   "type": "gos",
-   "source": "China Daily",
-   "feed": "GNews/Китай: власть и госСМИ",
-   "paywall": false,
-   "title": "Cooperation essential to Asia-Pacific prosperity",
-   "summary": "Cooperation essential to Asia-Pacific prosperity&nbsp;&nbsp;China Daily",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBDdTVyVVpMejZqS0hoRTZ0ZDhkY0IxdDdOdzU2SkxfRElMRU41QTliSVRuMlEtMndNTnVYRFU0VzhOa2U0V3Q3WExIR1ZlMjJVUU1nSzVZalNFY0x3THZ5bjF5MmNXQWM5a3dqZWtySXdVMHNUbG1rTmFpcWp6UQ?oc=5",
-   "also": [],
-   "also_links": [],
-   "sources_count": 1,
-   "confirmed": false
-  },
-  {
    "hash": "d10f786e12ff1eef18d4536a5be5d0c0",
    "published": "2026-12-14T06:34+05:00",
    "time_tashkent": "06:34",
@@ -4366,6 +4745,23 @@
    ],
    "sources_count": 2,
    "confirmed": true
+  },
+  {
+   "hash": "3b84d9a3e4c187f1a1c4fbc89f74d8a9",
+   "published": "2026-12-14T06:34+05:00",
+   "time_tashkent": "06:34",
+   "region": "АТР",
+   "type": "gos",
+   "source": "China Daily",
+   "feed": "GNews/Китай: власть и госСМИ",
+   "paywall": false,
+   "title": "Cooperation essential to Asia-Pacific prosperity",
+   "summary": "Cooperation essential to Asia-Pacific prosperity&nbsp;&nbsp;China Daily",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBDdTVyVVpMejZqS0hoRTZ0ZDhkY0IxdDdOdzU2SkxfRElMRU41QTliSVRuMlEtMndNTnVYRFU0VzhOa2U0V3Q3WExIR1ZlMjJVUU1nSzVZalNFY0x3THZ5bjF5MmNXQWM5a3dqZWtySXdVMHNUbG1rTmFpcWp6UQ?oc=5",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": false
   },
   {
    "hash": "bbfc9557527c3e47dcd279332d0bd801",
@@ -4399,14 +4795,16 @@
    "also": [
     "The Hindu",
     "TRT World",
-    "The Daily Star"
+    "The Daily Star",
+    "AFP.com"
    ],
    "also_links": [
     "https://www.thehindu.com/news/international/us-president-donald-trump-urges-respect-for-vladimir-putin-as-uk-vows-to-call-out-russia-at-g20/article71812611.ece",
     "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9ZLXFhcVVwWkt3Rzd3SEt5cmJTdXpKS1R4Vmo3TTUxX1ZYZTFhbWNQb0lYZXpjZU5iMWVZdktFVjF4TVB1VDZMeDgtQ3NrNWI3RjBadEdMd0s?oc=5",
-    "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQmpkZUJRV3lyVmRLQW84Zk1Jd3MzU1pOWFJCek9rTlgzOFp1WDBDaDNOUksxRzRYMXNSbDZoVksweG50bXJkZmJPVDhOT1hXNUQza3dPNG1qOVVYcjM2UjNhU3RkaW8tM3dUSjFhU1pKYTRKUjBwb3VWX183UURwOWpQTEZJZXBLdnpfRzR2V29VdWpPc25ZVnNVRldRd2M?oc=5"
+    "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQmpkZUJRV3lyVmRLQW84Zk1Jd3MzU1pOWFJCek9rTlgzOFp1WDBDaDNOUksxRzRYMXNSbDZoVksweG50bXJkZmJPVDhOT1hXNUQza3dPNG1qOVVYcjM2UjNhU3RkaW8tM3dUSjFhU1pKYTRKUjBwb3VWX183UURwOWpQTEZJZXBLdnpfRzR2V29VdWpPc25ZVnNVRldRd2M?oc=5",
+    "https://news.google.com/rss/articles/CBMid0FVX3lxTE9RenNMV3JTZGhJbWE0VVlMRGVmNVNjRGp3Q2NOeG5yZGp1SmR1MzFUTE5DZ25FOTNuVTc1MXMyX3pZSkpnaGF0cEhhVUQ2LXRSSVI4SzI5UldsMlQ5YlJ3bDBwVVBCZkcwM2dhWXh1OHZUSmp6Vk5v?oc=5"
    ],
-   "sources_count": 4,
+   "sources_count": 5,
    "confirmed": true
   },
   {
@@ -4528,6 +4926,27 @@
    "confirmed": false
   },
   {
+   "hash": "a68cb55dc19b32f43569365901afc505",
+   "published": "2026-12-14T06:31+05:00",
+   "time_tashkent": "06:31",
+   "region": "РЫН",
+   "type": "smi",
+   "source": "Reuters",
+   "feed": "GNews/Business-US",
+   "paywall": false,
+   "title": "Netanyahu says 'We've only just begun' after protest ends in violence",
+   "summary": "Netanyahu says 'We've only just begun' after protest ends in violence&nbsp;&nbsp;ReutersTrump will host new Israeli PM Eisenkot for talks in Florida, officials say&nbsp;&nbsp;AP NewsA Chance for a U.S.-Israel Reset&nbsp;&nbsp;The New York TimesProtes",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSjFWWVFXYlJ5R0E5U3ZuSHA3d01VUVdSQWtkR040cUxmMjg2MW5KUG9CdUZWNnB5bWUyTEFSa3U0YjBFOFMwUHRoS1pmbzNpbXQxQWNCMnRfN0txeEtLbzR5UWs0RDZtVkg5cFlGZUlCbVhGQ3FfNjNNcmlZYlN5SzNKNF91T0lsd29rQnlleUpBOUJISzVKS2dXUWRLdkNUQXJoVWpfamw2OGl0UGZsQ21nUTZTOEhl?oc=5",
+   "also": [
+    "AP News"
+   ],
+   "also_links": [
+    "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBXTllFQUh1RklaanJvME5aZjcyVWdOMW5tM0xxcV9pQTBWbExzaDJWYmdSUmZYeEpfcjQzdGhjTGlVRTZaWWcxTlRvVXZTWHJmX3g4?oc=5"
+   ],
+   "sources_count": 2,
+   "confirmed": true
+  },
+  {
    "hash": "95d2beb58f8fc28189be26c7b0c5185e",
    "published": "2026-12-14T06:31+05:00",
    "time_tashkent": "06:31",
@@ -4613,25 +5032,38 @@
    "confirmed": false
   },
   {
-   "hash": "a68cb55dc19b32f43569365901afc505",
-   "published": "2026-12-14T06:31+05:00",
-   "time_tashkent": "06:31",
+   "hash": "2e16aa33f4512f28a9c62af9c62b3374",
+   "published": "2026-12-14T06:30+05:00",
+   "time_tashkent": "06:30",
    "region": "РЫН",
    "type": "smi",
-   "source": "Reuters",
-   "feed": "GNews/Business-US",
+   "source": "Investing.com",
+   "feed": "Investing.com",
    "paywall": false,
-   "title": "Netanyahu says 'We've only just begun' after protest ends in violence",
-   "summary": "Netanyahu says 'We've only just begun' after protest ends in violence&nbsp;&nbsp;ReutersTrump will host new Israeli PM Eisenkot for talks in Florida, officials say&nbsp;&nbsp;AP NewsA Chance for a U.S.-Israel Reset&nbsp;&nbsp;The New York TimesProtes",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSjFWWVFXYlJ5R0E5U3ZuSHA3d01VUVdSQWtkR040cUxmMjg2MW5KUG9CdUZWNnB5bWUyTEFSa3U0YjBFOFMwUHRoS1pmbzNpbXQxQWNCMnRfN0txeEtLbzR5UWs0RDZtVkg5cFlGZUlCbVhGQ3FfNjNNcmlZYlN5SzNKNF91T0lsd29rQnlleUpBOUJISzVKS2dXUWRLdkNUQXJoVWpfamw2OGl0UGZsQ21nUTZTOEhl?oc=5",
-   "also": [
-    "AP News"
-   ],
-   "also_links": [
-    "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBXTllFQUh1RklaanJvME5aZjcyVWdOMW5tM0xxcV9pQTBWbExzaDJWYmdSUmZYeEpfcjQzdGhjTGlVRTZaWWcxTlRvVXZTWHJmX3g4?oc=5"
-   ],
-   "sources_count": 2,
-   "confirmed": true
+   "title": "Security fears, then hostage-taking: Barrick’s dashed dream of mining riches in Pakistan",
+   "summary": "",
+   "link": "https://www.investing.com/news/stock-market-news/security-fears-then-hostagetaking-barricks-dashed-dream-of-mining-riches-in-pakistan-5084173",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": false
+  },
+  {
+   "hash": "ea5b751cc474a95f36a8fe3a31e15f09",
+   "published": "2026-12-14T06:30+05:00",
+   "time_tashkent": "06:30",
+   "region": "РЫН",
+   "type": "pay",
+   "source": "Bloomberg",
+   "feed": "Bloomberg",
+   "paywall": true,
+   "title": "India Rate Swaps Signal Traders See End to RBI’s Hiking Cycle",
+   "summary": "Traders in India’s swaps market are betting that the central bank’s larger-than-expected interest rate hike this month may mark the end of its tightening cycle, even as policymakers leave the door open to future increases.",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-14/india-rate-swaps-signal-traders-see-end-to-rbi-s-hiking-cycle",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": false
   },
   {
    "hash": "62b14ef3ca8457d06ff129019d29d443",
@@ -4666,40 +5098,6 @@
    "title": "Nacc finds ‘serious corrupt conduct’ after federal agency head gave $77,000 contract to friend",
    "summary": "Former health official John Dicer did not declare conflict of interest with consultant despite loaning her $46,000 to buy property, anti-corruption watchdog report findsA former aged care agency head engaged in “serious corrupt conduct” after rubber ",
    "link": "https://www.theguardian.com/australia-news/2026/dec/14/nacc-corruption-aged-care-head-gave-77000-dollar-contract-to-friend-ntwnfb",
-   "also": [],
-   "also_links": [],
-   "sources_count": 1,
-   "confirmed": false
-  },
-  {
-   "hash": "2e16aa33f4512f28a9c62af9c62b3374",
-   "published": "2026-12-14T06:30+05:00",
-   "time_tashkent": "06:30",
-   "region": "РЫН",
-   "type": "smi",
-   "source": "Investing.com",
-   "feed": "Investing.com",
-   "paywall": false,
-   "title": "Security fears, then hostage-taking: Barrick’s dashed dream of mining riches in Pakistan",
-   "summary": "",
-   "link": "https://www.investing.com/news/stock-market-news/security-fears-then-hostagetaking-barricks-dashed-dream-of-mining-riches-in-pakistan-5084173",
-   "also": [],
-   "also_links": [],
-   "sources_count": 1,
-   "confirmed": false
-  },
-  {
-   "hash": "ea5b751cc474a95f36a8fe3a31e15f09",
-   "published": "2026-12-14T06:30+05:00",
-   "time_tashkent": "06:30",
-   "region": "РЫН",
-   "type": "pay",
-   "source": "Bloomberg",
-   "feed": "Bloomberg",
-   "paywall": true,
-   "title": "India Rate Swaps Signal Traders See End to RBI’s Hiking Cycle",
-   "summary": "Traders in India’s swaps market are betting that the central bank’s larger-than-expected interest rate hike this month may mark the end of its tightening cycle, even as policymakers leave the door open to future increases.",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-14/india-rate-swaps-signal-traders-see-end-to-rbi-s-hiking-cycle",
    "also": [],
    "also_links": [],
    "sources_count": 1,
@@ -4835,6 +5233,23 @@
    "confirmed": false
   },
   {
+   "hash": "cbf588da8ce74298ac34c4f71146ed27",
+   "published": "2026-12-14T06:25+05:00",
+   "time_tashkent": "06:25",
+   "region": "РЫН",
+   "type": "smi",
+   "source": "Vietnam.vn",
+   "feed": "GNews/CentralBanks",
+   "paywall": false,
+   "title": "Today's USD exchange rate (December 14): The US dollar maintains its upward trend ahead of a series of important interest rate decisions.",
+   "summary": "Today's USD exchange rate (December 14): The US dollar maintains its upward trend ahead of a series of important interest rate decisions.&nbsp;&nbsp;Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVkJEUTZZVVlfZ1J3ZVpLNUFuV2g0TzFnY2gxc0dQSHhSbHljZF9pNE94NHJhMldfaEZXNVZsVEY5Vk9TOXRQSTN6YlZaNW9EOW81NEF2TDJBUzZKWFQtMkxqRnowbWtncmhzM055cm5lRkZNT0lIN0FST2VJSS16Nl9NeUlzbEJGVFlKNnNEcEk2M2Ytb2xHbk96dHlzWVdRNEhlenVhNG1OaEEtSy1yYnpFR2tObjNC?oc=5",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": false
+  },
+  {
    "hash": "b6d5f95e8558c1c8bb8fe037b3be1310",
    "published": "2026-12-14T06:25+05:00",
    "time_tashkent": "06:25",
@@ -4924,23 +5339,6 @@
    "confirmed": false
   },
   {
-   "hash": "cbf588da8ce74298ac34c4f71146ed27",
-   "published": "2026-12-14T06:25+05:00",
-   "time_tashkent": "06:25",
-   "region": "РЫН",
-   "type": "smi",
-   "source": "Vietnam.vn",
-   "feed": "GNews/CentralBanks",
-   "paywall": false,
-   "title": "Today's USD exchange rate (December 14): The US dollar maintains its upward trend ahead of a series of important interest rate decisions.",
-   "summary": "Today's USD exchange rate (December 14): The US dollar maintains its upward trend ahead of a series of important interest rate decisions.&nbsp;&nbsp;Vietnam.vn",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVkJEUTZZVVlfZ1J3ZVpLNUFuV2g0TzFnY2gxc0dQSHhSbHljZF9pNE94NHJhMldfaEZXNVZsVEY5Vk9TOXRQSTN6YlZaNW9EOW81NEF2TDJBUzZKWFQtMkxqRnowbWtncmhzM055cm5lRkZNT0lIN0FST2VJSS16Nl9NeUlzbEJGVFlKNnNEcEk2M2Ytb2xHbk96dHlzWVdRNEhlenVhNG1OaEEtSy1yYnpFR2tObjNC?oc=5",
-   "also": [],
-   "also_links": [],
-   "sources_count": 1,
-   "confirmed": false
-  },
-  {
    "hash": "ec5293f59af3e589945b775c74437e0a",
    "published": "2026-12-14T06:25+05:00",
    "time_tashkent": "06:25",
@@ -4960,23 +5358,6 @@
    ],
    "sources_count": 2,
    "confirmed": true
-  },
-  {
-   "hash": "17348b96d4aee207ddc9bd9a5f284e98",
-   "published": "2026-12-14T06:24+05:00",
-   "time_tashkent": "06:24",
-   "region": "АТР",
-   "type": "gos",
-   "source": "China Daily",
-   "feed": "GNews/Китай: власть и госСМИ",
-   "paywall": false,
-   "title": "Innovative tech being tested across real-world scenarios",
-   "summary": "Innovative tech being tested across real-world scenarios&nbsp;&nbsp;China Daily",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBXT0JGMlpaQTdDM3kxT3hqdE1vUDVVOUt3S2xqRjZVZTRMUjFiRkJrSVNYRjVyWTZtd1RCNmgxcmxhd0tSM1JOVk1CQnoySUNwMk0weW1uMmZsZWlBLVZLbjBHa2FyeFZVUmNPRjZwVUVNeTZMM0dua1A5RFhBQQ?oc=5",
-   "also": [],
-   "also_links": [],
-   "sources_count": 1,
-   "confirmed": false
   },
   {
    "hash": "aed40e15d021787e9d8ac071f866507a",
@@ -5013,6 +5394,40 @@
    "confirmed": false
   },
   {
+   "hash": "17348b96d4aee207ddc9bd9a5f284e98",
+   "published": "2026-12-14T06:24+05:00",
+   "time_tashkent": "06:24",
+   "region": "АТР",
+   "type": "gos",
+   "source": "China Daily",
+   "feed": "GNews/Китай: власть и госСМИ",
+   "paywall": false,
+   "title": "Innovative tech being tested across real-world scenarios",
+   "summary": "Innovative tech being tested across real-world scenarios&nbsp;&nbsp;China Daily",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBXT0JGMlpaQTdDM3kxT3hqdE1vUDVVOUt3S2xqRjZVZTRMUjFiRkJrSVNYRjVyWTZtd1RCNmgxcmxhd0tSM1JOVk1CQnoySUNwMk0weW1uMmZsZWlBLVZLbjBHa2FyeFZVUmNPRjZwVUVNeTZMM0dua1A5RFhBQQ?oc=5",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": false
+  },
+  {
+   "hash": "28ebced56b739a9da5d327ba35bd5b94",
+   "published": "2026-12-14T06:23+05:00",
+   "time_tashkent": "06:23",
+   "region": "РЫН",
+   "type": "pay",
+   "source": "Bloomberg",
+   "feed": "Bloomberg",
+   "paywall": true,
+   "title": "Asset Managers Slash Bearish Aussie Dollar Bets by Record Amount",
+   "summary": "Asset managers cut bearish bets on the Australian dollar by a record amount, in a sign of possible profit-taking as the currency slid to its weakest level in more than a year.",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-14/asset-managers-slash-bearish-aussie-dollar-bets-by-record-amount",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": false
+  },
+  {
    "hash": "a93641cea63da717a39614c1e8316482",
    "published": "2026-12-14T06:23+05:00",
    "time_tashkent": "06:23",
@@ -5041,23 +5456,6 @@
    "title": "Seventeen years on, we have to choose cooperation again",
    "summary": "Seventeen years on, we have to choose cooperation again&nbsp;&nbsp;China Daily",
    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1EVEJFQWMtOXJKbkx0ZGNkVElwa2VLdUFoMXMtaDhrdTVpZHlVWHMzMzhVS0ZoQmk4SHhmZW5sQ2RUMm9DQlVjQm5oQmJrVERPS3B0Mmt3ckRyZFNwXzBpTG5mNURBWl9oRUZfM0xzck56U3NOc29WRGNfeUdCZw?oc=5",
-   "also": [],
-   "also_links": [],
-   "sources_count": 1,
-   "confirmed": false
-  },
-  {
-   "hash": "28ebced56b739a9da5d327ba35bd5b94",
-   "published": "2026-12-14T06:23+05:00",
-   "time_tashkent": "06:23",
-   "region": "РЫН",
-   "type": "pay",
-   "source": "Bloomberg",
-   "feed": "Bloomberg",
-   "paywall": true,
-   "title": "Asset Managers Slash Bearish Aussie Dollar Bets by Record Amount",
-   "summary": "Asset managers cut bearish bets on the Australian dollar by a record amount, in a sign of possible profit-taking as the currency slid to its weakest level in more than a year.",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-14/asset-managers-slash-bearish-aussie-dollar-bets-by-record-amount",
    "also": [],
    "also_links": [],
    "sources_count": 1,
@@ -5192,14 +5590,18 @@
    "also": [
     "Irish Star",
     "AFP.com",
-    "The Hindu"
+    "The Hindu",
+    "The Hill",
+    "RTL Today"
    ],
    "also_links": [
     "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSHdnd3V3MU1QN1RzOTJDNmlLZjNQeHBsLWdxbmFmT0x6YUFPeTNBazZhQTM0RUJoLUxHTHd6bEIzU190Z3V0WnhjY3FWQnRUU2I1VTJka1BRcnRrS0VKMFlsb3BCNm02cURMbW9xQXk2eGpudWxjWHRub1hLOXNvaHpJNG9lNmtW0gGOAUFVX3lxTFBiS3k5SFpNdHkwUFFlbXR6TmJ3NUJ4a0o0M3pqOElsSXRFdWF3T2VDTkhRdVI3dDAydmE4WTBhbkFoY0lyTkwzZEhySHM5TTB4VV9yUVdRTExVekxzVFpvQ2tHVTZIelY5amJWZjdkSXZLWTB1QkVSYmZqczJDOHAxLWl0YU1tWmYyb1B6OFE?oc=5",
     "https://news.google.com/rss/articles/CBMif0FVX3lxTE5ha3dwRW5MZ1dIOXI4OG80Tjl5QzhwOF91cGE5Tlg0dlBPNWtuQW1iVnp4S0Nrd1ZTQzFqZ0tBQk84TXoyUXRyVDlPRVNEajlJcl9HczZpaTlGWFZPYjJHN3NhaTZPN3NQTGdLTmQ2dVMweHd4OUM4eXdVMjllem8?oc=5",
-    "https://www.thehindu.com/news/international/us-president-donald-trump-floats-ivanka-as-next-un-ambassador-she-declines/article71812748.ece"
+    "https://www.thehindu.com/news/international/us-president-donald-trump-floats-ivanka-as-next-un-ambassador-she-declines/article71812748.ece",
+    "https://thehill.com/homenews/administration/6278012-ivanka-trump-not-considering-un-ambassador/",
+    "https://news.google.com/rss/articles/CBMingFBVV95cUxNZnYzWUJBTkJwRlJldFpOLXl6M2F5N0owdzNfaTlEWFBSV0hNMDBraWYxLWpCRV9UblJnYllUdkNqSnhzczRRdnpGN0dJYV9Zd0Z5UHlPeWctYlh6ZzNyOElrNEg3Vm52Q3liQWZ3NVpaS2pZalF0MnJWdzU2SDRaVGxtZ2ZWM3UyOFdRel93Q1RKbmQzdVlHMFFZYTBaUQ?oc=5"
    ],
-   "sources_count": 4,
+   "sources_count": 6,
    "confirmed": true
   },
   {
@@ -5220,23 +5622,6 @@
    "confirmed": false
   },
   {
-   "hash": "36ce6d5c9dd1b823a630394e16ad3e50",
-   "published": "2026-12-14T06:19+05:00",
-   "time_tashkent": "06:19",
-   "region": "АТР",
-   "type": "gos",
-   "source": "People's Daily Online",
-   "feed": "GNews/Китай: власть и госСМИ 2",
-   "paywall": false,
-   "title": "China turns to Tokyo Trial archives to defend historical truth",
-   "summary": "China turns to Tokyo Trial archives to defend historical truth&nbsp;&nbsp;People's Daily Online",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE84Tk9VU3dlREpFdzRxRHBiOFI3S3FXc1VzUHQ2azVGYnBmNnNYaTMxOTRqSkJtZWhwaEtRNlViT0Z0eHpHcnRwa3dEX3p0STdLNmY3VTlqVWFqbERTUTZyYVlTcw?oc=5",
-   "also": [],
-   "also_links": [],
-   "sources_count": 1,
-   "confirmed": false
-  },
-  {
    "hash": "c84c8ef86ece89c2cc573d700c974b63",
    "published": "2026-12-14T06:19+05:00",
    "time_tashkent": "06:19",
@@ -5248,6 +5633,23 @@
    "title": "Japanese Yen flatlines after BoJ’s quarterly Tankan business survey - www.tmgm.com",
    "summary": "Japanese Yen flatlines after BoJ’s quarterly Tankan business survey&nbsp;&nbsp;www.tmgm.com",
    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNM3c2WmpQNnZITTRmdnJpSzItNjFjZV81clhOTHhLYlhlWENhbUVVMV9QZm41T1hMdmFmcWtWb2ZNR2hhV2ZWMjh5R3lKNXVDY0hjVHJOTnNBWVd2ZkpaSW4tY2drZGdzaTJ6TTBUNFpGb2NNZkpxOEJVSVNwX1UwbmxVOS10N3doVDJkX05VVUN3bC02UXpLTF9vQkFyMjNwLXRBajBzbjJ2MDRSVjJXU0lrVEpKSVZoSHBoeEphTkFzdVQtWndLemlMbkc?oc=5",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": false
+  },
+  {
+   "hash": "36ce6d5c9dd1b823a630394e16ad3e50",
+   "published": "2026-12-14T06:19+05:00",
+   "time_tashkent": "06:19",
+   "region": "АТР",
+   "type": "gos",
+   "source": "People's Daily Online",
+   "feed": "GNews/Китай: власть и госСМИ 2",
+   "paywall": false,
+   "title": "China turns to Tokyo Trial archives to defend historical truth",
+   "summary": "China turns to Tokyo Trial archives to defend historical truth&nbsp;&nbsp;People's Daily Online",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE84Tk9VU3dlREpFdzRxRHBiOFI3S3FXc1VzUHQ2azVGYnBmNnNYaTMxOTRqSkJtZWhwaEtRNlViT0Z0eHpHcnRwa3dEX3p0STdLNmY3VTlqVWFqbERTUTZyYVlTcw?oc=5",
    "also": [],
    "also_links": [],
    "sources_count": 1,
@@ -5436,6 +5838,23 @@
    "confirmed": false
   },
   {
+   "hash": "901c87bb120c1feb4da1c0ea8d1b000a",
+   "published": "2026-12-14T06:11+05:00",
+   "time_tashkent": "06:11",
+   "region": "РЫН",
+   "type": "smi",
+   "source": "FOREX.com",
+   "feed": "GNews/CentralBanks",
+   "paywall": false,
+   "title": "Gold forecast: Fed decision and CPI could expose limits to dollar strength",
+   "summary": "Gold forecast: Fed decision and CPI could expose limits to dollar strength&nbsp;&nbsp;FOREX.com",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQSU9kUl9SNmxORktfTnhRcDAwWmVRekhOT3ZaWFhHVmtXSC1QVzBZMFdBSDhqLU9fSkZXYjFMRFB2REJqMHE4X1drcXNyWWZPMTVEWkhpUXdTT1RPeUFzX3oxQzE1RERhUnAxQWtDb3lkR2xsWmw1RVhUVXBwWjE0Rm9QWVVhc0puZ09pVVluT2cteC16TTRQa25HTXFpRnpaN1lVc18xblJ2Qkh6aVhaNzhzTld3N0ZZUHNXWA?oc=5",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": false
+  },
+  {
    "hash": "463645ddf70d5379dd5900310f02df05",
    "published": "2026-12-14T06:11+05:00",
    "time_tashkent": "06:11",
@@ -5480,17 +5899,17 @@
    "confirmed": false
   },
   {
-   "hash": "901c87bb120c1feb4da1c0ea8d1b000a",
-   "published": "2026-12-14T06:11+05:00",
-   "time_tashkent": "06:11",
+   "hash": "8c7b4a5e6d86fbbb89add99e8135fc6a",
+   "published": "2026-12-14T06:09+05:00",
+   "time_tashkent": "06:09",
    "region": "РЫН",
-   "type": "smi",
-   "source": "FOREX.com",
-   "feed": "GNews/CentralBanks",
-   "paywall": false,
-   "title": "Gold forecast: Fed decision and CPI could expose limits to dollar strength",
-   "summary": "Gold forecast: Fed decision and CPI could expose limits to dollar strength&nbsp;&nbsp;FOREX.com",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQSU9kUl9SNmxORktfTnhRcDAwWmVRekhOT3ZaWFhHVmtXSC1QVzBZMFdBSDhqLU9fSkZXYjFMRFB2REJqMHE4X1drcXNyWWZPMTVEWkhpUXdTT1RPeUFzX3oxQzE1RERhUnAxQWtDb3lkR2xsWmw1RVhUVXBwWjE0Rm9QWVVhc0puZ09pVVluT2cteC16TTRQa25HTXFpRnpaN1lVc18xblJ2Qkh6aVhaNzhzTld3N0ZZUHNXWA?oc=5",
+   "type": "pay",
+   "source": "Bloomberg Tech",
+   "feed": "Bloomberg Tech",
+   "paywall": true,
+   "title": "AI Trade Doubts Lift Treasury Demand as Growth Cools",
+   "summary": "Bloomberg's Sunny Bangia says enduring doubts over the artificial intelligence trade and uncertainty over Federal Reserve policy are weighing on year-end equity sentiment and boosting demand for US treasuries. (Source: Bloomberg)",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-14/ai-trade-doubts-lift-treasury-demand-as-growth-cools-video",
    "also": [],
    "also_links": [],
    "sources_count": 1,
@@ -5525,23 +5944,6 @@
    "title": "Forum targets global ocean governance challenges",
    "summary": "Forum targets global ocean governance challenges&nbsp;&nbsp;China Daily",
    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9QZjhadUtxUzhOc0YzaEpRcmoyNjBRdV9aTWdyWE9nVU9uQWhHZlNQSXlYazl4T0pfU2pIamJmN21rQlNyV0lGbHFGX3lKc25ocmdSclNZUzZlQlhVWXZ2MEpucWM4T0tYaFNyN0p6NFRYWDVDTzF1LXJCS3hjQQ?oc=5",
-   "also": [],
-   "also_links": [],
-   "sources_count": 1,
-   "confirmed": false
-  },
-  {
-   "hash": "8c7b4a5e6d86fbbb89add99e8135fc6a",
-   "published": "2026-12-14T06:09+05:00",
-   "time_tashkent": "06:09",
-   "region": "РЫН",
-   "type": "pay",
-   "source": "Bloomberg Tech",
-   "feed": "Bloomberg Tech",
-   "paywall": true,
-   "title": "AI Trade Doubts Lift Treasury Demand as Growth Cools",
-   "summary": "Bloomberg's Sunny Bangia says enduring doubts over the artificial intelligence trade and uncertainty over Federal Reserve policy are weighing on year-end equity sentiment and boosting demand for US treasuries. (Source: Bloomberg)",
-   "link": "https://www.bloomberg.com/news/videos/2026-12-14/ai-trade-doubts-lift-treasury-demand-as-growth-cools-video",
    "also": [],
    "also_links": [],
    "sources_count": 1,
@@ -5607,6 +6009,27 @@
    "confirmed": false
   },
   {
+   "hash": "e230af8758e6e1f77b5c54f6a0570794",
+   "published": "2026-12-14T06:05+05:00",
+   "time_tashkent": "06:05",
+   "region": "РЫН",
+   "type": "smi",
+   "source": "SMH.com.au",
+   "feed": "GNews/CentralBanks",
+   "paywall": false,
+   "title": "The Fed and markets are on a collision course as AI boom splutters",
+   "summary": "The Fed and markets are on a collision course as AI boom splutters&nbsp;&nbsp;SMH.com.au",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQS1FrVXRhMHhYVnI5Z28wR0tmcHFid0JYbkd1NnJYMW1mZGJfakxCeTRuQlNqbWk4VHZyU09yc1B1ZUk3NGRpNWZuMTR5ZnN4a1R2eVlYc1NPNGNMazdKQ3pacG1Ec2UtaVlIXy1ldmpzZW9lbWhycGdGc09EZ3J6WHRrUml5OHMxSkhGUjk4cGxYRzEtYThPTEJRLXVicVppbHU1azhtajl4TUVGYzhHUThCdElDOWJSdTZNT0FLc3pVMW53Znc?oc=5",
+   "also": [
+    "The Age"
+   ],
+   "also_links": [
+    "https://news.google.com/rss/articles/CBMiygFBVV95cUxPSUJmeTJIQUU5VXBwcDZzRHlaN2ZISkFWdFlJMGxYSFM2T2NwZV9waUxaMEQwVkV5M3BxZzNxXzBGcGFYbnE3Ri1OdUctUENSVTBtamVOOW84Zk93SDBYdVhOVnNJZHp6ejZfamJ3ak02Qm5hRkZmYXZUTVJGLXNCaWdYNGdlNWxiaUloR2FfRkgtTFdSZWExU0JpNmNYQV9aYVZTNWF3T09EekVNem1nbVpOT1ZmYWtaZi1yLUpvWmgtMUFGMU9sa3dB?oc=5"
+   ],
+   "sources_count": 2,
+   "confirmed": true
+  },
+  {
    "hash": "75e282e4a65bc8b096b1bcb2d28ce9da",
    "published": "2026-12-14T06:05+05:00",
    "time_tashkent": "06:05",
@@ -5645,25 +6068,21 @@
    "confirmed": false
   },
   {
-   "hash": "e230af8758e6e1f77b5c54f6a0570794",
-   "published": "2026-12-14T06:05+05:00",
-   "time_tashkent": "06:05",
+   "hash": "a83abf43275a0fdadd0d12feffc81db3",
+   "published": "2026-12-14T06:04+05:00",
+   "time_tashkent": "06:04",
    "region": "РЫН",
    "type": "smi",
-   "source": "SMH.com.au",
+   "source": "Gotrade",
    "feed": "GNews/CentralBanks",
    "paywall": false,
-   "title": "The Fed and markets are on a collision course as AI boom splutters",
-   "summary": "The Fed and markets are on a collision course as AI boom splutters&nbsp;&nbsp;SMH.com.au",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQS1FrVXRhMHhYVnI5Z28wR0tmcHFid0JYbkd1NnJYMW1mZGJfakxCeTRuQlNqbWk4VHZyU09yc1B1ZUk3NGRpNWZuMTR5ZnN4a1R2eVlYc1NPNGNMazdKQ3pacG1Ec2UtaVlIXy1ldmpzZW9lbWhycGdGc09EZ3J6WHRrUml5OHMxSkhGUjk4cGxYRzEtYThPTEJRLXVicVppbHU1azhtajl4TUVGYzhHUThCdElDOWJSdTZNT0FLc3pVMW53Znc?oc=5",
-   "also": [
-    "The Age"
-   ],
-   "also_links": [
-    "https://news.google.com/rss/articles/CBMiygFBVV95cUxPSUJmeTJIQUU5VXBwcDZzRHlaN2ZISkFWdFlJMGxYSFM2T2NwZV9waUxaMEQwVkV5M3BxZzNxXzBGcGFYbnE3Ri1OdUctUENSVTBtamVOOW84Zk93SDBYdVhOVnNJZHp6ejZfamJ3ak02Qm5hRkZmYXZUTVJGLXNCaWdYNGdlNWxiaUloR2FfRkgtTFdSZWExU0JpNmNYQV9aYVZTNWF3T09EekVNem1nbVpOT1ZmYWtaZi1yLUpvWmgtMUFGMU9sa3dB?oc=5"
-   ],
-   "sources_count": 2,
-   "confirmed": true
+   "title": "Micron Earnings Dec 17 and Oracle, US Stocks This Week",
+   "summary": "Micron Earnings Dec 17 and Oracle, US Stocks This Week&nbsp;&nbsp;Gotrade",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB4TkliRWZUSk1tWjZtN3Qwby1ZaFQxUXdWTkttR1IyQ3QtenBpdDNvdGRsbnZZT2l0RXVJT0w3UlV2RndfMFZ0b0g1TUZNSGZ0VzZhLVlhVjJ0UmNZMFhEbVo3SDRfamFGT1NuREhxa2ExUTJ5UGk0ejFR?oc=5",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": false
   },
   {
    "hash": "58db86f5deaa163e17a5ac2c31d64e46",
@@ -5685,23 +6104,6 @@
    ],
    "sources_count": 2,
    "confirmed": true
-  },
-  {
-   "hash": "a83abf43275a0fdadd0d12feffc81db3",
-   "published": "2026-12-14T06:04+05:00",
-   "time_tashkent": "06:04",
-   "region": "РЫН",
-   "type": "smi",
-   "source": "Gotrade",
-   "feed": "GNews/CentralBanks",
-   "paywall": false,
-   "title": "Micron Earnings Dec 17 and Oracle, US Stocks This Week",
-   "summary": "Micron Earnings Dec 17 and Oracle, US Stocks This Week&nbsp;&nbsp;Gotrade",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB4TkliRWZUSk1tWjZtN3Qwby1ZaFQxUXdWTkttR1IyQ3QtenBpdDNvdGRsbnZZT2l0RXVJT0w3UlV2RndfMFZ0b0g1TUZNSGZ0VzZhLVlhVjJ0UmNZMFhEbVo3SDRfamFGT1NuREhxa2ExUTJ5UGk0ejFR?oc=5",
-   "also": [],
-   "also_links": [],
-   "sources_count": 1,
-   "confirmed": false
   },
   {
    "hash": "6574538155889aa9bf0baeb65907dd6f",
@@ -6024,23 +6426,6 @@
    "confirmed": true
   },
   {
-   "hash": "c7077dfe88b484453823ad05a57d677a",
-   "published": "2026-12-14T05:55+05:00",
-   "time_tashkent": "05:55",
-   "region": "АТР",
-   "type": "gos",
-   "source": "China Daily",
-   "feed": "GNews/Китай: власть и госСМИ",
-   "paywall": false,
-   "title": "High-tech solutions keep watchful eye on water bodies",
-   "summary": "High-tech solutions keep watchful eye on water bodies&nbsp;&nbsp;China Daily",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5MR002NWZ0ekpLUmdCTHpUbmtrRzh2d01ldjg1Sy1odjhSZk1ORmlYbHhkU1JWSkY4ZmJCMXVXYnB1MThRb0FtTFl3WTNSZklkLXF6S2dYTnFoWWZmR1NqQnNtcDdUdjJWeHZlTU1SYWN5TmdRVExJYWZFbnNvdw?oc=5",
-   "also": [],
-   "also_links": [],
-   "sources_count": 1,
-   "confirmed": false
-  },
-  {
    "hash": "63d63712c87897fb7d4e443ba7a62a0a",
    "published": "2026-12-14T05:55+05:00",
    "time_tashkent": "05:55",
@@ -6062,17 +6447,17 @@
    "confirmed": true
   },
   {
-   "hash": "352f9d33996a7e97e4d4f78ffc5ec7c8",
-   "published": "2026-12-14T05:54+05:00",
-   "time_tashkent": "05:54",
+   "hash": "c7077dfe88b484453823ad05a57d677a",
+   "published": "2026-12-14T05:55+05:00",
+   "time_tashkent": "05:55",
    "region": "АТР",
-   "type": "smi",
-   "source": "Yonhap",
-   "feed": "Yonhap",
+   "type": "gos",
+   "source": "China Daily",
+   "feed": "GNews/Китай: власть и госСМИ",
    "paywall": false,
-   "title": "Lee's approval rating falls to record low of 33.2 pct: poll",
-   "summary": "SEOUL, Dec. 14 (Yonhap) -- President Lee Jae Myung&apos;s approval rating dropped to ...",
-   "link": "https://en.yna.co.kr/view/AEN20261214002800315",
+   "title": "High-tech solutions keep watchful eye on water bodies",
+   "summary": "High-tech solutions keep watchful eye on water bodies&nbsp;&nbsp;China Daily",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5MR002NWZ0ekpLUmdCTHpUbmtrRzh2d01ldjg1Sy1odjhSZk1ORmlYbHhkU1JWSkY4ZmJCMXVXYnB1MThRb0FtTFl3WTNSZklkLXF6S2dYTnFoWWZmR1NqQnNtcDdUdjJWeHZlTU1SYWN5TmdRVExJYWZFbnNvdw?oc=5",
    "also": [],
    "also_links": [],
    "sources_count": 1,
@@ -6090,6 +6475,23 @@
    "title": "Euro gains ground on ECB rate hike odds",
    "summary": "Euro gains ground on ECB rate hike odds&nbsp;&nbsp;FXStreet",
    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPZmo1d210YjBkRHZkdzhPUE1vTWRFanpxZzFpNmp2cHFNSjFIVmo3Q2o4MjRodzBLZFN0cmEzZ2E5ZGcwT3I4STY5MXp4d1FkV3VrdWVKNDdtN0pKX3VyMjViWk9jWlJmbVd3UjJjN2JIQW45VGFzdWNGWTlDRXZGdkRWeU1LMl9vZ1E?oc=5",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": false
+  },
+  {
+   "hash": "352f9d33996a7e97e4d4f78ffc5ec7c8",
+   "published": "2026-12-14T05:54+05:00",
+   "time_tashkent": "05:54",
+   "region": "АТР",
+   "type": "smi",
+   "source": "Yonhap",
+   "feed": "Yonhap",
+   "paywall": false,
+   "title": "Lee's approval rating falls to record low of 33.2 pct: poll",
+   "summary": "SEOUL, Dec. 14 (Yonhap) -- President Lee Jae Myung&apos;s approval rating dropped to ...",
+   "link": "https://en.yna.co.kr/view/AEN20261214002800315",
    "also": [],
    "also_links": [],
    "sources_count": 1,
@@ -6246,6 +6648,23 @@
    "confirmed": false
   },
   {
+   "hash": "8bf359fddf63e6b2470a3a5b0c65535d",
+   "published": "2026-12-14T05:48+05:00",
+   "time_tashkent": "05:48",
+   "region": "РЫН",
+   "type": "pay",
+   "source": "Bloomberg",
+   "feed": "Bloomberg",
+   "paywall": true,
+   "title": "NAB Sees RBA Cutting Rates to 3.85% Next Year, Starting in May",
+   "summary": "National Australia Bank Ltd. has doubled the amount of monetary easing it expects next year and brought forward its forecast for the Reserve Bank of Australia’s first interest-rate cut to May, citing growing risks to the economy.",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-14/nab-sees-rba-cutting-rates-to-3-85-next-year-starting-in-may",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": false
+  },
+  {
    "hash": "3355a8bc29eb98d61251d4c5d39bb88b",
    "published": "2026-12-14T05:48+05:00",
    "time_tashkent": "05:48",
@@ -6274,23 +6693,6 @@
    "title": "Bodies of crew members likely still inside small plane after crash off Ehime Prefecture",
    "summary": "Bodies of crew members likely still inside small plane after crash off Ehime Prefecture&nbsp;&nbsp;The Japan Times",
    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQVFBkZE9iTEh3LXhZSEJYWnp3SzllOHgzWXk2cWRUMW5RSXpjTDc2SW94eXJXdXpJUkpJU0lvaU82YWFndXROeXJXWjJTQ2Y4LWZEVlVGRXlVMTRSaU1YcUJyTGtQZ1R1ZUJtRlpRNHJ6YjktR296cUJ2QjRBc0N6S1F3?oc=5",
-   "also": [],
-   "also_links": [],
-   "sources_count": 1,
-   "confirmed": false
-  },
-  {
-   "hash": "8bf359fddf63e6b2470a3a5b0c65535d",
-   "published": "2026-12-14T05:48+05:00",
-   "time_tashkent": "05:48",
-   "region": "РЫН",
-   "type": "pay",
-   "source": "Bloomberg",
-   "feed": "Bloomberg",
-   "paywall": true,
-   "title": "NAB Sees RBA Cutting Rates to 3.85% Next Year, Starting in May",
-   "summary": "National Australia Bank Ltd. has doubled the amount of monetary easing it expects next year and brought forward its forecast for the Reserve Bank of Australia’s first interest-rate cut to May, citing growing risks to the economy.",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-14/nab-sees-rba-cutting-rates-to-3-85-next-year-starting-in-may",
    "also": [],
    "also_links": [],
    "sources_count": 1,
@@ -6550,6 +6952,23 @@
    "confirmed": false
   },
   {
+   "hash": "b98b78b1635f08e3ce1595fb59e891a3",
+   "published": "2026-12-14T05:30+05:00",
+   "time_tashkent": "05:30",
+   "region": "РЫН",
+   "type": "pay",
+   "source": "Bloomberg Tech",
+   "feed": "Bloomberg Tech",
+   "paywall": true,
+   "title": "Tycoon Premji’s Family Office Bets on Infrastructure Assets",
+   "summary": "Indian tech tycoon Azim Premji’s $20 billion investment firm is looking to step up its push into infrastructure, diversifying beyond its equities portfolio under a new chief executive officer.",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-14/tycoon-premji-s-family-office-bets-on-infrastructure-assets",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": false
+  },
+  {
    "hash": "552506b7f59931cec2f2b4f7255f7aed",
    "published": "2026-12-14T05:30+05:00",
    "time_tashkent": "05:30",
@@ -6618,6 +7037,23 @@
    "confirmed": false
   },
   {
+   "hash": "3d725f0a4b4e62901d1637c56be87a33",
+   "published": "2026-12-14T05:30+05:00",
+   "time_tashkent": "05:30",
+   "region": "УКР",
+   "type": "ofic",
+   "source": "Ukrinform",
+   "feed": "GNews/Украина: власть и СМИ",
+   "paywall": false,
+   "title": "Russia destroys Maritime Museum at Khortytsia National Reserve",
+   "summary": "Russia destroys Maritime Museum at Khortytsia National Reserve&nbsp;&nbsp;Ukrinform",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOY0N0YUVJUE1heXVwdTZ0MDJLWHE4Y1o0MGFSZ21YbV9ZcWNYNjBOMk9kdm1xRzE2SjdldkV6SVNONi1lbU1aNDk5ZVAyZ2ZlMEsxMmFfTFhGMkdObUlFUWFLbVpXWWQ5d1VxMVpBcE5hakxTZVJJOGQ4R1lRdUx0aHphZEJoeERHbjBJb2ZkdGplTGJISnR0TzNoV093QTZqQWtwWUJuRGtYYkZTemRjYWo1ck0yMTDSAbwBQVVfeXFMT2JKUHowdm1LQWVkRGtrdkl0anlORkc0aldZb0NUMEh5ejQ4TmtFN3R3bmFsZXRiaUNHd25XTjg4akE4NUFIMm5BM1prbG9TTlRkd1hSeTdLMXhkQm50QUx0ZndFRDJ3b1YyOXE1UHBFdzlrSjVYTGJ4eU9ZdlFPcXgxdTEwZzlrV1BmamZKWDdkRVV1bUhRT2N6MmE2bG95VzVfeUVLQjBWNnJVRHRKRUkyN3phMEFKSUtOaWg?oc=5",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": true
+  },
+  {
    "hash": "b430484c74eecb37e600df980b8c3351",
    "published": "2026-12-14T05:30+05:00",
    "time_tashkent": "05:30",
@@ -6652,23 +7088,6 @@
    "confirmed": false
   },
   {
-   "hash": "b98b78b1635f08e3ce1595fb59e891a3",
-   "published": "2026-12-14T05:30+05:00",
-   "time_tashkent": "05:30",
-   "region": "РЫН",
-   "type": "pay",
-   "source": "Bloomberg Tech",
-   "feed": "Bloomberg Tech",
-   "paywall": true,
-   "title": "Tycoon Premji’s Family Office Bets on Infrastructure Assets",
-   "summary": "Indian tech tycoon Azim Premji’s $20 billion investment firm is looking to step up its push into infrastructure, diversifying beyond its equities portfolio under a new chief executive officer.",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-14/tycoon-premji-s-family-office-bets-on-infrastructure-assets",
-   "also": [],
-   "also_links": [],
-   "sources_count": 1,
-   "confirmed": false
-  },
-  {
    "hash": "ba8843544a310771759f7413fe499716",
    "published": "2026-12-14T05:30+05:00",
    "time_tashkent": "05:30",
@@ -6680,23 +7099,6 @@
    "title": "Minister Helen McEntee Attends Meeting of EU Foreign Ministers",
    "summary": "Minister Helen McEntee Attends Meeting of EU Foreign Ministers&nbsp;&nbsp;Gov.ie",
    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPbU5HWVF2THBSUml1Q0tFUy1RNjhZRUlKVjd1YnNuQTBEWjU5andsMnloQ3NLNnlYanlHYjNmVjRScGh5Y05DSDVCTElPdW5OMy0zX1NRR2RxTkNrYUNfVG1LZzgxREZ1Q2Z5NmFULVlESGF3d0JVbDlXTHk3SEg4bHJERWE3NWNIUkc0ckdFeC1TMFJ0aEljczVNMjl3bmNKdWFNWnBLTWs4OWVfVGNabWx1S01ac0xJWDlkaktoa0xkckNobVVjYVp3?oc=5",
-   "also": [],
-   "also_links": [],
-   "sources_count": 1,
-   "confirmed": true
-  },
-  {
-   "hash": "3d725f0a4b4e62901d1637c56be87a33",
-   "published": "2026-12-14T05:30+05:00",
-   "time_tashkent": "05:30",
-   "region": "УКР",
-   "type": "ofic",
-   "source": "Ukrinform",
-   "feed": "GNews/Украина: власть и СМИ",
-   "paywall": false,
-   "title": "Russia destroys Maritime Museum at Khortytsia National Reserve",
-   "summary": "Russia destroys Maritime Museum at Khortytsia National Reserve&nbsp;&nbsp;Ukrinform",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOY0N0YUVJUE1heXVwdTZ0MDJLWHE4Y1o0MGFSZ21YbV9ZcWNYNjBOMk9kdm1xRzE2SjdldkV6SVNONi1lbU1aNDk5ZVAyZ2ZlMEsxMmFfTFhGMkdObUlFUWFLbVpXWWQ5d1VxMVpBcE5hakxTZVJJOGQ4R1lRdUx0aHphZEJoeERHbjBJb2ZkdGplTGJISnR0TzNoV093QTZqQWtwWUJuRGtYYkZTemRjYWo1ck0yMTDSAbwBQVVfeXFMT2JKUHowdm1LQWVkRGtrdkl0anlORkc0aldZb0NUMEh5ejQ4TmtFN3R3bmFsZXRiaUNHd25XTjg4akE4NUFIMm5BM1prbG9TTlRkd1hSeTdLMXhkQm50QUx0ZndFRDJ3b1YyOXE1UHBFdzlrSjVYTGJ4eU9ZdlFPcXgxdTEwZzlrV1BmamZKWDdkRVV1bUhRT2N6MmE2bG95VzVfeUVLQjBWNnJVRHRKRUkyN3phMEFKSUtOaWg?oc=5",
    "also": [],
    "also_links": [],
    "sources_count": 1,
@@ -6853,6 +7255,23 @@
    "confirmed": false
   },
   {
+   "hash": "d57fdc622a339081ca4062aa02201ffd",
+   "published": "2026-12-14T05:22+05:00",
+   "time_tashkent": "05:22",
+   "region": "РЫН",
+   "type": "smi",
+   "source": "Vietnam.vn",
+   "feed": "GNews/CentralBanks",
+   "paywall": false,
+   "title": "Gold prices today, December 14th: Global prices forecast to rise, SJC gold price decreases by 2 million VND/ounce.",
+   "summary": "Gold prices today, December 14th: Global prices forecast to rise, SJC gold price decreases by 2 million VND/ounce.&nbsp;&nbsp;Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxON3BZRzVSVVRqZ1k2T2RYeVFiRGppRXNaN1NLYlVxUUVvNlZRRHRUN3E3ZGliRDc0Um5KVXZ2QVYtX3MzSFVoeUNBdTNxQUNtdm9WV0R4clZVQ3pTZG52aVEtd2dVOFRSZTY4c2ZmZW1Sdl82RjdNWU5qc1MwYkdwS2lEQVNhMmhFM1ZZc1hKVFA4RnhzVkJ0R3hicy1OLThB?oc=5",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": false
+  },
+  {
    "hash": "be7f7ee458c5a862f6055a8a43f56ce0",
    "published": "2026-12-14T05:22+05:00",
    "time_tashkent": "05:22",
@@ -6887,40 +7306,6 @@
    "confirmed": true
   },
   {
-   "hash": "d57fdc622a339081ca4062aa02201ffd",
-   "published": "2026-12-14T05:22+05:00",
-   "time_tashkent": "05:22",
-   "region": "РЫН",
-   "type": "smi",
-   "source": "Vietnam.vn",
-   "feed": "GNews/CentralBanks",
-   "paywall": false,
-   "title": "Gold prices today, December 14th: Global prices forecast to rise, SJC gold price decreases by 2 million VND/ounce.",
-   "summary": "Gold prices today, December 14th: Global prices forecast to rise, SJC gold price decreases by 2 million VND/ounce.&nbsp;&nbsp;Vietnam.vn",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxON3BZRzVSVVRqZ1k2T2RYeVFiRGppRXNaN1NLYlVxUUVvNlZRRHRUN3E3ZGliRDc0Um5KVXZ2QVYtX3MzSFVoeUNBdTNxQUNtdm9WV0R4clZVQ3pTZG52aVEtd2dVOFRSZTY4c2ZmZW1Sdl82RjdNWU5qc1MwYkdwS2lEQVNhMmhFM1ZZc1hKVFA4RnhzVkJ0R3hicy1OLThB?oc=5",
-   "also": [],
-   "also_links": [],
-   "sources_count": 1,
-   "confirmed": false
-  },
-  {
-   "hash": "c46441db47a0d5430d1d2bd508a551ff",
-   "published": "2026-12-14T05:21+05:00",
-   "time_tashkent": "05:21",
-   "region": "АТР",
-   "type": "smi",
-   "source": "NHKニュース",
-   "feed": "GNews/Япония",
-   "paywall": false,
-   "title": "Zelenskyy cautions G20 against embracing Russia",
-   "summary": "Zelenskyy cautions G20 against embracing Russia&nbsp;&nbsp;NHKニュース",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBKY21lVWNyYjNoRXhYa1NhYWNCYUxWWV9yN09YMTBSNWNJQ0N6SmlTQ0swQk5jUHZhM3BvRlY1RDRWTzdyQXJ3azFVNV9VMUFpREM1ckZqczdJbENjeTBSR0Rvcw?oc=5",
-   "also": [],
-   "also_links": [],
-   "sources_count": 1,
-   "confirmed": false
-  },
-  {
    "hash": "f3fbd01c73ef86072998cd02ada16edb",
    "published": "2026-12-14T05:21+05:00",
    "time_tashkent": "05:21",
@@ -6942,6 +7327,23 @@
    ],
    "sources_count": 3,
    "confirmed": true
+  },
+  {
+   "hash": "c46441db47a0d5430d1d2bd508a551ff",
+   "published": "2026-12-14T05:21+05:00",
+   "time_tashkent": "05:21",
+   "region": "АТР",
+   "type": "smi",
+   "source": "NHKニュース",
+   "feed": "GNews/Япония",
+   "paywall": false,
+   "title": "Zelenskyy cautions G20 against embracing Russia",
+   "summary": "Zelenskyy cautions G20 against embracing Russia&nbsp;&nbsp;NHKニュース",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBKY21lVWNyYjNoRXhYa1NhYWNCYUxWWV9yN09YMTBSNWNJQ0N6SmlTQ0swQk5jUHZhM3BvRlY1RDRWTzdyQXJ3azFVNV9VMUFpREM1ckZqczdJbENjeTBSR0Rvcw?oc=5",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": false
   },
   {
    "hash": "e4b00fe3371cf801d933c3dfdf350ed0",
@@ -7334,6 +7736,27 @@
    "confirmed": true
   },
   {
+   "hash": "59f82ad9dffd1b92af66d1331c925b91",
+   "published": "2026-12-14T05:01+05:00",
+   "time_tashkent": "05:01",
+   "region": "РЫН",
+   "type": "pay",
+   "source": "Bloomberg",
+   "feed": "Bloomberg",
+   "paywall": true,
+   "title": "Thames Water Rescue Plan Risks Putting Debt on UK Books",
+   "summary": "A plan to rescue Thames Water without the support of taxpayers could backfire by putting billions of pounds of debt on the public balance sheet, even as Britain’s largest water supplier remains privately owned.",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-14/thames-water-rescue-plan-risks-putting-debt-on-uk-books",
+   "also": [
+    "Bloomberg.com"
+   ],
+   "also_links": [
+    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObGpxRFo5aUN0cGlqcEplbnF6N2VqcmpKcmd4Q2NCQTVnNUJWcG1jM1pweDRsbzZFWnpMUUY0UkZhRFByOTN4Q2piWVA0QVBmRzRVU3IwZUplNWNpaWZscmRhcHExNzhYQVJyQlFxZk12M01QTzVmUk5zd2ZIdGNSVHRVMV9ZbmhSRUIwUUYyanU2YnZDS3dFN0x2dFYyRklCUEc0RXh2ZF8zQQ?oc=5"
+   ],
+   "sources_count": 2,
+   "confirmed": true
+  },
+  {
    "hash": "f969b59057254dcfccf51b41838803ec",
    "published": "2026-12-14T05:01+05:00",
    "time_tashkent": "05:01",
@@ -7397,27 +7820,6 @@
    "confirmed": false
   },
   {
-   "hash": "59f82ad9dffd1b92af66d1331c925b91",
-   "published": "2026-12-14T05:01+05:00",
-   "time_tashkent": "05:01",
-   "region": "РЫН",
-   "type": "pay",
-   "source": "Bloomberg",
-   "feed": "Bloomberg",
-   "paywall": true,
-   "title": "Thames Water Rescue Plan Risks Putting Debt on UK Books",
-   "summary": "A plan to rescue Thames Water without the support of taxpayers could backfire by putting billions of pounds of debt on the public balance sheet, even as Britain’s largest water supplier remains privately owned.",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-14/thames-water-rescue-plan-risks-putting-debt-on-uk-books",
-   "also": [
-    "Bloomberg.com"
-   ],
-   "also_links": [
-    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObGpxRFo5aUN0cGlqcEplbnF6N2VqcmpKcmd4Q2NCQTVnNUJWcG1jM1pweDRsbzZFWnpMUUY0UkZhRFByOTN4Q2piWVA0QVBmRzRVU3IwZUplNWNpaWZscmRhcHExNzhYQVJyQlFxZk12M01QTzVmUk5zd2ZIdGNSVHRVMV9ZbmhSRUIwUUYyanU2YnZDS3dFN0x2dFYyRklCUEc0RXh2ZF8zQQ?oc=5"
-   ],
-   "sources_count": 2,
-   "confirmed": true
-  },
-  {
    "hash": "c506ae12a9bbb123bbe5d94c3dfa6089",
    "published": "2026-12-14T05:01+05:00",
    "time_tashkent": "05:01",
@@ -7446,6 +7848,44 @@
    "title": "Iran war live: Araghchi urges talks; Houthis fire four missiles at Marib",
    "summary": "Top diplomat says &#039;there is no military solution&#039; to disputes as fighting rages in Yemen and Israel kills nine in Gaza.",
    "link": "https://www.aljazeera.com/news/liveblog/2026/12/14/iran-war-live-araghchi-urges-talks-houthis-fire-four-missiles-at-marib?traffic_source=rss",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": false
+  },
+  {
+   "hash": "f50ca3f63ecc1370635943b5286e1630",
+   "published": "2026-12-14T05:00+05:00",
+   "time_tashkent": "05:00",
+   "region": "РЫН",
+   "type": "pay",
+   "source": "Bloomberg",
+   "feed": "Bloomberg",
+   "paywall": true,
+   "title": "Carney, Modi Seal Trade and Defense Pacts",
+   "summary": "Canada’s Mark Carney and Indian Prime Minister Narendra Modi said their governments have finished broad negotiations on a trade deal, cementing a diplomatic reset between the countries after years of tensions. (Source: Bloomberg)",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-14/carney-modi-seal-trade-and-defense-pacts-video",
+   "also": [
+    "Bloomberg.com"
+   ],
+   "also_links": [
+    "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZVdudEx1M2IwNVhnbl9fNWZ2ejFOU21aNDQ4eENPZ2FpbV8zdkdqTFZQWFZyVzlvYXRiT0NOVHVRdUhpd3BrZjI1WUYzQ3B5bVFHNzR1MkVGLXNndWUyS1dUNXg4VVFQeXRYMW03aFpVTjZwZGctRkQwVWp1SWlTWnY1bVFmRWhqanBOaURDaGFvbnRwcklKbm9aMA?oc=5"
+   ],
+   "sources_count": 2,
+   "confirmed": true
+  },
+  {
+   "hash": "8c450f30c361699b7285a56762a622f7",
+   "published": "2026-12-14T05:00+05:00",
+   "time_tashkent": "05:00",
+   "region": "РЫН",
+   "type": "smi",
+   "source": "OilPrice",
+   "feed": "OilPrice",
+   "paywall": false,
+   "title": "Europe’s Energy Crisis Forces a Return to Fossil Fuels",
+   "summary": "The European Union has less than three weeks left to access Russian gas before its ban on all purchases takes effect on January 1. Germany is burning coal and fuel oil because there is not enough wind to power the turbines. Gas in storage is at a rec",
+   "link": "https://oilprice.com/Energy/Energy-General/Europes-Energy-Crisis-Forces-a-Return-to-Fossil-Fuels.html",
    "also": [],
    "also_links": [],
    "sources_count": 1,
@@ -7552,44 +7992,6 @@
    "title": "Ulster Canal: Is a new greenway set to hit a hard border?",
    "summary": "Ulster Canal: Is a new greenway set to hit a hard border?&nbsp;&nbsp;BBC",
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE02QlpXV2FhbnR4ZDNucEhyMDNINUNpY3VVMkJhc3lOYVkzcGNCMGM1cURSR0tQVHNpWC1xVnlEUjJUcHZBeC16dHV3NXdkaUhLdmRwZHZZbklycXM?oc=5",
-   "also": [],
-   "also_links": [],
-   "sources_count": 1,
-   "confirmed": false
-  },
-  {
-   "hash": "f50ca3f63ecc1370635943b5286e1630",
-   "published": "2026-12-14T05:00+05:00",
-   "time_tashkent": "05:00",
-   "region": "РЫН",
-   "type": "pay",
-   "source": "Bloomberg",
-   "feed": "Bloomberg",
-   "paywall": true,
-   "title": "Carney, Modi Seal Trade and Defense Pacts",
-   "summary": "Canada’s Mark Carney and Indian Prime Minister Narendra Modi said their governments have finished broad negotiations on a trade deal, cementing a diplomatic reset between the countries after years of tensions. (Source: Bloomberg)",
-   "link": "https://www.bloomberg.com/news/videos/2026-12-14/carney-modi-seal-trade-and-defense-pacts-video",
-   "also": [
-    "Bloomberg.com"
-   ],
-   "also_links": [
-    "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZVdudEx1M2IwNVhnbl9fNWZ2ejFOU21aNDQ4eENPZ2FpbV8zdkdqTFZQWFZyVzlvYXRiT0NOVHVRdUhpd3BrZjI1WUYzQ3B5bVFHNzR1MkVGLXNndWUyS1dUNXg4VVFQeXRYMW03aFpVTjZwZGctRkQwVWp1SWlTWnY1bVFmRWhqanBOaURDaGFvbnRwcklKbm9aMA?oc=5"
-   ],
-   "sources_count": 2,
-   "confirmed": true
-  },
-  {
-   "hash": "8c450f30c361699b7285a56762a622f7",
-   "published": "2026-12-14T05:00+05:00",
-   "time_tashkent": "05:00",
-   "region": "РЫН",
-   "type": "smi",
-   "source": "OilPrice",
-   "feed": "OilPrice",
-   "paywall": false,
-   "title": "Europe’s Energy Crisis Forces a Return to Fossil Fuels",
-   "summary": "The European Union has less than three weeks left to access Russian gas before its ban on all purchases takes effect on January 1. Germany is burning coal and fuel oil because there is not enough wind to power the turbines. Gas in storage is at a rec",
-   "link": "https://oilprice.com/Energy/Energy-General/Europes-Energy-Crisis-Forces-a-Return-to-Fossil-Fuels.html",
    "also": [],
    "also_links": [],
    "sources_count": 1,
@@ -7745,13 +8147,15 @@
    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPYXFOR2xNODZkbG8yU25XclF2LW84NmdrYzhyNFNndEV6blh3M3FTaXRyQl9sSTdyNmY5dmVTTHZBOENoT1BQWk8zR2RHSXlodl9ocllsVXBCdXFTd1lURmtoeHF0U2EzZlhIcU05TlRMZWNaSXJNSUtENGFWcVNFMkRBdnFpcFhoWmdCS3FiUzZMalZJeVVBTWNWamVHQlQtbV9ZZUNIWHRGc3pReHBZSXZmbGtxVi1CdkJ0RjNMMUtNQ3d3?oc=5",
    "also": [
     "Al-Monitor",
-    "Axios"
+    "Axios",
+    "The Hill"
    ],
    "also_links": [
     "https://www.al-monitor.com/originals/2026/12/g20-gathering-trump-says-he-will-meet-leaders-france-italy-saudi-defense-minister",
-    "https://www.axios.com/2026/12/13/saudi-defense-minister-meet-trump-deescalation-iran"
+    "https://www.axios.com/2026/12/13/saudi-defense-minister-meet-trump-deescalation-iran",
+    "https://thehill.com/homenews/administration/6278015-trump-saudi-defense-minister-meeting/"
    ],
-   "sources_count": 3,
+   "sources_count": 4,
    "confirmed": true
   },
   {
@@ -7806,6 +8210,23 @@
    "confirmed": true
   },
   {
+   "hash": "af3926a64eba3694dc6a1be20fca5e9a",
+   "published": "2026-12-14T04:47+05:00",
+   "time_tashkent": "04:47",
+   "region": "РЫН",
+   "type": "pay",
+   "source": "Bloomberg.com",
+   "feed": "GNews/Oil",
+   "paywall": true,
+   "title": "Oil Steadies Near August Low as Glut Concerns Outweigh Hormuz",
+   "summary": "Oil Steadies Near August Low as Glut Concerns Outweigh Hormuz&nbsp;&nbsp;Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNYnh6N3F4TjlqVzFaWHJvc3drM2V2cGtKeHM2VHBXZzZKYlZoeDJQdHJaNXlMU3daUE0zOTd2VFI0TUZnV0NmYzkwRnh4Z3NaR0NqZ3Q3LWNBbGthRExxRHpDVHU2OGJVdWlKeFpYWUxGUDlGLWNGeFF2ZHo3RXNfZUZ6V1R3Yy1CWGV5SnlZNDN4QndnYWQ4R25mbmlnUQ?oc=5",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": false
+  },
+  {
    "hash": "437eccdaa5780c86e1e507335310b64e",
    "published": "2026-12-14T04:47+05:00",
    "time_tashkent": "04:47",
@@ -7834,23 +8255,6 @@
    "title": "BP sells North Sea business to Serica Energy in deal worth up to $3.6 billion",
    "summary": "BP sells North Sea business to Serica Energy in deal worth up to $3.6 billion&nbsp;&nbsp;Reuters",
    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNZTF2MUI4cmFDR01hWDJNVHJUcU9VejA0ZVpIMmM5cDZfSjVCX1JobzV0ZDVwcXBoTzU2X2FVUjRLRGg4Mkw4OGJsWjV0YW56bERXQkVhT1I0ZGRTM3JZYnhLVnN6ekNydG1mckpKdDBpUzlFU2xOYmtXS045TlVSeE9uTDR3bUV2U2tDTDgtT0lBM2lwWWJ4S2l6RVd2Sk5LWkd6WURRVVB0MkdVeXJRcDU1TWMzUEp1M0x3ZFJzLVRjM3BoN09CclNlMm0?oc=5",
-   "also": [],
-   "also_links": [],
-   "sources_count": 1,
-   "confirmed": false
-  },
-  {
-   "hash": "af3926a64eba3694dc6a1be20fca5e9a",
-   "published": "2026-12-14T04:47+05:00",
-   "time_tashkent": "04:47",
-   "region": "РЫН",
-   "type": "pay",
-   "source": "Bloomberg.com",
-   "feed": "GNews/Oil",
-   "paywall": true,
-   "title": "Oil Steadies Near August Low as Glut Concerns Outweigh Hormuz",
-   "summary": "Oil Steadies Near August Low as Glut Concerns Outweigh Hormuz&nbsp;&nbsp;Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNYnh6N3F4TjlqVzFaWHJvc3drM2V2cGtKeHM2VHBXZzZKYlZoeDJQdHJaNXlMU3daUE0zOTd2VFI0TUZnV0NmYzkwRnh4Z3NaR0NqZ3Q3LWNBbGthRExxRHpDVHU2OGJVdWlKeFpYWUxGUDlGLWNGeFF2ZHo3RXNfZUZ6V1R3Yy1CWGV5SnlZNDN4QndnYWQ4R25mbmlnUQ?oc=5",
    "also": [],
    "also_links": [],
    "sources_count": 1,
@@ -8052,6 +8456,23 @@
    "confirmed": true
   },
   {
+   "hash": "4ddb15609a3695d6ef68c8c0d745b8e0",
+   "published": "2026-12-14T04:39+05:00",
+   "time_tashkent": "04:39",
+   "region": "РЫН",
+   "type": "smi",
+   "source": "Wisevoter",
+   "feed": "GNews/CentralBanks",
+   "paywall": false,
+   "title": "Asian Stocks Set for Rangebound Session Amid AI Boom Doubts",
+   "summary": "Asian Stocks Set for Rangebound Session Amid AI Boom Doubts&nbsp;&nbsp;Wisevoter",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQTFEwVHdvYXl0QWZtM09BcllXYXVBeXd5Tk1tM0RjSXZUeGZFTFFaMFFhVnl2aXJkRE40RG5zOTZTQUZRLVlXeGszcHp4VW4yaEJHMjQ4U2F0NVc0anZMU1dIQTdjOTVqUnJsWGpiSHREajRZczEwdVB6Sy1wSmV0eUtfTFdtV00?oc=5",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": false
+  },
+  {
    "hash": "ded2cdaf54f3d857130b84c21cc87c53",
    "published": "2026-12-14T04:39+05:00",
    "time_tashkent": "04:39",
@@ -8084,23 +8505,6 @@
    "also_links": [],
    "sources_count": 1,
    "confirmed": true
-  },
-  {
-   "hash": "4ddb15609a3695d6ef68c8c0d745b8e0",
-   "published": "2026-12-14T04:39+05:00",
-   "time_tashkent": "04:39",
-   "region": "РЫН",
-   "type": "smi",
-   "source": "Wisevoter",
-   "feed": "GNews/CentralBanks",
-   "paywall": false,
-   "title": "Asian Stocks Set for Rangebound Session Amid AI Boom Doubts",
-   "summary": "Asian Stocks Set for Rangebound Session Amid AI Boom Doubts&nbsp;&nbsp;Wisevoter",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQTFEwVHdvYXl0QWZtM09BcllXYXVBeXd5Tk1tM0RjSXZUeGZFTFFaMFFhVnl2aXJkRE40RG5zOTZTQUZRLVlXeGszcHp4VW4yaEJHMjQ4U2F0NVc0anZMU1dIQTdjOTVqUnJsWGpiSHREajRZczEwdVB6Sy1wSmV0eUtfTFdtV00?oc=5",
-   "also": [],
-   "also_links": [],
-   "sources_count": 1,
-   "confirmed": false
   },
   {
    "hash": "fdda51b051f706f8e55ea8c23307fd69",
@@ -8835,6 +9239,23 @@
    "confirmed": false
   },
   {
+   "hash": "baff288c5fe644c2d28240c28774a009",
+   "published": "2026-12-14T04:11+05:00",
+   "time_tashkent": "04:11",
+   "region": "БВ",
+   "type": "smi",
+   "source": "GNews/Mideast",
+   "feed": "GNews/Mideast",
+   "paywall": false,
+   "title": "Trump’s Christmas Ceasefire in Ukraine Could Give Putin Exactly What He Wants - 19FortyFive",
+   "summary": "Trump’s Christmas Ceasefire in Ukraine Could Give Putin Exactly What He Wants&nbsp;&nbsp;19FortyFive",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQNUZSUEhNNTViZmVqRWo1M3dMSUJrQklnZm5QVWtVV25xa1JsbUNNSGdHR0ZDb3JabDlYQlZKYWl4YmxLSVU0SVlpWE9iemw5Qi1uSGVuX0FMYmt5NlVIZTdlQzNudUZkZVNBWkdnNTRPMERRNTdYOERMUUJSMFpsYnZyZDB6VHJxQkZtajFZV3ppT3d0T04wNTZnMkdVZ3hnc3NvM3dVRzFiWm43bUtiLVUxaw?oc=5",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": false
+  },
+  {
    "hash": "5c2ec496db2d27b675c0f01d5e2333d2",
    "published": "2026-12-14T04:11+05:00",
    "time_tashkent": "04:11",
@@ -9042,6 +9463,29 @@
    "confirmed": true
   },
   {
+   "hash": "6783bb8a868be65dfb0f5a9da6c86413",
+   "published": "2026-12-14T04:02+05:00",
+   "time_tashkent": "04:02",
+   "region": "РЫН",
+   "type": "pay",
+   "source": "Bloomberg",
+   "feed": "Bloomberg",
+   "paywall": true,
+   "title": "Latest Oil Market News and Analysis for Dec. 14",
+   "summary": "Oil steadied after plunging on Friday as increasing concerns of looming oversupply outweighed flareups in the Strait of Hormuz.",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-13/latest-oil-market-news-and-analysis-for-dec-14",
+   "also": [
+    "AP",
+    "Japan Wire by Kyodo News"
+   ],
+   "also_links": [
+    "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9NOEllM0V6d2pNSU82SmxCRmNYRWxZaWJ0bC1XNFRZMUNlRFZIRC1rT2ZHUG12Mmw5dUg5ZHRxS3dHN1U?oc=5",
+    "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBRNGlKNFo2SUhOdTl5dzVFUnhiX2NFSk1NenRtZ25Eb3l1UnV2NlcxaUJEZnFFRHdneEpjOGo3cWlUVnVOMGgyQWhPN0xjUnU2VV94RDZvN1Nfdw?oc=5"
+   ],
+   "sources_count": 3,
+   "confirmed": true
+  },
+  {
    "hash": "38047716d38e48bc6a79cf7e66dfb431",
    "published": "2026-12-14T04:02+05:00",
    "time_tashkent": "04:02",
@@ -9076,29 +9520,6 @@
    "confirmed": false
   },
   {
-   "hash": "6783bb8a868be65dfb0f5a9da6c86413",
-   "published": "2026-12-14T04:02+05:00",
-   "time_tashkent": "04:02",
-   "region": "РЫН",
-   "type": "pay",
-   "source": "Bloomberg",
-   "feed": "Bloomberg",
-   "paywall": true,
-   "title": "Latest Oil Market News and Analysis for Dec. 14",
-   "summary": "Oil steadied after plunging on Friday as increasing concerns of looming oversupply outweighed flareups in the Strait of Hormuz.",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-13/latest-oil-market-news-and-analysis-for-dec-14",
-   "also": [
-    "AP",
-    "Japan Wire by Kyodo News"
-   ],
-   "also_links": [
-    "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9NOEllM0V6d2pNSU82SmxCRmNYRWxZaWJ0bC1XNFRZMUNlRFZIRC1rT2ZHUG12Mmw5dUg5ZHRxS3dHN1U?oc=5",
-    "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBRNGlKNFo2SUhOdTl5dzVFUnhiX2NFSk1NenRtZ25Eb3l1UnV2NlcxaUJEZnFFRHdneEpjOGo3cWlUVnVOMGgyQWhPN0xjUnU2VV94RDZvN1Nfdw?oc=5"
-   ],
-   "sources_count": 3,
-   "confirmed": true
-  },
-  {
    "hash": "b21795b9283d93f1023310ace22162a8",
    "published": "2026-12-14T04:01+05:00",
    "time_tashkent": "04:01",
@@ -9118,6 +9539,82 @@
    ],
    "sources_count": 2,
    "confirmed": true
+  },
+  {
+   "hash": "4a0a8c4ba94632b1303563102cce0990",
+   "published": "2026-12-14T04:00+05:00",
+   "time_tashkent": "04:00",
+   "region": "РЫН",
+   "type": "smi",
+   "source": "CNBC World",
+   "feed": "CNBC World",
+   "paywall": false,
+   "title": "South Korean president tells CNBC he backs nuclear talks with North, reaffirms denuclearization goal",
+   "summary": "In an exclusive interview with CNBC’s Lisa Kim, South Korean President Lee Jae Myung discusses denuclearization, a possible Trump-Kim meeting and Alaska LNG.",
+   "link": "https://www.cnbc.com/2026/12/13/south-korea-president-nuclear-talks-north.html",
+   "also": [
+    "KBS WORLD Radio"
+   ],
+   "also_links": [
+    "https://news.google.com/rss/articles/CBMid0FVX3lxTFB2WXd1NnItR3J0Y3hnUENfNFNfSjA0QmFZZ3gtRk5BY1MyVzhRbUR1dkFZNDdhbDVtTnlsM1JyLUtjaHZEdXBoWW96ZFZKQnZta3Rfd3IxNGZrOUJyQmlENnNyU0ZoOU96ZHpqWVBKMTM2ZXN6RlIw?oc=5"
+   ],
+   "sources_count": 2,
+   "confirmed": true
+  },
+  {
+   "hash": "5cec8710211ecf01189de291e54438eb",
+   "published": "2026-12-14T04:00+05:00",
+   "time_tashkent": "04:00",
+   "region": "РЫН",
+   "type": "pay",
+   "source": "Bloomberg",
+   "feed": "Bloomberg",
+   "paywall": true,
+   "title": "CICC Bests Morgan Stanley, Goldman as Top Hong Kong Dealmaker",
+   "summary": "Born as China’s boldest experiment in Wall Street-style capitalism, China International Capital Corp. has spent recent years reshaping itself around Communist Party priorities. Now, that ideological pivot has helped put the firm on top of offshore de",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-13/cicc-bests-morgan-stanley-goldman-as-top-hong-kong-dealmaker",
+   "also": [
+    "Bloomberg.com"
+   ],
+   "also_links": [
+    "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcm02V2hkQlFOMlhacjNQSF9sVXJuZFFScFUtN25vX0otV1pFZF80MFlhNHdPUW14YnhWUWotd2hMN01CVW1PSVFJRmV1UC1tVE5DYnh1SmE0RmhISkpzM1UwNkNZeHE5Y2FIUjdhdVFFOFBnM0lPN2xFZTFmWGlEWngzNE5xTTJlZzF0Vmc4TGZENTFXVnk1Nk11X0k5b1J5Q05qMmxVZWdNMWZzSUxLcA?oc=5"
+   ],
+   "sources_count": 2,
+   "confirmed": true
+  },
+  {
+   "hash": "be9afcc6d342a76332b2ac0ae945bb1b",
+   "published": "2026-12-14T04:00+05:00",
+   "time_tashkent": "04:00",
+   "region": "РЫН",
+   "type": "smi",
+   "source": "CNBC World",
+   "feed": "CNBC World",
+   "paywall": false,
+   "title": "South Korea’s president tells CNBC now may be the ‘cheapest time’ to buy the country’s stocks",
+   "summary": "In an exclusive interview with CNBC’s Lisa Kim, South Korean President Lee Jae Myung discusses the stock market and efforts to address the “Korea discount.”",
+   "link": "https://www.cnbc.com/2026/12/13/south-korea-president-stocks-cheap.html",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": false
+  },
+  {
+   "hash": "fe2886f66cb101d53113055ea36cf5b3",
+   "published": "2026-12-14T04:00+05:00",
+   "time_tashkent": "04:00",
+   "region": "РЫН",
+   "type": "pay",
+   "source": "Bloomberg",
+   "feed": "Bloomberg",
+   "paywall": true,
+   "title": "Billionaire Villar’s Vista Land Downgraded as Debt Stress Rises",
+   "summary": "A major Philippine credit rating firm has downgraded billionaire Manuel Villar’s Vista Land &amp; Lifescapes Inc. to “very near default” status from top grade, as the distressed developer grapples with mounting debt obligations and dwindling cash res",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-13/billionaire-villar-s-vista-land-downgraded-as-debt-stress-rises",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": false
   },
   {
    "hash": "16e43a656d7ab070866e28160fc61b74",
@@ -9282,82 +9779,6 @@
    "confirmed": false
   },
   {
-   "hash": "4a0a8c4ba94632b1303563102cce0990",
-   "published": "2026-12-14T04:00+05:00",
-   "time_tashkent": "04:00",
-   "region": "РЫН",
-   "type": "smi",
-   "source": "CNBC World",
-   "feed": "CNBC World",
-   "paywall": false,
-   "title": "South Korean president tells CNBC he backs nuclear talks with North, reaffirms denuclearization goal",
-   "summary": "In an exclusive interview with CNBC’s Lisa Kim, South Korean President Lee Jae Myung discusses denuclearization, a possible Trump-Kim meeting and Alaska LNG.",
-   "link": "https://www.cnbc.com/2026/12/13/south-korea-president-nuclear-talks-north.html",
-   "also": [
-    "KBS WORLD Radio"
-   ],
-   "also_links": [
-    "https://news.google.com/rss/articles/CBMid0FVX3lxTFB2WXd1NnItR3J0Y3hnUENfNFNfSjA0QmFZZ3gtRk5BY1MyVzhRbUR1dkFZNDdhbDVtTnlsM1JyLUtjaHZEdXBoWW96ZFZKQnZta3Rfd3IxNGZrOUJyQmlENnNyU0ZoOU96ZHpqWVBKMTM2ZXN6RlIw?oc=5"
-   ],
-   "sources_count": 2,
-   "confirmed": true
-  },
-  {
-   "hash": "5cec8710211ecf01189de291e54438eb",
-   "published": "2026-12-14T04:00+05:00",
-   "time_tashkent": "04:00",
-   "region": "РЫН",
-   "type": "pay",
-   "source": "Bloomberg",
-   "feed": "Bloomberg",
-   "paywall": true,
-   "title": "CICC Bests Morgan Stanley, Goldman as Top Hong Kong Dealmaker",
-   "summary": "Born as China’s boldest experiment in Wall Street-style capitalism, China International Capital Corp. has spent recent years reshaping itself around Communist Party priorities. Now, that ideological pivot has helped put the firm on top of offshore de",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-13/cicc-bests-morgan-stanley-goldman-as-top-hong-kong-dealmaker",
-   "also": [
-    "Bloomberg.com"
-   ],
-   "also_links": [
-    "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcm02V2hkQlFOMlhacjNQSF9sVXJuZFFScFUtN25vX0otV1pFZF80MFlhNHdPUW14YnhWUWotd2hMN01CVW1PSVFJRmV1UC1tVE5DYnh1SmE0RmhISkpzM1UwNkNZeHE5Y2FIUjdhdVFFOFBnM0lPN2xFZTFmWGlEWngzNE5xTTJlZzF0Vmc4TGZENTFXVnk1Nk11X0k5b1J5Q05qMmxVZWdNMWZzSUxLcA?oc=5"
-   ],
-   "sources_count": 2,
-   "confirmed": true
-  },
-  {
-   "hash": "be9afcc6d342a76332b2ac0ae945bb1b",
-   "published": "2026-12-14T04:00+05:00",
-   "time_tashkent": "04:00",
-   "region": "РЫН",
-   "type": "smi",
-   "source": "CNBC World",
-   "feed": "CNBC World",
-   "paywall": false,
-   "title": "South Korea’s president tells CNBC now may be the ‘cheapest time’ to buy the country’s stocks",
-   "summary": "In an exclusive interview with CNBC’s Lisa Kim, South Korean President Lee Jae Myung discusses the stock market and efforts to address the “Korea discount.”",
-   "link": "https://www.cnbc.com/2026/12/13/south-korea-president-stocks-cheap.html",
-   "also": [],
-   "also_links": [],
-   "sources_count": 1,
-   "confirmed": false
-  },
-  {
-   "hash": "fe2886f66cb101d53113055ea36cf5b3",
-   "published": "2026-12-14T04:00+05:00",
-   "time_tashkent": "04:00",
-   "region": "РЫН",
-   "type": "pay",
-   "source": "Bloomberg",
-   "feed": "Bloomberg",
-   "paywall": true,
-   "title": "Billionaire Villar’s Vista Land Downgraded as Debt Stress Rises",
-   "summary": "A major Philippine credit rating firm has downgraded billionaire Manuel Villar’s Vista Land &amp; Lifescapes Inc. to “very near default” status from top grade, as the distressed developer grapples with mounting debt obligations and dwindling cash res",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-13/billionaire-villar-s-vista-land-downgraded-as-debt-stress-rises",
-   "also": [],
-   "also_links": [],
-   "sources_count": 1,
-   "confirmed": false
-  },
-  {
    "hash": "cbbff6ce5b51a999c928dc7d81afa512",
    "published": "2026-12-14T03:59+05:00",
    "time_tashkent": "03:59",
@@ -9411,6 +9832,23 @@
    "also_links": [],
    "sources_count": 1,
    "confirmed": false
+  },
+  {
+   "hash": "4b13f0fa43314c122bd960bc5d48e5df",
+   "published": "2026-12-14T03:58+05:00",
+   "time_tashkent": "03:58",
+   "region": "УКР",
+   "type": "ofic",
+   "source": "The Kyiv Independent",
+   "feed": "GNews/Украина: власть и СМИ",
+   "paywall": false,
+   "title": "Defense tech - Page 9",
+   "summary": "Defense tech - Page 9&nbsp;&nbsp;The Kyiv Independent",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAwMlhoS2dsa3BURVVmek83VDNHcHpYeGt3XzVra0ZmUFFiTW01cjBfc1I3RHVQVnZzV3NnVURWQ2xnZlhOSTdvb2JpZUN0ZXp0dkVKR3VUUHBGN0tfNFo5VHpn?oc=5",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": true
   },
   {
    "hash": "f95fbe69e3b83a32a83d672637df3c7a",
@@ -9637,6 +10075,23 @@
    "confirmed": true
   },
   {
+   "hash": "80478b391b3247145b6b31c99e0194df",
+   "published": "2026-12-14T03:44+05:00",
+   "time_tashkent": "03:44",
+   "region": "РЫН",
+   "type": "smi",
+   "source": "Kalkine Media",
+   "feed": "GNews/CentralBanks",
+   "paywall": false,
+   "title": "Westpac (ASX:WBC) Faces a Tougher Backdrop as Recession Concerns Build",
+   "summary": "Westpac (ASX:WBC) Faces a Tougher Backdrop as Recession Concerns Build&nbsp;&nbsp;Kalkine Media",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYXZNWjBZVGU5MlJ2a1Z0Z1V5VWNnbXo3TUgxcjNhRUhCTVVHSEtGVkJHR3plYWFWZkI2TnktaGdLWDZmSExmUEc5TlJuaDJNTFBMT1gwZ3kwQ0RyYnZVeGZDNDNjTlQ3M1F5a3VLVHpDSGwwS3EweDdiTlFISXBmNVp4Q0NITkdEUkNBN2R0RjltQ1V0b2M2R1UtQlBzTk52aktfZV9vQktKRGEwMXdTYl9n?oc=5",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": false
+  },
+  {
    "hash": "759a63a8b58d867de1261273c5a50534",
    "published": "2026-12-14T03:44+05:00",
    "time_tashkent": "03:44",
@@ -9656,23 +10111,6 @@
    ],
    "sources_count": 2,
    "confirmed": true
-  },
-  {
-   "hash": "80478b391b3247145b6b31c99e0194df",
-   "published": "2026-12-14T03:44+05:00",
-   "time_tashkent": "03:44",
-   "region": "РЫН",
-   "type": "smi",
-   "source": "Kalkine Media",
-   "feed": "GNews/CentralBanks",
-   "paywall": false,
-   "title": "Westpac (ASX:WBC) Faces a Tougher Backdrop as Recession Concerns Build",
-   "summary": "Westpac (ASX:WBC) Faces a Tougher Backdrop as Recession Concerns Build&nbsp;&nbsp;Kalkine Media",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYXZNWjBZVGU5MlJ2a1Z0Z1V5VWNnbXo3TUgxcjNhRUhCTVVHSEtGVkJHR3plYWFWZkI2TnktaGdLWDZmSExmUEc5TlJuaDJNTFBMT1gwZ3kwQ0RyYnZVeGZDNDNjTlQ3M1F5a3VLVHpDSGwwS3EweDdiTlFISXBmNVp4Q0NITkdEUkNBN2R0RjltQ1V0b2M2R1UtQlBzTk52aktfZV9vQktKRGEwMXdTYl9n?oc=5",
-   "also": [],
-   "also_links": [],
-   "sources_count": 1,
-   "confirmed": false
   },
   {
    "hash": "aa7837babf915ee3a1daa043d8d21166",
@@ -9703,23 +10141,6 @@
    "title": "New fungicide is first to be approved under pilot programme with Australia - Ministry for Primary Industries | MPI",
    "summary": "New fungicide is first to be approved under pilot programme with Australia&nbsp;&nbsp;Ministry for Primary Industries | MPI",
    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQOFJ6cmtCR2xRM2xJNzRIWERuTFA4RnlxbWo0UmY2MWo2YzJqNDdvU1FmQ0o5LVY0QWxUSVJJejAxY3hDQ0owWlRQQkNLMTlteWIyMkJ3RXhQOWFCYTUxVXYtcDBkUk8xVTlNTkw3QjdwTFFBMHZqajRtVHBPaGp4ZXd3cEtvenM5eURrRkhNM1gxY2JIMWhLNl9pdkFKTHBEOW1XcEI4V0F6S1lMampHaWJSWXdSNFQ5Nmc?oc=5",
-   "also": [],
-   "also_links": [],
-   "sources_count": 1,
-   "confirmed": false
-  },
-  {
-   "hash": "d8bb7ef10a889c6086ee3afe634fffc8",
-   "published": "2026-12-14T03:42+05:00",
-   "time_tashkent": "03:42",
-   "region": "АТР",
-   "type": "gos",
-   "source": "China Daily",
-   "feed": "GNews/Китай: власть и госСМИ",
-   "paywall": false,
-   "title": "A reading room among rocks",
-   "summary": "A reading room among rocks&nbsp;&nbsp;China Daily",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBwVDFGZk5qSDYzenJjeXBYb1JDdjdNUE9WOUFaMnZWeFRIZHRRbmZka3pqQ0FXM2pQVjNJM2swZUhmZkw4R3cwWWtEYXJvdmdRME9icVJWUHRlWlJRQ1FuM2lfSFFkNlp5WGliUkk1QnNjVGFIWDd1MWhYbVU?oc=5",
    "also": [],
    "also_links": [],
    "sources_count": 1,
@@ -9826,23 +10247,6 @@
    "confirmed": true
   },
   {
-   "hash": "517f7aec7c96a5975f41cf5d762b7ce2",
-   "published": "2026-12-14T03:38+05:00",
-   "time_tashkent": "03:38",
-   "region": "АТР",
-   "type": "smi",
-   "source": "NZ Government Jobs",
-   "feed": "GNews/Новая Зеландия и Океания",
-   "paywall": false,
-   "title": "Institute Coordinator, Postgraduate and Engagement",
-   "summary": "Institute Coordinator, Postgraduate and Engagement&nbsp;&nbsp;NZ Government Jobs",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQOHJkUXZrbXo1dXo5VTN1X3gwM0Z2NUNyRkNfbko1ZHJ0NVlfWXRuVUVZNGpMWXN2NTI5N2ZjeFRYbUtwNnV6OWxqNlFVSVhYTDlmRnlZRU5Mcm9rSzJsTVJRZ2t0Sk1JUlhGNDlNOWMxUFBzNVlRc3N6OENNN0VRUXQ2eElEZmJHeHkxcFRjMWpidGdINDQ5UEZuTkhsVm1z?oc=5",
-   "also": [],
-   "also_links": [],
-   "sources_count": 1,
-   "confirmed": false
-  },
-  {
    "hash": "4e632ee8de309a724d4f73815dce8f84",
    "published": "2026-12-14T03:36+05:00",
    "time_tashkent": "03:36",
@@ -9864,23 +10268,6 @@
    "confirmed": true
   },
   {
-   "hash": "31bef1cefad1fe8816053d97ea0e2cde",
-   "published": "2026-12-14T03:36+05:00",
-   "time_tashkent": "03:36",
-   "region": "МИР",
-   "type": "pay",
-   "source": "The Washington Post",
-   "feed": "GNews/Платные: Bloomberg/WaPo/Economist",
-   "paywall": true,
-   "title": "Economic inequality will lead to socialism, Vance tells business leaders",
-   "summary": "Economic inequality will lead to socialism, Vance tells business leaders&nbsp;&nbsp;The Washington Post",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZU13eHJtRm9iUTk5TjVXbFF2TjQtSUZUd3RSYXlFSVU0V2VrZ0dBYVZmWk15VmhZVG1ET3V2VHhXQWx6T3oxYzVmZnVsVEwyeVVxUFB3QzV0MUpFVGtRTzdpem4wZWdZZmVlVTNzMmNUcGZobXR2NWxCaWtWWGZCZ1lfNjlXVmJHZFVFbWNBSkJxdldsM2xxOENjSjQ3WllOU044MnJOdlk?oc=5",
-   "also": [],
-   "also_links": [],
-   "sources_count": 1,
-   "confirmed": false
-  },
-  {
    "hash": "d517f3060b95eb754e244cbb25812da3",
    "published": "2026-12-14T03:36+05:00",
    "time_tashkent": "03:36",
@@ -9896,6 +10283,23 @@
    "also_links": [],
    "sources_count": 1,
    "confirmed": true
+  },
+  {
+   "hash": "31bef1cefad1fe8816053d97ea0e2cde",
+   "published": "2026-12-14T03:36+05:00",
+   "time_tashkent": "03:36",
+   "region": "МИР",
+   "type": "pay",
+   "source": "The Washington Post",
+   "feed": "GNews/Платные: Bloomberg/WaPo/Economist",
+   "paywall": true,
+   "title": "Economic inequality will lead to socialism, Vance tells business leaders",
+   "summary": "Economic inequality will lead to socialism, Vance tells business leaders&nbsp;&nbsp;The Washington Post",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZU13eHJtRm9iUTk5TjVXbFF2TjQtSUZUd3RSYXlFSVU0V2VrZ0dBYVZmWk15VmhZVG1ET3V2VHhXQWx6T3oxYzVmZnVsVEwyeVVxUFB3QzV0MUpFVGtRTzdpem4wZWdZZmVlVTNzMmNUcGZobXR2NWxCaWtWWGZCZ1lfNjlXVmJHZFVFbWNBSkJxdldsM2xxOENjSjQ3WllOU044MnJOdlk?oc=5",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": false
   },
   {
    "hash": "b5df1af5c76ca902fa7cc27d73b85546",
@@ -10331,23 +10735,6 @@
    "confirmed": true
   },
   {
-   "hash": "7428441afb41d74bd2424eec694925b2",
-   "published": "2026-12-14T03:17+05:00",
-   "time_tashkent": "03:17",
-   "region": "АТР",
-   "type": "smi",
-   "source": "The Age",
-   "feed": "The Age",
-   "paywall": false,
-   "title": "VRC makes ruling on controversial candidate ahead of election",
-   "summary": "VRC makes ruling on controversial candidate ahead of election&nbsp;&nbsp;The Age",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPRzY0X2IxdFBDVTRidW5RWHoxbUdKRy1rVXNrdlg4Slg4eWpBMkFiZHc0cFBsdXpJWnd3cGx2TWxyTkZXTnZmaERLd0ZhLVQ1SXpHRExpQ0NqLUFCYXFwalA3NXVMT1Q0QjRWdnMtcm00aUJOb3YzYlhBblh1V2NDa1NuZkhoMU92WXhQSzUzU1NzbUtUZDNlZ0hlTC1iT3l2MElWbUZWckVtNklpTkRHYm9LR3FDaW9Pcm9EM1Vn?oc=5",
-   "also": [],
-   "also_links": [],
-   "sources_count": 1,
-   "confirmed": false
-  },
-  {
    "hash": "4c8546afd27649e5682c33d944de443d",
    "published": "2026-12-14T03:16+05:00",
    "time_tashkent": "03:16",
@@ -10359,6 +10746,23 @@
    "title": "USD/JPY Analysis: Fed and Inflation Data Keep Pressure on the Yen",
    "summary": "USD/JPY Analysis: Fed and Inflation Data Keep Pressure on the Yen&nbsp;&nbsp;FOREX.com",
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQ1FzZ0lCeXd4RnFfeDFOMFdQVUIzY2NySm4tT2VKQV9VSjFOLWNlNGswTkJGWTBnQU1TUkV4NHEyYlpmOUtYZEhZWmkzRS1yQ0ZqV1ZZRVRMT2cxbXRoaU94MHNLckV6LUFjMGswTkEtV0Y2TW9NZ1gxa1ZtX2pUSjJPTXBJR0VNTi1kcGNSS0NDd09ibGpYVlhvcG4yTTR4bEhZZUswVzM3QTNnMThfcA?oc=5",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": false
+  },
+  {
+   "hash": "be2b1000699d270b3051d19008f3710f",
+   "published": "2026-12-14T03:15+05:00",
+   "time_tashkent": "03:15",
+   "region": "РЫН",
+   "type": "smi",
+   "source": "GNews/CentralBanks",
+   "feed": "GNews/CentralBanks",
+   "paywall": false,
+   "title": "US markets focus on PPI data, Micron and Oracle earnings amid rate hike expectations - clb.org.hk",
+   "summary": "US markets focus on PPI data, Micron and Oracle earnings amid rate hike expectations&nbsp;&nbsp;clb.org.hk",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZ2pRYmdYcFd4UDdXUkpMWDRHQzRvbzV4a3ZhYWtaVEc0MTNULW1yemN4VW5aTGxBTzVWbndBMnFHbzFmb3lpaDdiVGczZmNwZTRyMGNIM19POVNLV2xiOVR4Y2pFeU5IdnZ1WkdVWmltOUprYTN4MUxieWhtdHMzSlIySEJhYjBIb3gwZ2pxTmNvWlp2OFBJRjlrd3B3Ym8?oc=5",
    "also": [],
    "also_links": [],
    "sources_count": 1,
@@ -10401,23 +10805,6 @@
    ],
    "sources_count": 2,
    "confirmed": true
-  },
-  {
-   "hash": "be2b1000699d270b3051d19008f3710f",
-   "published": "2026-12-14T03:15+05:00",
-   "time_tashkent": "03:15",
-   "region": "РЫН",
-   "type": "smi",
-   "source": "GNews/CentralBanks",
-   "feed": "GNews/CentralBanks",
-   "paywall": false,
-   "title": "US markets focus on PPI data, Micron and Oracle earnings amid rate hike expectations - clb.org.hk",
-   "summary": "US markets focus on PPI data, Micron and Oracle earnings amid rate hike expectations&nbsp;&nbsp;clb.org.hk",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZ2pRYmdYcFd4UDdXUkpMWDRHQzRvbzV4a3ZhYWtaVEc0MTNULW1yemN4VW5aTGxBTzVWbndBMnFHbzFmb3lpaDdiVGczZmNwZTRyMGNIM19POVNLV2xiOVR4Y2pFeU5IdnZ1WkdVWmltOUprYTN4MUxieWhtdHMzSlIySEJhYjBIb3gwZ2pxTmNvWlp2OFBJRjlrd3B3Ym8?oc=5",
-   "also": [],
-   "also_links": [],
-   "sources_count": 1,
-   "confirmed": false
   },
   {
    "hash": "774b04dde12ce25560d947233a60bc8b",
@@ -10522,23 +10909,6 @@
    "confirmed": false
   },
   {
-   "hash": "3902becabf56ac391f9ec27a52efb001",
-   "published": "2026-12-14T03:11+05:00",
-   "time_tashkent": "03:11",
-   "region": "АТР",
-   "type": "gos",
-   "source": "China Daily",
-   "feed": "GNews/Китай: власть и госСМИ",
-   "paywall": false,
-   "title": "Shanghai breakfast pancake stacks up for foreign tourists",
-   "summary": "Shanghai breakfast pancake stacks up for foreign tourists&nbsp;&nbsp;China Daily",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9PU1dSbkc3WThWTUp6cVBUVTlLNXhpT09FQ1hQNUdFaktBdTJKVERuM3FPc0hnZ01SLTgyZ0xNZzh3YkFkSU1iRE95RFdwNHdWZjVfVlZ5endPN2RTaGZZV1BOSzZIb2ZYanB5RVdHMHo1aGhxek96VTFLZDk?oc=5",
-   "also": [],
-   "also_links": [],
-   "sources_count": 1,
-   "confirmed": false
-  },
-  {
    "hash": "6b1061ea820abf0b050c3341c2094ca5",
    "published": "2026-12-14T03:10+05:00",
    "time_tashkent": "03:10",
@@ -10550,23 +10920,6 @@
    "title": "Catching the Scent",
    "summary": "Catching the Scent&nbsp;&nbsp;The Times of Israel",
    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5BNmg0YkVsbkdMYkQ1Wm51TUlpS2w1Y2U5bXNwd09LU3A2YVV2SUlpVXEzMlBGVWpsU1A5R19XVklRNG9OR0l3ZGtYalhKMHdZdFdnbTRGVWVhSXJ0MUl0SQ?oc=5",
-   "also": [],
-   "also_links": [],
-   "sources_count": 1,
-   "confirmed": false
-  },
-  {
-   "hash": "5cc5ce31552e2bf23e8817d2a7e9fd10",
-   "published": "2026-12-14T03:10+05:00",
-   "time_tashkent": "03:10",
-   "region": "АТР",
-   "type": "smi",
-   "source": "The Straits Times",
-   "feed": "GNews/ЮВА, Австралия, Океания",
-   "paywall": false,
-   "title": "Winds of change (Part 2): Indonesia’s forests face climate paradox",
-   "summary": "Winds of change (Part 2): Indonesia’s forests face climate paradox&nbsp;&nbsp;The Straits Times",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1RNFFuNlkzOXZUQTlCTTFwaE5ZbHBzX2xtUWhYMkR3S2t0RjF4LTdkN0N5emtjVXZ1M2dLd1FJT3ZmaVR4MmFqVDVBWkw5M2NZbDlPTXNxY0Q1ZTIzQ0E?oc=5",
    "also": [],
    "also_links": [],
    "sources_count": 1,
@@ -10607,23 +10960,6 @@
    "confirmed": false
   },
   {
-   "hash": "57ffa98a18d998adec5ca1d011f98a1e",
-   "published": "2026-12-14T03:09+05:00",
-   "time_tashkent": "03:09",
-   "region": "АТР",
-   "type": "smi",
-   "source": "Yonhap",
-   "feed": "Yonhap",
-   "paywall": false,
-   "title": "(EDITORIAL from Korea Times on Dec. 14)",
-   "summary": "Country&apos;s response to crime, race and justice vital for cohesion",
-   "link": "https://en.yna.co.kr/view/AEN20261214000500315",
-   "also": [],
-   "also_links": [],
-   "sources_count": 1,
-   "confirmed": false
-  },
-  {
    "hash": "9e879d695f2dd9aad14b46fc11c95f18",
    "published": "2026-12-14T03:08+05:00",
    "time_tashkent": "03:08",
@@ -10652,23 +10988,6 @@
    "title": "When the President Shut his Eyes",
    "summary": "When the President Shut his Eyes&nbsp;&nbsp;The Times of Israel",
    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5adlFHclpFU1V6S09OSEdQSVpzS25PcGRUVzB6YjVFRlJWSjZYWWpyZ1M1NXVIdmdtWVNreHRnY09GcmZCZ3A1SzV4YmZqNDJTRWZWSkpLZmViSGJCbl9xenhFNjdESVJsZEMzd2Z3bndRX0E?oc=5",
-   "also": [],
-   "also_links": [],
-   "sources_count": 1,
-   "confirmed": false
-  },
-  {
-   "hash": "56621d3d0abe285ddd9011cd61c16ac4",
-   "published": "2026-12-14T03:08+05:00",
-   "time_tashkent": "03:08",
-   "region": "АТР",
-   "type": "smi",
-   "source": "Yonhap",
-   "feed": "Yonhap",
-   "paywall": false,
-   "title": "Top headlines in major S. Korean newspapers",
-   "summary": "SEOUL, Dec. 14 (Yonhap) -- The following are the top headlines in major South Ko...",
-   "link": "https://en.yna.co.kr/view/AEN20261214000300315",
    "also": [],
    "also_links": [],
    "sources_count": 1,
@@ -10851,17 +11170,17 @@
    "confirmed": false
   },
   {
-   "hash": "01961c46a2e5a41381413a72d725d40b",
+   "hash": "6c92bf3570ed77d4782af06379594d7b",
    "published": "2026-12-14T03:03+05:00",
    "time_tashkent": "03:03",
-   "region": "АТР",
+   "region": "РЫН",
    "type": "smi",
-   "source": "Taiwan News",
-   "feed": "GNews/Тайвань и Гонконг",
+   "source": "TheStreet",
+   "feed": "GNews/CentralBanks",
    "paywall": false,
-   "title": "Taiwan tracks 8 Chinese ships",
-   "summary": "Taiwan tracks 8 Chinese ships&nbsp;&nbsp;Taiwan News",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNSXFxS2JQX1hCWVVoZEM3WmJNdTlnOGdaLUpPMGFDa3M2azJOaEpZNmRLdzZEdHlhb2Z3OGZ5Mm8zX3RoMlYxMEtLV0J1Z2FLOUtqaFZIcXVLUzlFTzlObEtTZk5KdWNUbi01RlVhOHVPSlVKOU9GdzYzV3RZS2ZPSkJpbWcwNkRQdE5DZHg2VkVzSjQ1eklYTl9DTlJVRUo5NWRKb2xqcGNuS0V6MHBfeWN6UjRaS2VKTzktMVJfZ25xQlhPaXMzU0c1R0c?oc=5",
+   "title": "Goldman Sachs reveals its ‘up and over’ stock strategy for 2027",
+   "summary": "Goldman Sachs reveals its ‘up and over’ stock strategy for 2027&nbsp;&nbsp;TheStreet",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQREVaS3QtQzV5TDdwTV9vOVpfWDBBWTk3b0g5TXpPWmNKeXhYbVQxTm1JOXJ4bGEwaVRBWHVJbUhDcGJqTktvbkpRV3k1MUxpQzhpMEtSckdoN3dmeWpPUGMwOWZER2d1ZE41V1I4dGRKQnM4YmFXdzRqUGN1VTU4a05YQUcyLUc0WEFfTm9rX1kyQQ?oc=5",
    "also": [],
    "also_links": [],
    "sources_count": 1,
@@ -10906,23 +11225,6 @@
    ],
    "sources_count": 3,
    "confirmed": true
-  },
-  {
-   "hash": "6c92bf3570ed77d4782af06379594d7b",
-   "published": "2026-12-14T03:03+05:00",
-   "time_tashkent": "03:03",
-   "region": "РЫН",
-   "type": "smi",
-   "source": "TheStreet",
-   "feed": "GNews/CentralBanks",
-   "paywall": false,
-   "title": "Goldman Sachs reveals its ‘up and over’ stock strategy for 2027",
-   "summary": "Goldman Sachs reveals its ‘up and over’ stock strategy for 2027&nbsp;&nbsp;TheStreet",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQREVaS3QtQzV5TDdwTV9vOVpfWDBBWTk3b0g5TXpPWmNKeXhYbVQxTm1JOXJ4bGEwaVRBWHVJbUhDcGJqTktvbkpRV3k1MUxpQzhpMEtSckdoN3dmeWpPUGMwOWZER2d1ZE41V1I4dGRKQnM4YmFXdzRqUGN1VTU4a05YQUcyLUc0WEFfTm9rX1kyQQ?oc=5",
-   "also": [],
-   "also_links": [],
-   "sources_count": 1,
-   "confirmed": false
   },
   {
    "hash": "3c0358560c5b5810342ce7322cf2620c",
@@ -11116,6 +11418,23 @@
    "confirmed": false
   },
   {
+   "hash": "c6e076d735c243b4d693ee4a76e22959",
+   "published": "2026-12-14T03:00+05:00",
+   "time_tashkent": "03:00",
+   "region": "РЫН",
+   "type": "smi",
+   "source": "Australian Conveyancer",
+   "feed": "GNews/CentralBanks",
+   "paywall": false,
+   "title": "Job numbers likely to further reflect weakening economy",
+   "summary": "Job numbers likely to further reflect weakening economy&nbsp;&nbsp;Australian Conveyancer",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPM3dPX0dNVDJpQ2lDM3o2ZTIxS2E4NzJEU2t4ZHBTeDluMHRfcFFtaktqNFlyUkJ5RzlicGczYmZrdlhDWjNjNllpSG9BdnJmaGFGLXp3YW5qU3Q4SUd4cldMcWpyWTRiZTZYYzJiM25LWmpqU2V2R0JzRkFzTm9LRmNkWjFkc0lwZU9yZzR5QTVHU0hfNkRHcDZ2S0NVN2N5UWFpVnhQX0Y?oc=5",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": false
+  },
+  {
    "hash": "c9eb591896be58c6a9f0d31a82b78186",
    "published": "2026-12-14T03:00+05:00",
    "time_tashkent": "03:00",
@@ -11190,57 +11509,6 @@
    ],
    "sources_count": 2,
    "confirmed": true
-  },
-  {
-   "hash": "e1ce70742a5522d3f62afa24db33692c",
-   "published": "2026-12-14T03:00+05:00",
-   "time_tashkent": "03:00",
-   "region": "АТР",
-   "type": "smi",
-   "source": "SCMP",
-   "feed": "SCMP",
-   "paywall": false,
-   "title": "Historian Alan Macfarlane on why 2.6 million young Chinese ask him for life and AI advice",
-   "summary": "Alan Macfarlane is a British anthropologist and historian, emeritus professor at the University of Cambridge, a life fellow of King’s College and co-founder of Cam Rivers Publishing. He investigates how modern societies took shape across Britain, Nep",
-   "link": "https://www.scmp.com/news/china/article/3377876/historian-alan-macfarlane-why-26-million-young-chinese-ask-him-life-and-ai-advice",
-   "also": [],
-   "also_links": [],
-   "sources_count": 1,
-   "confirmed": false
-  },
-  {
-   "hash": "7c948c0c9f16ccfab094fa1dbd3416e6",
-   "published": "2026-12-14T03:00+05:00",
-   "time_tashkent": "03:00",
-   "region": "АТР",
-   "type": "smi",
-   "source": "CNA",
-   "feed": "CNA",
-   "paywall": false,
-   "title": "Commentary: The Ganges Water Treaty has expired – what now for India and Bangladesh?",
-   "summary": "Sharing the Ganges River waters has become more challenging but political will for an interim arrangement or a new deal seems to be running dry for now, says Amit Ranjan from the NUS Institute of South Asian Studies.",
-   "link": "https://www.channelnewsasia.com/commentary/india-bangladesh-ganges-ganga-river-water-treaty-expired-renewal-6712861",
-   "also": [],
-   "also_links": [],
-   "sources_count": 1,
-   "confirmed": false
-  },
-  {
-   "hash": "c6e076d735c243b4d693ee4a76e22959",
-   "published": "2026-12-14T03:00+05:00",
-   "time_tashkent": "03:00",
-   "region": "РЫН",
-   "type": "smi",
-   "source": "Australian Conveyancer",
-   "feed": "GNews/CentralBanks",
-   "paywall": false,
-   "title": "Job numbers likely to further reflect weakening economy",
-   "summary": "Job numbers likely to further reflect weakening economy&nbsp;&nbsp;Australian Conveyancer",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPM3dPX0dNVDJpQ2lDM3o2ZTIxS2E4NzJEU2t4ZHBTeDluMHRfcFFtaktqNFlyUkJ5RzlicGczYmZrdlhDWjNjNllpSG9BdnJmaGFGLXp3YW5qU3Q4SUd4cldMcWpyWTRiZTZYYzJiM25LWmpqU2V2R0JzRkFzTm9LRmNkWjFkc0lwZU9yZzR5QTVHU0hfNkRHcDZ2S0NVN2N5UWFpVnhQX0Y?oc=5",
-   "also": [],
-   "also_links": [],
-   "sources_count": 1,
-   "confirmed": false
   },
   {
    "hash": "081f99e1d72c695d0773e058d62b6f96",
@@ -11885,23 +12153,6 @@
    "confirmed": true
   },
   {
-   "hash": "6899e0f3abe86cd21f535965b7fed9c2",
-   "published": "2026-12-14T02:43+05:00",
-   "time_tashkent": "02:43",
-   "region": "ЕВ",
-   "type": "smi",
-   "source": "RTE.ie",
-   "feed": "GNews/СМИ Европы",
-   "paywall": false,
-   "title": "Tóibín calls on Health Minister to correct Dáil record",
-   "summary": "Tóibín calls on Health Minister to correct Dáil record&nbsp;&nbsp;RTE.ie",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8zNWlvdTdnMjlEaVZWZzQxVjNYWGlrSm5xZVNHTDlEcUxZVVJYdHhsQVJFR1I1bWE0aFh3TzZ6UVRvLTJ2Xy1VLVE1YWNFU2Y5bW9SZER4cEh5WWFWMVY3Rk4zNUpYbWxDdHhmUUVkb21YRGNoRTJYSU1IQ1FpM2s?oc=5",
-   "also": [],
-   "also_links": [],
-   "sources_count": 1,
-   "confirmed": false
-  },
-  {
    "hash": "c5f11aea0c2e58103ef8f9a91ff9746c",
    "published": "2026-12-14T02:43+05:00",
    "time_tashkent": "02:43",
@@ -11913,6 +12164,27 @@
    "title": "Trump downplays Cuba invasion reports",
    "summary": "Trump downplays Cuba invasion reports&nbsp;&nbsp;The Telegraph",
    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSk5IM0ZJcGlodml1bWdDTVBaLTlCeHZxeEVMYmtQd1NsRVFfN2ZPUTNSZkx6WklwZzZ0MUpDc0gxY2VkMmVsbU9KZDI0dzNUX0U3Q1J1SW5HcUFxVzFuVmdGZlppSzJmdU9wbWM0WTkyNFlqOXRQYkdDVG45VGIyMmxyNVdGWFhOTnY2YlFsMUtnZw?oc=5",
+   "also": [
+    "Sydney Morning Herald"
+   ],
+   "also_links": [
+    "https://www.smh.com.au/world/north-america/trump-downplays-cuba-invasion-reports-20261214-p61m9a.html?ref=rss&utm_medium=rss&utm_source=rss_world"
+   ],
+   "sources_count": 2,
+   "confirmed": true
+  },
+  {
+   "hash": "6899e0f3abe86cd21f535965b7fed9c2",
+   "published": "2026-12-14T02:43+05:00",
+   "time_tashkent": "02:43",
+   "region": "ЕВ",
+   "type": "smi",
+   "source": "RTE.ie",
+   "feed": "GNews/СМИ Европы",
+   "paywall": false,
+   "title": "Tóibín calls on Health Minister to correct Dáil record",
+   "summary": "Tóibín calls on Health Minister to correct Dáil record&nbsp;&nbsp;RTE.ie",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8zNWlvdTdnMjlEaVZWZzQxVjNYWGlrSm5xZVNHTDlEcUxZVVJYdHhsQVJFR1I1bWE0aFh3TzZ6UVRvLTJ2Xy1VLVE1YWNFU2Y5bW9SZER4cEh5WWFWMVY3Rk4zNUpYbWxDdHhmUUVkb21YRGNoRTJYSU1IQ1FpM2s?oc=5",
    "also": [],
    "also_links": [],
    "sources_count": 1,
@@ -12472,6 +12744,23 @@
    "confirmed": false
   },
   {
+   "hash": "9bc279e9af184675c7c01353a75df913",
+   "published": "2026-12-14T02:22+05:00",
+   "time_tashkent": "02:22",
+   "region": "РЫН",
+   "type": "smi",
+   "source": "Beinsure",
+   "feed": "GNews/CentralBanks",
+   "paywall": false,
+   "title": "Regional Australia Bank investigates cyberattack and potential data breach",
+   "summary": "Regional Australia Bank investigates cyberattack and potential data breach&nbsp;&nbsp;Beinsure",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOamtrLVd3LTc5SHZQV3hPVEZEVnVkQXpCNTJqQ1J6V3otT3NaMEFSRXJvYWpyQU5IUzF5eVZWWjgxUGhQUEhtRnhJUFVoeDFQbFAxaVNZRlk0bmdOQ1prN1h2WjNXV2RNcF8xaVRXOUlLRVVmUnFPUm1kNXZEOTFRXzBzTnNDeXlKcWJURg?oc=5",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": false
+  },
+  {
    "hash": "6c7a309d96ff471686903ad2dcbfac9b",
    "published": "2026-12-14T02:22+05:00",
    "time_tashkent": "02:22",
@@ -12491,23 +12780,6 @@
    ],
    "sources_count": 2,
    "confirmed": true
-  },
-  {
-   "hash": "9bc279e9af184675c7c01353a75df913",
-   "published": "2026-12-14T02:22+05:00",
-   "time_tashkent": "02:22",
-   "region": "РЫН",
-   "type": "smi",
-   "source": "Beinsure",
-   "feed": "GNews/CentralBanks",
-   "paywall": false,
-   "title": "Regional Australia Bank investigates cyberattack and potential data breach",
-   "summary": "Regional Australia Bank investigates cyberattack and potential data breach&nbsp;&nbsp;Beinsure",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOamtrLVd3LTc5SHZQV3hPVEZEVnVkQXpCNTJqQ1J6V3otT3NaMEFSRXJvYWpyQU5IUzF5eVZWWjgxUGhQUEhtRnhJUFVoeDFQbFAxaVNZRlk0bmdOQ1prN1h2WjNXV2RNcF8xaVRXOUlLRVVmUnFPUm1kNXZEOTFRXzBzTnNDeXlKcWJURg?oc=5",
-   "also": [],
-   "also_links": [],
-   "sources_count": 1,
-   "confirmed": false
   },
   {
    "hash": "249b37011bc443311eeeb534f922108d",
@@ -12730,23 +13002,6 @@
    "confirmed": false
   },
   {
-   "hash": "908ab78c22800f80206a1e11ecba294f",
-   "published": "2026-12-14T02:12+05:00",
-   "time_tashkent": "02:12",
-   "region": "МИР",
-   "type": "smi",
-   "source": "Reuters",
-   "feed": "Reuters",
-   "paywall": false,
-   "title": "Jordan Staal nets 200th goal with Hurricanes in win over Bruins",
-   "summary": "Jordan Staal nets 200th goal with Hurricanes in win over Bruins&nbsp;&nbsp;Reuters",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOM2g4NWNOVUV2SGhnOWVLQl9qYWIzOTVLa1JaaUJISVA3Rkx6dEdVRll4XzFlQVNXak53d2hMZW5zdE9ISVhBcTduU2pkUTMta1diWnlkSVRHMnl4S1ZkSGpTZV9XTEtTWWQ5M0RQV2d5OVVCNG9zeFJFQ2k1d29PUVpOTVg2aTFkNWhwSS1fWmRNTUlpdm9nbjg2aUVuM3R2ZXgxZ1N1Z245c2c3cXFYNHNR?oc=5",
-   "also": [],
-   "also_links": [],
-   "sources_count": 1,
-   "confirmed": false
-  },
-  {
    "hash": "1158bd0cbf75242fc2ce5d94de936b46",
    "published": "2026-12-14T02:12+05:00",
    "time_tashkent": "02:12",
@@ -12758,6 +13013,23 @@
    "title": "While many are saying homes aren't affordable, Indiana homes sold for about 30% less than the national median in November.",
    "summary": "While many are saying homes aren't affordable, Indiana homes sold for about 30% less than the national median in November.&nbsp;&nbsp;Hoosier Enquirer",
    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOdmJDM1QxRE11SU1BOXRJOXk3dUtGVHplRTRKMzRJMjhvOWg1ajJ3NzQ2TWxTaGp2OFo4VkhOWU9pY0FPbnJxMzJodUxWNnYwRVhkNkd0ZVhrVHl4Y1h5d3ZGY0hsSVpVdDkzaFhxQUZHUldnMUNGMzV1clRpNUtHTS1wcmpTVW1ZQUIwRWRvN0lFclV5SDN2QVRVSkU?oc=5",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": false
+  },
+  {
+   "hash": "908ab78c22800f80206a1e11ecba294f",
+   "published": "2026-12-14T02:12+05:00",
+   "time_tashkent": "02:12",
+   "region": "МИР",
+   "type": "smi",
+   "source": "Reuters",
+   "feed": "Reuters",
+   "paywall": false,
+   "title": "Jordan Staal nets 200th goal with Hurricanes in win over Bruins",
+   "summary": "Jordan Staal nets 200th goal with Hurricanes in win over Bruins&nbsp;&nbsp;Reuters",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOM2g4NWNOVUV2SGhnOWVLQl9qYWIzOTVLa1JaaUJISVA3Rkx6dEdVRll4XzFlQVNXak53d2hMZW5zdE9ISVhBcTduU2pkUTMta1diWnlkSVRHMnl4S1ZkSGpTZV9XTEtTWWQ5M0RQV2d5OVVCNG9zeFJFQ2k1d29PUVpOTVg2aTFkNWhwSS1fWmRNTUlpdm9nbjg2aUVuM3R2ZXgxZ1N1Z245c2c3cXFYNHNR?oc=5",
    "also": [],
    "also_links": [],
    "sources_count": 1,
@@ -12876,23 +13148,6 @@
    "confirmed": false
   },
   {
-   "hash": "69f48cf16265bf9e2243a4a5839c547b",
-   "published": "2026-12-14T02:06+05:00",
-   "time_tashkent": "02:06",
-   "region": "США",
-   "type": "ofic",
-   "source": "NewsBreak: Local News & Alerts",
-   "feed": "GNews/TruthSocial",
-   "paywall": false,
-   "title": "The Twisted Truth about Trump and His Favorite CEO: Author",
-   "summary": "The Twisted Truth about Trump and His Favorite CEO: Author&nbsp;&nbsp;NewsBreak: Local News & Alerts",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMDc4eXFXaGZ5eFVTZC1mQlRpQ2czWEsxRFpGZ1pHVEhfV2VESGhjMElIQzJoWTdoQ0V1N1U3ZmZuWnRTZnliX1NmNzMwNVNWcmxsX1lqcmlZNVVWZFdraGJNTmtxN1FQd2xzVC1WNThQS0puNkNXVU5rZlk5UzJ2ZlM4WUt6Nk1UaC1LZTVhcThIR3VGTm9jc3pCN01oWm9FWFpxSHVGb0xyd253bHFwY2RQSmJXRmtVeEE?oc=5",
-   "also": [],
-   "also_links": [],
-   "sources_count": 1,
-   "confirmed": true
-  },
-  {
    "hash": "2836e565cb4670c57ccde9ced148728c",
    "published": "2026-12-14T02:06+05:00",
    "time_tashkent": "02:06",
@@ -12911,6 +13166,23 @@
     "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZkp2S2lHdGx5MGRMNFdFa3cwZnQzUDNRYW0zcWd0YTZOWmJiN19nNzZNWnZxNHNuUzBiUDlteWJjM3RrTWFjNGdScVdtYWxtQXRIcTgwa2RpSzhfZkJJbnRpcUVPcnR4WTlrd2J1N3NudlJYSlgtVUJCNXh4VWpEUUwxMDduamxIYV9EV2hDUXFRdEE3bERRSTF1QndjWDRKRmtMX0FMMDJwSU5wWjA4?oc=5"
    ],
    "sources_count": 2,
+   "confirmed": true
+  },
+  {
+   "hash": "69f48cf16265bf9e2243a4a5839c547b",
+   "published": "2026-12-14T02:06+05:00",
+   "time_tashkent": "02:06",
+   "region": "США",
+   "type": "ofic",
+   "source": "NewsBreak: Local News & Alerts",
+   "feed": "GNews/TruthSocial",
+   "paywall": false,
+   "title": "The Twisted Truth about Trump and His Favorite CEO: Author",
+   "summary": "The Twisted Truth about Trump and His Favorite CEO: Author&nbsp;&nbsp;NewsBreak: Local News & Alerts",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMDc4eXFXaGZ5eFVTZC1mQlRpQ2czWEsxRFpGZ1pHVEhfV2VESGhjMElIQzJoWTdoQ0V1N1U3ZmZuWnRTZnliX1NmNzMwNVNWcmxsX1lqcmlZNVVWZFdraGJNTmtxN1FQd2xzVC1WNThQS0puNkNXVU5rZlk5UzJ2ZlM4WUt6Nk1UaC1LZTVhcThIR3VGTm9jc3pCN01oWm9FWFpxSHVGb0xyd253bHFwY2RQSmJXRmtVeEE?oc=5",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
    "confirmed": true
   },
   {
@@ -13282,16 +13554,18 @@
     "GNews/Тайвань и Гонконг",
     "The Japan Times",
     "Haaretz",
-    "The Times of Israel"
+    "The Times of Israel",
+    "AFP.com"
    ],
    "also_links": [
     "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSlplMnFMSEY2b3dGOXBVYUsxOFk0VDMtWW9UWk5GNlVaQXd5WGlVVzZaQXNOVExUU3ZUVjBXVWpmZVNGVmh0cjExTFhDbUNYODZhaENUdVFTNEgwVWdGSkczM2VkVkVjZWdqUDZSbmpaRUlHb194UHc5aG5CVjl2ZlBBRVNLdFB3ZEQyUFRoVHJWZmFXOGJrRnFiWkNHdGxkTlFMbUFxM0Y5eFpFMkE?oc=5",
     "https://news.google.com/rss/articles/CBMihwFBVV95cUxOOV9oLTdCTjZtT2M0ZXlPTFM0bnhyY25CRnNKNjhua1BiY0xpcWZEaE5jTjdBN0c2RHIwUmx0T0hlTmhjWHQtZ2NyN2QtSjFieVRWdDZPanhFbGNHRzVUQkdKbHA5bFFmOGZ0UzBJV0VBR044aXFuTmQyY0tIcDRPalk1R0VzR00?oc=5",
     "https://news.google.com/rss/articles/CBMingFBVV95cUxQNm5SLXlNbUgwOXFVcDNGdFJDNUtPT2w2MmY0RENtRlI4N0ZIejVNYVMzb1ZpMjUxNzl2M29nSldOSU02SmhGdHA4Z2QtSGVDQlk1ajdqY05DaDhPNDQzNG1QMlRzV2VUalNhbG1uVjNjUU5sQmVSM1pTQzZXMXBOOE94RGdsNmRGUi1qZXZQOXhxZHN2VHR5eWVPcmVadw?oc=5",
     "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQdjlvcXJhTHZmeVFxSE1laXJsQVhCNHNGUm5jZmQ4MzI0S3BfUnpKX2t5SzJ1YnZ4VHN6dEI0d1RUcWc3aGE4aERFN0tjeENXZHFKbWVnamZuWkRuTVVHTXFSSW5jaDBmQ21SQndxNGRxT1lxRDU3SXFWLU9JR3A5LW1xN2o0V3FTc1lDdlN2THhOY2k0Z2VMeFowOHdRTnF5MGhEQzNGU09xc0hpNE5yX1pDdmR1SVpCWkF2TWNIWHVLMDFmOFJ6NFpDdFlkdkVZRkRzRmZpTUJvQjFyekgyMnl2Vlk2NEJxSHdWUHNpa2ZXbWZtZ2c?oc=5",
-    "https://news.google.com/rss/articles/CBMiuAFBVV95cUxORDhtVEs1a3V1RWxLUDBtcjEtT3lOUFZmeUxDNUptZFZ6eVRqYTg5SlVnUWNhdkprRGpMRVRtS1FGd0pYc21vVE05VDhzYnlVM2V3VERlNWtNbnd1ZWxSRDYwNTFrNGRNMk5tNUJFbFVWaDR2UzJTOUdEUkRPRTFWZS15TXdiaHM5UTdJSVN3bWE4cWtCSTFhUnhWSWRYRFhFZTl0SVF3RnNpMk9xVjlNTU9TcmdtRjlM?oc=5"
+    "https://news.google.com/rss/articles/CBMiuAFBVV95cUxORDhtVEs1a3V1RWxLUDBtcjEtT3lOUFZmeUxDNUptZFZ6eVRqYTg5SlVnUWNhdkprRGpMRVRtS1FGd0pYc21vVE05VDhzYnlVM2V3VERlNWtNbnd1ZWxSRDYwNTFrNGRNMk5tNUJFbFVWaDR2UzJTOUdEUkRPRTFWZS15TXdiaHM5UTdJSVN3bWE4cWtCSTFhUnhWSWRYRFhFZTl0SVF3RnNpMk9xVjlNTU9TcmdtRjlM?oc=5",
+    "https://news.google.com/rss/articles/CBMikAFBVV95cUxOalJFaVJtVEd3dDJGUE50ZTJTQWkxaHhFa21WV0FIMkxKNUg1YzlYTnJMczFvSHNYek0zZmNZdmxaS1I3bjlzRTVNa19OMXFtd2tHNTI4OTkzRGE4bXpCNERoVFE4QkpCMnI1WmRmWWZLWXQwU1g0WHpVTkR4RjY5SEtqOEhmSWRDbnlqUkRPMzk?oc=5"
    ],
-   "sources_count": 6,
+   "sources_count": 7,
    "confirmed": true
   },
   {
@@ -13452,23 +13726,6 @@
    "confirmed": true
   },
   {
-   "hash": "544c726bcfcbf43223d8b5ecc6a584cd",
-   "published": "2026-12-14T01:48+05:00",
-   "time_tashkent": "01:48",
-   "region": "МИР",
-   "type": "anal",
-   "source": "GNews/Аналитика и OSINT",
-   "feed": "GNews/Аналитика и OSINT",
-   "paywall": false,
-   "title": "Iran Update, December 13, 2026 - Institute for the Study of War",
-   "summary": "Iran Update, December 13, 2026&nbsp;&nbsp;Institute for the Study of War",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOX1FiLWtCTmttZVNOdUtnRXpDZmw2Y1FjZUNfckZnRkdZd2trbzZ2Ykw2LWU2QXhVdF9FdTNpVGdrZnJVdU9UcEJOTFFsb3VXUXYtc3RmeWlublpIc0t3TzY4UjlYTmlldFA2cTNBbnBldlFoRGZlNWY4VHlldC01VXczY3dGdw?oc=5",
-   "also": [],
-   "also_links": [],
-   "sources_count": 1,
-   "confirmed": false
-  },
-  {
    "hash": "d2d7587088959b9aa8eecd1a2e402306",
    "published": "2026-12-14T01:48+05:00",
    "time_tashkent": "01:48",
@@ -13484,6 +13741,23 @@
    "also_links": [],
    "sources_count": 1,
    "confirmed": true
+  },
+  {
+   "hash": "544c726bcfcbf43223d8b5ecc6a584cd",
+   "published": "2026-12-14T01:48+05:00",
+   "time_tashkent": "01:48",
+   "region": "МИР",
+   "type": "anal",
+   "source": "GNews/Аналитика и OSINT",
+   "feed": "GNews/Аналитика и OSINT",
+   "paywall": false,
+   "title": "Iran Update, December 13, 2026 - Institute for the Study of War",
+   "summary": "Iran Update, December 13, 2026&nbsp;&nbsp;Institute for the Study of War",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOX1FiLWtCTmttZVNOdUtnRXpDZmw2Y1FjZUNfckZnRkdZd2trbzZ2Ykw2LWU2QXhVdF9FdTNpVGdrZnJVdU9UcEJOTFFsb3VXUXYtc3RmeWlublpIc0t3TzY4UjlYTmlldFA2cTNBbnBldlFoRGZlNWY4VHlldC01VXczY3dGdw?oc=5",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": false
   },
   {
    "hash": "41b10f90e39c51f47b642ad7484c04a1",
@@ -13927,23 +14201,6 @@
    "confirmed": false
   },
   {
-   "hash": "f874b2342538af84efafe53620d59523",
-   "published": "2026-12-14T01:36+05:00",
-   "time_tashkent": "01:36",
-   "region": "МИР",
-   "type": "smi",
-   "source": "AP News",
-   "feed": "AP",
-   "paywall": false,
-   "title": "Australia marks first Hanukkah attack anniversary as fear and trauma linger for Jews",
-   "summary": "Australia marks first Hanukkah attack anniversary as fear and trauma linger for Jews&nbsp;&nbsp;AP News",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOX042NzQ1azdKRFp2MjhGcXc3Y2o3YTlVUHN5Yk9nd1NqTERsd1pCY1c4RTJSVUg4dkJwYnpISW1mZHhra0hFRHd3RWd2TXM2NFZHRGg4SVdhWjU1SE5JOWEyVXBITk5SNkM2LUUyc2tCRk83NGtubFdldUJyREFEbjRnODQ0WVlLOFRtRlRyQmNKMmZKZzJBVTRrSEw5dy1YNGpyRWFYbUdxWUwwS29NWDY2QQ?oc=5",
-   "also": [],
-   "also_links": [],
-   "sources_count": 1,
-   "confirmed": false
-  },
-  {
    "hash": "52741d14471a2b1ddcccfeda75d91aea",
    "published": "2026-12-14T01:36+05:00",
    "time_tashkent": "01:36",
@@ -13975,6 +14232,23 @@
    "confirmed": true
   },
   {
+   "hash": "f874b2342538af84efafe53620d59523",
+   "published": "2026-12-14T01:36+05:00",
+   "time_tashkent": "01:36",
+   "region": "МИР",
+   "type": "smi",
+   "source": "AP News",
+   "feed": "AP",
+   "paywall": false,
+   "title": "Australia marks first Hanukkah attack anniversary as fear and trauma linger for Jews",
+   "summary": "Australia marks first Hanukkah attack anniversary as fear and trauma linger for Jews&nbsp;&nbsp;AP News",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOX042NzQ1azdKRFp2MjhGcXc3Y2o3YTlVUHN5Yk9nd1NqTERsd1pCY1c4RTJSVUg4dkJwYnpISW1mZHhra0hFRHd3RWd2TXM2NFZHRGg4SVdhWjU1SE5JOWEyVXBITk5SNkM2LUUyc2tCRk83NGtubFdldUJyREFEbjRnODQ0WVlLOFRtRlRyQmNKMmZKZzJBVTRrSEw5dy1YNGpyRWFYbUdxWUwwS29NWDY2QQ?oc=5",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": false
+  },
+  {
    "hash": "ac88e40773aceb10ebc615faf5bc58b7",
    "published": "2026-12-14T01:36+05:00",
    "time_tashkent": "01:36",
@@ -13986,6 +14260,23 @@
    "title": "2027 will be an important year of PN restructuring - Borg",
    "summary": "2027 will be an important year of PN restructuring - Borg&nbsp;&nbsp;Times of Malta",
    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQVWRzMmxnSmVIWTJuMVlDbzhjTnFmc1JjSlRoN2swc2FCNHFRSTFPWWJxanpCb2dFVTRCRWtVWDN6bmdQd1hRMFlzYS0wSFBRd2FaVnlnMjE3NDl0WVk5WW10bkVmOUloTVVtMlY1cl9sbGF6MWE1emN3NU5Ja2Zock9DYm5tOWloeEE?oc=5",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": false
+  },
+  {
+   "hash": "76cc02f0e7697d655b23b562bf67d921",
+   "published": "2026-12-14T01:35+05:00",
+   "time_tashkent": "01:35",
+   "region": "РЫН",
+   "type": "smi",
+   "source": "Retail Customer Experience",
+   "feed": "GNews/CentralBanks",
+   "paywall": false,
+   "title": "Analysis: Fed signals tougher 2027 for borrowers, deals",
+   "summary": "Analysis: Fed signals tougher 2027 for borrowers, deals&nbsp;&nbsp;Retail Customer Experience",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVkVZQ3huc0xBcEJVVlE2dkdrdlhTVlNUR1JqRjR4cFNGZzRLVEVVQkx6ZXE0dHNCUzk1LUhVc2dGbE15WHZ6MHF4NWowLUhGQkdqdm40dFNpcU12UG8xMnltT2pab0FSbjJCVHpNV1ZEcjVwMnpOeEM2aUlaV1V5ODNkMUdVa0hhSG0yT0tEemMza0RCc0lTRTdPbmk2aUJydml1TFM2NA?oc=5",
    "also": [],
    "also_links": [],
    "sources_count": 1,
@@ -14007,23 +14298,6 @@
    "also_links": [],
    "sources_count": 1,
    "confirmed": true
-  },
-  {
-   "hash": "76cc02f0e7697d655b23b562bf67d921",
-   "published": "2026-12-14T01:35+05:00",
-   "time_tashkent": "01:35",
-   "region": "РЫН",
-   "type": "smi",
-   "source": "Retail Customer Experience",
-   "feed": "GNews/CentralBanks",
-   "paywall": false,
-   "title": "Analysis: Fed signals tougher 2027 for borrowers, deals",
-   "summary": "Analysis: Fed signals tougher 2027 for borrowers, deals&nbsp;&nbsp;Retail Customer Experience",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVkVZQ3huc0xBcEJVVlE2dkdrdlhTVlNUR1JqRjR4cFNGZzRLVEVVQkx6ZXE0dHNCUzk1LUhVc2dGbE15WHZ6MHF4NWowLUhGQkdqdm40dFNpcU12UG8xMnltT2pab0FSbjJCVHpNV1ZEcjVwMnpOeEM2aUlaV1V5ODNkMUdVa0hhSG0yT0tEemMza0RCc0lTRTdPbmk2aUJydml1TFM2NA?oc=5",
-   "also": [],
-   "also_links": [],
-   "sources_count": 1,
-   "confirmed": false
   },
   {
    "hash": "e75b2915f9cd4c4c3bd3677129521f3e",
@@ -14832,27 +15106,6 @@
    "confirmed": false
   },
   {
-   "hash": "c3b5a8d245fa7ecd85100661fc03f2ba",
-   "published": "2026-12-14T01:07+05:00",
-   "time_tashkent": "01:07",
-   "region": "США",
-   "type": "pay",
-   "source": "NYT World",
-   "feed": "NYT World",
-   "paywall": true,
-   "title": "Serbia’s Arms Industry Sold to Ukraine for Years, Audit Shows",
-   "summary": "Serbia has long been allied with Russia, but its arms makers still sold to the Ukrainian military through intermediaries, the audit showed.",
-   "link": "https://www.nytimes.com/2026/12/12/world/europe/serbia-arms-industry-ukraine-russia.html",
-   "also": [
-    "The New York Times"
-   ],
-   "also_links": [
-    "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSFJ4bnlmV2hxeV80Y2o2OXhPbVlvdVV2WTNQcU1raVh6LTFJT0dmaDRBTnJpX0JSOTV6LVdUVVV3YUJQb0xSbWU4b0ZBdFZhUElyN2hwdDVxbXQ5SklaNTAtcjAwTGlLTS1fTTZuVHNxYXE0NE94OWw1MFp1M1NXTWZlUFpPQXdaay04Tk00NVZ6QQ?oc=5"
-   ],
-   "sources_count": 2,
-   "confirmed": true
-  },
-  {
    "hash": "965cd7fa54ebd11eb6629a3d61c78d49",
    "published": "2026-12-14T01:07+05:00",
    "time_tashkent": "01:07",
@@ -14869,6 +15122,27 @@
    ],
    "also_links": [
     "https://news.google.com/rss/articles/CBMi6gJBVV95cUxObWp2QUZEd1FFY18wTFJqWHJpdjRjMElXZXhKUGNSZ3h4ZnVELWVwUjFKSGJySXY1U2NNa2tBRGE3alFCR0s5Q0Z6TkZScW9IaGlVMl9abElvaUFqbmhqRng4MS00ZDJjZV9ZT3dBazIxamJyUlRtNnZfWDJkVWxHSVBtekRpMC1JbWNPYUd4V1hKZEU2ZGkxSFFMZ1pvVlp3ckhtb1Fkem5KTzB2MjV1WjBGdktDTHh1SEdlbU0wMUw1LUZ5SlFBNlBnSnZzd1lLeTVTWUczS0ZUTkdMbWtESHhORGJZcV9lUTRTYURMbXNCaURtVDMzWFp0YTd5UUYxQWFUVnN3b0ozM3lrLTFDSWktV09kQ05wWHNURV9sYzVTZXFFZFVBRWtrV0NuNWZ3LTFWRTdXV0c1TUdUV1BkYTd2VHNPTGR0WjBRVmtRcU82YzZHcWFMTVptWWl3WEN0dzk2Z2U3ZFAwdw?oc=5"
+   ],
+   "sources_count": 2,
+   "confirmed": true
+  },
+  {
+   "hash": "c3b5a8d245fa7ecd85100661fc03f2ba",
+   "published": "2026-12-14T01:07+05:00",
+   "time_tashkent": "01:07",
+   "region": "США",
+   "type": "pay",
+   "source": "NYT World",
+   "feed": "NYT World",
+   "paywall": true,
+   "title": "Serbia’s Arms Industry Sold to Ukraine for Years, Audit Shows",
+   "summary": "Serbia has long been allied with Russia, but its arms makers still sold to the Ukrainian military through intermediaries, the audit showed.",
+   "link": "https://www.nytimes.com/2026/12/12/world/europe/serbia-arms-industry-ukraine-russia.html",
+   "also": [
+    "The New York Times"
+   ],
+   "also_links": [
+    "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSFJ4bnlmV2hxeV80Y2o2OXhPbVlvdVV2WTNQcU1raVh6LTFJT0dmaDRBTnJpX0JSOTV6LVdUVVV3YUJQb0xSbWU4b0ZBdFZhUElyN2hwdDVxbXQ5SklaNTAtcjAwTGlLTS1fTTZuVHNxYXE0NE94OWw1MFp1M1NXTWZlUFpPQXdaay04Tk00NVZ6QQ?oc=5"
    ],
    "sources_count": 2,
    "confirmed": true
@@ -15104,23 +15378,6 @@
    "confirmed": true
   },
   {
-   "hash": "6c0970d6bccfceef7c3636216351ae85",
-   "published": "2026-12-14T01:01+05:00",
-   "time_tashkent": "01:01",
-   "region": "МИР",
-   "type": "pay",
-   "source": "The Washington Post",
-   "feed": "GNews/Платные: Bloomberg/WaPo/Economist",
-   "paywall": true,
-   "title": "Netanyahu, now ex-prime minister, rallies supporters against Israel’s new leader",
-   "summary": "Netanyahu, now ex-prime minister, rallies supporters against Israel’s new leader&nbsp;&nbsp;The Washington Post",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNRmRzMEtfMVpCNVZEbVh4MnVaaXIzWkQza2NPZ2lNSWlzRl9TSXo1UTVzbklQQldQV01UZ2JKdW1seS1POXk4U3laY1U4Uk1iUkdwSl84bU4zVHFLdU5UTkFWTkpHTHU0V3dHdnBRaC1zdHRma1AtaEgzMmtyYW55QmViZ3padmRZT1h3ak5Nd1ZieldGemVsbjVwUHV1QVRNcGhSR2VQTlNwSlFHeWRuZjV0cnZpWk5CeEpQOUp3bmlzY2xu?oc=5",
-   "also": [],
-   "also_links": [],
-   "sources_count": 1,
-   "confirmed": false
-  },
-  {
    "hash": "9c3af95e0659be103ca27e3973326a79",
    "published": "2026-12-14T01:01+05:00",
    "time_tashkent": "01:01",
@@ -15132,6 +15389,23 @@
    "title": "Trump Wanted a G20 Spectacle, But Hope for Big Deals Fading",
    "summary": "The long-planned Group of 20 summit in Florida is struggling to meet President Donald Trump’s lofty ambitions for a historic gathering that showcases his real estate empire and outshines China’s Asia-Pacific economic forum last month. Josh Wingrove r",
    "link": "https://www.bloomberg.com/news/videos/2026-12-13/trump-wanted-a-g20-spectacle-but-hope-for-big-deals-fading",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": false
+  },
+  {
+   "hash": "6c0970d6bccfceef7c3636216351ae85",
+   "published": "2026-12-14T01:01+05:00",
+   "time_tashkent": "01:01",
+   "region": "МИР",
+   "type": "pay",
+   "source": "The Washington Post",
+   "feed": "GNews/Платные: Bloomberg/WaPo/Economist",
+   "paywall": true,
+   "title": "Netanyahu, now ex-prime minister, rallies supporters against Israel’s new leader",
+   "summary": "Netanyahu, now ex-prime minister, rallies supporters against Israel’s new leader&nbsp;&nbsp;The Washington Post",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNRmRzMEtfMVpCNVZEbVh4MnVaaXIzWkQza2NPZ2lNSWlzRl9TSXo1UTVzbklQQldQV01UZ2JKdW1seS1POXk4U3laY1U4Uk1iUkdwSl84bU4zVHFLdU5UTkFWTkpHTHU0V3dHdnBRaC1zdHRma1AtaEgzMmtyYW55QmViZ3padmRZT1h3ak5Nd1ZieldGemVsbjVwUHV1QVRNcGhSR2VQTlNwSlFHeWRuZjV0cnZpWk5CeEpQOUp3bmlzY2xu?oc=5",
    "also": [],
    "also_links": [],
    "sources_count": 1,
@@ -15181,6 +15455,67 @@
    ],
    "sources_count": 14,
    "confirmed": true
+  },
+  {
+   "hash": "660d8965e147fbfeda87666dad3924d0",
+   "published": "2026-12-14T01:00+05:00",
+   "time_tashkent": "01:00",
+   "region": "РЫН",
+   "type": "pay",
+   "source": "Bloomberg",
+   "feed": "Bloomberg",
+   "paywall": true,
+   "title": "Calls to ‘Sell America’ Give Way to Global Rush Into the Dollar",
+   "summary": "One year after the “Sell America” trade coursed through global markets and sparked dire warnings of the end of dollar hegemony, the greenback is soaring into a new year.",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-13/calls-to-sell-america-give-way-to-global-rush-into-the-dollar",
+   "also": [
+    "Bloomberg.com",
+    "Shepparton News"
+   ],
+   "also_links": [
+    "https://news.google.com/rss/articles/CBMisgFBVV95cUxNaG9zRVhjQ0pGZUJVd2RWRDE0YzN2em9kOXZ3MDB4WnU0MHF1RXJzZW9OWmk3ZUtQRGVUSEN1SjVrcUFFa2x0THNEOEM0RmtKRVF3dzlmOWFyUFJOaEpsbUpoTm54cW5ZdTJrVjFBS1lmTGpITm5OTVFscmNzUUtXaWhwdnc0QktiYkx6cENjcFcyN0kxZTlRUExXSXJ6UkRYWVpNdkNnay16MFM3YUlpQldn?oc=5",
+    "https://news.google.com/rss/articles/CBMimAFBVV95cUxNV3NvZm1SUVdTWTcwZ2xHTndpMmluN2M0RFJzVHhURGgzRVE1M1dCdVBPVTdLUExvczBOa2JPai1KQkE5eG1XaWJHUVJvd2E0YUh1TThkY2tzRUhPeWQ2TUtraGtvbzAycUZ2WGVvMjUzNTZwekljWkpkVGFpTkdLZXA2QzJZOFB5Q1QzVzFnN0VvcTFRdHZCRw?oc=5"
+   ],
+   "sources_count": 3,
+   "confirmed": true
+  },
+  {
+   "hash": "13081874e53ebedeb9787a174c9b9d96",
+   "published": "2026-12-14T01:00+05:00",
+   "time_tashkent": "01:00",
+   "region": "РЫН",
+   "type": "pay",
+   "source": "Bloomberg",
+   "feed": "Bloomberg",
+   "paywall": true,
+   "title": "Australia’s ‘Widow-Maker’ Trade Stings Bank Short Sellers Again",
+   "summary": "Short sellers betting on Australia’s worst housing slump in decades to batter the nation’s mortgage-reliant banks have been left largely disappointed this year, in a replay of the infamous “widow-maker” trade.",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-13/australia-s-widow-maker-trade-stings-bank-short-sellers-again",
+   "also": [
+    "Bloomberg.com"
+   ],
+   "also_links": [
+    "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSVdrWFZCMVI1OXBtdTJ1NWgxYmI4VmQzcmZZWEtCSWY2UTJkSl8xbmhET2VFeHF0akpIRlhlTUFzSVBVaTJqZTNYVV9VaGNyS2xHZmd4QzlVRTg4cUJOaGJIejlfanQ3aURsa3RHWERmRUVpZU5ZRHVmRXZyWElYM3pzaFh2dDRaWmo5dC1sWUtLN2JUaVFKS3p4UkVoYW5zNnQ5WXdXUmMtT05RaEtOSWxB?oc=5"
+   ],
+   "sources_count": 2,
+   "confirmed": true
+  },
+  {
+   "hash": "2e0389e22265641a8381e3d986472ff0",
+   "published": "2026-12-14T01:00+05:00",
+   "time_tashkent": "01:00",
+   "region": "РЫН",
+   "type": "smi",
+   "source": "OilPrice",
+   "feed": "OilPrice",
+   "paywall": false,
+   "title": "Britain’s Energy Storage Push Risks Deepening Dependence on China",
+   "summary": "The U.K. has approved financial support for several energy storage projects linked to China despite growing fears that foreign interference could pose a risk to Europe’s energy systems. In June, the country’s energy regulator, Ofgem, published a prov",
+   "link": "https://oilprice.com/Energy/Energy-General/Britains-Energy-Storage-Push-Risks-Deepening-Dependence-on-China.html",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": false
   },
   {
    "hash": "29adc6640394e7490923ad94256efeeb",
@@ -15255,67 +15590,6 @@
    "title": "Treasury Bond Market’s Revived Connection With Stocks Puts AI in Focus",
    "summary": "Treasury Bond Market’s Revived Connection With Stocks Puts AI in Focus&nbsp;&nbsp;Bloomberg.com",
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZktxUE5LZTBicHI3SHZ4WjBSQmZ3RlNBeDVMNHlPZVVyb3VvTGVXLWdTcU4zRlRpSExmLWFEOUxvWnhWSTdBVzJZNFFHWHdOOFpVS3VaTWxGOW81TnM1c015cnZFTzUxNmgtN3A1dU81c0NkRmtDWVJQMmltVE1TbGkxMXUwM0lfcEt0WnF6ZTVFRlNsLVJ5cV9iMExUd0FnN2ZCcTZrWGo5c3VIU0NkcGoyVGN1WXNnWkFja2JB?oc=5",
-   "also": [],
-   "also_links": [],
-   "sources_count": 1,
-   "confirmed": false
-  },
-  {
-   "hash": "660d8965e147fbfeda87666dad3924d0",
-   "published": "2026-12-14T01:00+05:00",
-   "time_tashkent": "01:00",
-   "region": "РЫН",
-   "type": "pay",
-   "source": "Bloomberg",
-   "feed": "Bloomberg",
-   "paywall": true,
-   "title": "Calls to ‘Sell America’ Give Way to Global Rush Into the Dollar",
-   "summary": "One year after the “Sell America” trade coursed through global markets and sparked dire warnings of the end of dollar hegemony, the greenback is soaring into a new year.",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-13/calls-to-sell-america-give-way-to-global-rush-into-the-dollar",
-   "also": [
-    "Bloomberg.com",
-    "Shepparton News"
-   ],
-   "also_links": [
-    "https://news.google.com/rss/articles/CBMisgFBVV95cUxNaG9zRVhjQ0pGZUJVd2RWRDE0YzN2em9kOXZ3MDB4WnU0MHF1RXJzZW9OWmk3ZUtQRGVUSEN1SjVrcUFFa2x0THNEOEM0RmtKRVF3dzlmOWFyUFJOaEpsbUpoTm54cW5ZdTJrVjFBS1lmTGpITm5OTVFscmNzUUtXaWhwdnc0QktiYkx6cENjcFcyN0kxZTlRUExXSXJ6UkRYWVpNdkNnay16MFM3YUlpQldn?oc=5",
-    "https://news.google.com/rss/articles/CBMimAFBVV95cUxNV3NvZm1SUVdTWTcwZ2xHTndpMmluN2M0RFJzVHhURGgzRVE1M1dCdVBPVTdLUExvczBOa2JPai1KQkE5eG1XaWJHUVJvd2E0YUh1TThkY2tzRUhPeWQ2TUtraGtvbzAycUZ2WGVvMjUzNTZwekljWkpkVGFpTkdLZXA2QzJZOFB5Q1QzVzFnN0VvcTFRdHZCRw?oc=5"
-   ],
-   "sources_count": 3,
-   "confirmed": true
-  },
-  {
-   "hash": "13081874e53ebedeb9787a174c9b9d96",
-   "published": "2026-12-14T01:00+05:00",
-   "time_tashkent": "01:00",
-   "region": "РЫН",
-   "type": "pay",
-   "source": "Bloomberg",
-   "feed": "Bloomberg",
-   "paywall": true,
-   "title": "Australia’s ‘Widow-Maker’ Trade Stings Bank Short Sellers Again",
-   "summary": "Short sellers betting on Australia’s worst housing slump in decades to batter the nation’s mortgage-reliant banks have been left largely disappointed this year, in a replay of the infamous “widow-maker” trade.",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-13/australia-s-widow-maker-trade-stings-bank-short-sellers-again",
-   "also": [
-    "Bloomberg.com"
-   ],
-   "also_links": [
-    "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSVdrWFZCMVI1OXBtdTJ1NWgxYmI4VmQzcmZZWEtCSWY2UTJkSl8xbmhET2VFeHF0akpIRlhlTUFzSVBVaTJqZTNYVV9VaGNyS2xHZmd4QzlVRTg4cUJOaGJIejlfanQ3aURsa3RHWERmRUVpZU5ZRHVmRXZyWElYM3pzaFh2dDRaWmo5dC1sWUtLN2JUaVFKS3p4UkVoYW5zNnQ5WXdXUmMtT05RaEtOSWxB?oc=5"
-   ],
-   "sources_count": 2,
-   "confirmed": true
-  },
-  {
-   "hash": "2e0389e22265641a8381e3d986472ff0",
-   "published": "2026-12-14T01:00+05:00",
-   "time_tashkent": "01:00",
-   "region": "РЫН",
-   "type": "smi",
-   "source": "OilPrice",
-   "feed": "OilPrice",
-   "paywall": false,
-   "title": "Britain’s Energy Storage Push Risks Deepening Dependence on China",
-   "summary": "The U.K. has approved financial support for several energy storage projects linked to China despite growing fears that foreign interference could pose a risk to Europe’s energy systems. In June, the country’s energy regulator, Ofgem, published a prov",
-   "link": "https://oilprice.com/Energy/Energy-General/Britains-Energy-Storage-Push-Risks-Deepening-Dependence-on-China.html",
    "also": [],
    "also_links": [],
    "sources_count": 1,
@@ -15579,15 +15853,17 @@
     "The Straits Times",
     "The Globe and Mail",
     "NBC News",
-    "CBS News"
+    "CBS News",
+    "The Korea Herald"
    ],
    "also_links": [
     "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbXF2aFQtcWRCYXl0bkJIWTRuWXRsaWhkQ0c2UUl0aWtzWE9vMVNWT3RLOGduRzBydVNINUU1X25rbnd5UFF5VFB5ajdxLWNPR1VKVktEaTBCOU1OOXJ3Tk5YbjVYOGh6QUh5elRINzJJVTFFVURXc3A4dTlaY0VmWDZvVnB2TXJXdGdfY2t3a1JRVTB3eDNyVTd1RTNDbWphU3hmMmxQZGdsM2ZNZXJKWWQwX3gzWkxHV0E?oc=5",
     "https://news.google.com/rss/articles/CBMijAFBVV95cUxOSmZlX3pNUUFwT2U3VlUyZ01Lck5nSmNjQldVUUhOUGsxSEZQaVU4N3Y2UHFPZVRwSFJVNHAxYzcyWmtQazVsdi1MVnJRU2x5X2NkckRCMTdOandDLUh6MDBCdzRfX09kQ0RDX3ZLckVEdXMtamVRY0xEc01PODRQWl9kd25DSDVXZjlkUg?oc=5",
     "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZUN4c3RtY3BZa0VsSG1VbkFud2FwQVNROTFfY1VwSy1ZQUxrWGQ4cFFORElKblhfenRSREg4TjcwUUhuY2YzZzBPY0JWLUZkZjBxRlpDSU5WTlZua0Z4NjFpeHZkSVp4MWxUWElSak54UWthbXZBMmhnOW04LWEyWWZVdkh5NGUwMFdPQVE2RjFzS3F1a3NoY1dYT3JPQUV4bS12allMMll1Y2tR?oc=5",
-    "https://news.google.com/rss/articles/CBMingFBVV95cUxOVXhGNjQ3aFRJcEFVazQtdWR4LUFYam1EMlRCazdUZ1pwWE9DSG5ZUTRPTGI1eXcxY3NzdmdBdjlXVVhGOXNqcWxwX1hqa0llQTdmcnZXN2NCR0dDV08yRWhuUFZxSE5HcFlkaTZwVnpVc01KaXBhenRPcVp2WG9NaFJrdlgzc2JGTkh3WmstTm8yM18tVGR3VUlzSl9TQQ?oc=5"
+    "https://news.google.com/rss/articles/CBMingFBVV95cUxOVXhGNjQ3aFRJcEFVazQtdWR4LUFYam1EMlRCazdUZ1pwWE9DSG5ZUTRPTGI1eXcxY3NzdmdBdjlXVVhGOXNqcWxwX1hqa0llQTdmcnZXN2NCR0dDV08yRWhuUFZxSE5HcFlkaTZwVnpVc01KaXBhenRPcVp2WG9NaFJrdlgzc2JGTkh3WmstTm8yM18tVGR3VUlzSl9TQQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBxNVlYbWE4NzFNQlF5RmJ6VXZGY1BHNTRpdllrNFZ1RnRPOTRwUHZjSHMyR2NXRWE1TlM2a2ZtajlFX3FGM3A1X2hzY1lnbmJiUi12Z0FfZw?oc=5"
    ],
-   "sources_count": 5,
+   "sources_count": 6,
    "confirmed": true
   },
   {
@@ -15625,23 +15901,6 @@
    "confirmed": false
   },
   {
-   "hash": "1f256b263c71c1188a9f8f81030ffc7e",
-   "published": "2026-12-14T00:51+05:00",
-   "time_tashkent": "00:51",
-   "region": "США",
-   "type": "smi",
-   "source": "Fortune",
-   "feed": "GNews/Home-US",
-   "paywall": false,
-   "title": "China spent as much as $5 trillion in recent years to give its companies a competitive edge",
-   "summary": "China spent as much as $5 trillion in recent years to give its companies a competitive edge&nbsp;&nbsp;FortuneChina’s Industrial Spending Is Stoking a Costly ‘Arms Race’ for Everyone&nbsp;&nbsp;WSJJensen Huang spotlight hides bigger shift in U.S.-Chi",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQczJhTEVMUllUcVk4MlpMODlzY1Z1MkVvUHRBT1BUcGx0NlJWVEFnc0ZFUWI1T2VkNXZ1cWo5SXYyZVpONk5mQXJ2ZlJoNlpXZGV3QTdIX29wMkJmVjBuTElGTVJwQnF4XzFPQXlhTklhWmdpUWlscVp3WDdFSkRWMDQ4OXlTZjNZYkNVdnBqeG4xWFZQeVBLb2dfbU5Femd6dXBDN3JsSzI3NW5fVTBKMUxlUHRiSHVa?oc=5",
-   "also": [],
-   "also_links": [],
-   "sources_count": 1,
-   "confirmed": false
-  },
-  {
    "hash": "742743415df0bd9394be025f64f6814a",
    "published": "2026-12-14T00:51+05:00",
    "time_tashkent": "00:51",
@@ -15661,6 +15920,23 @@
    ],
    "sources_count": 2,
    "confirmed": true
+  },
+  {
+   "hash": "1f256b263c71c1188a9f8f81030ffc7e",
+   "published": "2026-12-14T00:51+05:00",
+   "time_tashkent": "00:51",
+   "region": "США",
+   "type": "smi",
+   "source": "Fortune",
+   "feed": "GNews/Home-US",
+   "paywall": false,
+   "title": "China spent as much as $5 trillion in recent years to give its companies a competitive edge",
+   "summary": "China spent as much as $5 trillion in recent years to give its companies a competitive edge&nbsp;&nbsp;FortuneChina’s Industrial Spending Is Stoking a Costly ‘Arms Race’ for Everyone&nbsp;&nbsp;WSJJensen Huang spotlight hides bigger shift in U.S.-Chi",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQczJhTEVMUllUcVk4MlpMODlzY1Z1MkVvUHRBT1BUcGx0NlJWVEFnc0ZFUWI1T2VkNXZ1cWo5SXYyZVpONk5mQXJ2ZlJoNlpXZGV3QTdIX29wMkJmVjBuTElGTVJwQnF4XzFPQXlhTklhWmdpUWlscVp3WDdFSkRWMDQ4OXlTZjNZYkNVdnBqeG4xWFZQeVBLb2dfbU5Femd6dXBDN3JsSzI3NW5fVTBKMUxlUHRiSHVa?oc=5",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": false
   },
   {
    "hash": "5a56fd0bd57fbe8f11886f095e7fcc19",
@@ -16230,27 +16506,6 @@
    "confirmed": false
   },
   {
-   "hash": "ef09dccee7a8b9b17e538ed15600c887",
-   "published": "2026-12-14T00:32+05:00",
-   "time_tashkent": "00:32",
-   "region": "АТР",
-   "type": "smi",
-   "source": "ABC AU Politics",
-   "feed": "ABC AU Politics",
-   "paywall": false,
-   "title": "Belgrade explosives plant blast 'felt like an atom bomb', resident says",
-   "summary": "A Belgrade resident thought his country was under attack when a series of massive blasts levelled an explosives and munitions factory on the weekend.",
-   "link": "https://www.abc.net.au/news/2026-12-14/belgrade-prva-iskra-explosives-factory-blast-aftermath/107494664",
-   "also": [
-    "Australian Broadcasting Corporation"
-   ],
-   "also_links": [
-    "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZEdHNXloWE5JcGM5UnRlSHBreUdGVnVuTE1NNWVVaVJJYXROMjdybzZwYlQzbWtJRU5oOXFKU1NQY0VKMExIZzM2dVM3aDhiU3BhNmVkUlVsNGQ2NEtLaENOcDZEV2NKUlVwSzNNOG9LS3ZGbmNCVDRpdVByMWtFUEQ5Q3RmaHFvQWZuRGJzT2VQd2RWNjktVklSR0pYZkE2OUU4N1RR?oc=5"
-   ],
-   "sources_count": 2,
-   "confirmed": true
-  },
-  {
    "hash": "c3d5999796a2dfb8b5849b3532774359",
    "published": "2026-12-14T00:32+05:00",
    "time_tashkent": "00:32",
@@ -16267,6 +16522,27 @@
    ],
    "also_links": [
     "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNVJVazY5WlBxYUtaVE1HY0dKa1dpTXBxV0JJazhaLVliTV9Fcm1kRTZJdjAyTXNPMGhBMVBSVG5zaUxRTFVELVBhd1Z6MFpONGJWcGtRWnE3THdVZ251dU55ZGFEcW1sdUk0Y0djV0pXU0N3eGJEdUpWZlJCejZlSXNuWEFlUjc5aWFqRmxRd0hkaVFsUldyc0xxcTVmUzFCb3daNWhOMXZseUExMVVJamg2dVdSQ1h5U0RmQnNFZTdWRWJY?oc=5"
+   ],
+   "sources_count": 2,
+   "confirmed": true
+  },
+  {
+   "hash": "ef09dccee7a8b9b17e538ed15600c887",
+   "published": "2026-12-14T00:32+05:00",
+   "time_tashkent": "00:32",
+   "region": "АТР",
+   "type": "smi",
+   "source": "ABC AU Politics",
+   "feed": "ABC AU Politics",
+   "paywall": false,
+   "title": "Belgrade explosives plant blast 'felt like an atom bomb', resident says",
+   "summary": "A Belgrade resident thought his country was under attack when a series of massive blasts levelled an explosives and munitions factory on the weekend.",
+   "link": "https://www.abc.net.au/news/2026-12-14/belgrade-prva-iskra-explosives-factory-blast-aftermath/107494664",
+   "also": [
+    "Australian Broadcasting Corporation"
+   ],
+   "also_links": [
+    "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZEdHNXloWE5JcGM5UnRlSHBreUdGVnVuTE1NNWVVaVJJYXROMjdybzZwYlQzbWtJRU5oOXFKU1NQY0VKMExIZzM2dVM3aDhiU3BhNmVkUlVsNGQ2NEtLaENOcDZEV2NKUlVwSzNNOG9LS3ZGbmNCVDRpdVByMWtFUEQ5Q3RmaHFvQWZuRGJzT2VQd2RWNjktVklSR0pYZkE2OUU4N1RR?oc=5"
    ],
    "sources_count": 2,
    "confirmed": true
@@ -16486,23 +16762,6 @@
    "confirmed": false
   },
   {
-   "hash": "ed6ab7407942b7a115263dabf862d1c5",
-   "published": "2026-12-14T00:25+05:00",
-   "time_tashkent": "00:25",
-   "region": "США",
-   "type": "smi",
-   "source": "The Hill",
-   "feed": "The Hill",
-   "paywall": false,
-   "title": "Duckworth thinks US military suicide numbers are inaccurate, should be higher",
-   "summary": "Sen. Tammy Duckworth (D-Ill.) stated that she believed suicide numbers provided to her by acting Navy Secretary Hung Cao were inaccurate, and the actual figure was higher amid her efforts to curb U.S. military action against Iran.   “I don’t think th",
-   "link": "https://thehill.com/homenews/senate/6277559-duckworth-challenges-navy-suicide-data/",
-   "also": [],
-   "also_links": [],
-   "sources_count": 1,
-   "confirmed": false
-  },
-  {
    "hash": "8e88b08d0a26bc64252515875a7649a2",
    "published": "2026-12-14T00:25+05:00",
    "time_tashkent": "00:25",
@@ -16514,6 +16773,23 @@
    "title": "The Pound To Euro Rate Is Near €1.20 - What Happens Next?",
    "summary": "The Pound To Euro Rate Is Near €1.20 - What Happens Next?&nbsp;&nbsp;Forex Factory",
    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbXhVMTEyTDZIalViT0RaSXFFei1ZX0ZiNXhYUWd5dm04R2h3RW9QM1lkQ3p6VGZ3bGpwb3FmMU9DY0RyVmZZNnU0Z3h4NlVybVpuRGVtSmRZM1lpSzQxVGppclBLYzVsVkRiTUJKOWtVUkVqNGdpdGpIVlJMMTFSejZR0gGHAUFVX3lxTFAycE9OdDhPNFp3UkpBZEtIRF9Ra1FDb3pxcHdNYU84X3lhU3ZfLUh6Z0k1TExqTmZTX2UwaGgxYVRuLTF6YWM5MFh1V05zSkw3cGkxX002c092YkNEQ293TC1qLS1QUTJFSmQzYTZFOU5rYkh6NXZRZkJJcWJldFluangtV1gwRQ?oc=5",
+   "also": [],
+   "also_links": [],
+   "sources_count": 1,
+   "confirmed": false
+  },
+  {
+   "hash": "ed6ab7407942b7a115263dabf862d1c5",
+   "published": "2026-12-14T00:25+05:00",
+   "time_tashkent": "00:25",
+   "region": "США",
+   "type": "smi",
+   "source": "The Hill",
+   "feed": "The Hill",
+   "paywall": false,
+   "title": "Duckworth thinks US military suicide numbers are inaccurate, should be higher",
+   "summary": "Sen. Tammy Duckworth (D-Ill.) stated that she believed suicide numbers provided to her by acting Navy Secretary Hung Cao were inaccurate, and the actual figure was higher amid her efforts to curb U.S. military action against Iran.   “I don’t think th",
+   "link": "https://thehill.com/homenews/senate/6277559-duckworth-challenges-navy-suicide-data/",
    "also": [],
    "also_links": [],
    "sources_count": 1,
@@ -17352,6 +17628,27 @@
    "confirmed": false
   },
   {
+   "hash": "96eab7615458975e30203766934ea18b",
+   "published": "2026-12-14T00:03+05:00",
+   "time_tashkent": "00:03",
+   "region": "РЫН",
+   "type": "pay",
+   "source": "Bloomberg.com",
+   "feed": "GNews/CentralBanks",
+   "paywall": true,
+   "title": "ECB, BOE, BOJ Rate Hikes to Complete G7 Sweep in Finale of 2026",
+   "summary": "ECB, BOE, BOJ Rate Hikes to Complete G7 Sweep in Finale of 2026&nbsp;&nbsp;Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWklvMG8xSl84Vnc2eGduSzZQSVZET1B6bVFvVEFQM1J1X1ZobVJ2VzAzMTBFdjhxMktvcjNaamRmbDVob1M5R3YyeGwyOE9oSnhIVTJOc215TEZCRHZMZnJMaVg4NHVZS2RSdGJMbFdBTUxHdmQtWTVXNjBlT3EzR0RIWWF6VkdEZk1fZHpodlNUT1lQSHA4eV9wVGEyYjl3ZXdZNWdIUnJtbEU5QjRINGhDMA?oc=5",
+   "also": [
+    "Luxembourg Times"
+   ],
+   "also_links": [
+    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNalFuQzlvTFpjSXUxTmpYWUplVnZsMF8wUlc5bWV1b09GSEEzWEhOb2N1Y2hjaTFJVVZsREU3eUNRYXNSWDBUeDFMLS1rcUtmQkxLY25NRzFFR2M3ODY4Q2RudS0waTM1TFplUVNSMGpkZHMweGtsblg3d25YRkRENmhXWWtVcUN6cGQxM1ZFaU5ZQ1RaSmhYX2Y3Z0NyXzRBeVpSUXR4cnJQcUdHLUllSU51NjhlQm1xUGo0?oc=5"
+   ],
+   "sources_count": 2,
+   "confirmed": true
+  },
+  {
    "hash": "da68bc5af838d243c5bb778bfc0bbc19",
    "published": "2026-12-14T00:03+05:00",
    "time_tashkent": "00:03",
@@ -17391,7 +17688,8 @@
     "AFP.com",
     "Bloomberg",
     "NTD News",
-    "Press Information Bureau"
+    "Press Information Bureau",
+    "Report.az"
    ],
    "also_links": [
     "https://www.thehindu.com/news/international/pm-modi-arrives-in-miami-for-g20-meeting-trump-tete-a-tete-also-on-cards/article71811807.ece",
@@ -17421,30 +17719,10 @@
     "https://news.google.com/rss/articles/CBMifEFVX3lxTFAwS2MtMmRkbGhLYnNjS3dXVGFZT1F3TXBmMVQ0d0tCaC1VZF8tSHF4R2ZnLW5BLXFzT3gzOU16ZXZUNzFkWGVBZmV5dktxRjl3cHdoejN1MF9wS2prRkNmLTRRNnA0SGhZdmRzeGFDWklkUXd5OWxfYVNMaXc?oc=5",
     "https://www.bloomberg.com/news/videos/2026-12-14/xi-arrives-g20-in-miami-amid-low-expectations-video",
     "https://news.google.com/rss/articles/CBMirAFBVV95cUxNYXRaRTBWdlVwdUNlQ1dET1hJUUhqMWJwMDd6MGtLeW1rbW95QnVVMGNFU3lzMXRVRnJCcmlGWWpfYy1uOUJsTVlXZ0lmQ3NlNGJ1TzRtRzYxNWo1czIwUDdrdGxUYTJMS1NydTh1QVdQdFRwYm5lVHVPa1NxQWIxVTM3a09XeFRwWW1sUW43T0d1czNYZG5FeTBHaXVtNXFST3otUXBONmd1SnZV?oc=5",
-    "https://news.google.com/rss/articles/CBMiakFVX3lxTE1uS1dIV1ZMSTdFZ2x1MlM0SnoxLWZqVjBacUdLVjRNSjc0dHpUemFjVGRpMTBvZEprUGxVdjdPZVhNNXNkY01hYlZ2aVZmUTNhQVNSZHBYZUFlOG81NjFwaUlBV29Yc2EyM2c?oc=5"
+    "https://news.google.com/rss/articles/CBMiakFVX3lxTE1uS1dIV1ZMSTdFZ2x1MlM0SnoxLWZqVjBacUdLVjRNSjc0dHpUemFjVGRpMTBvZEprUGxVdjdPZVhNNXNkY01hYlZ2aVZmUTNhQVNSZHBYZUFlOG81NjFwaUlBV29Yc2EyM2c?oc=5",
+    "https://news.google.com/rss/articles/CBMie0FVX3lxTE52OTliSTdhaVRLLTJ0QjBzTzdKVk1ZdTlNN1Q5dTI2aGQxbnRRWTFsUG1LMkljbFhwTFV2aFV1eW5tVERoMXR1YkV6cTFMdjFIUVpGNU53MFIxM1RZYVJQQ0NtREdxOGpaNVNlMW56TVFFUV9LdHNYRnp3bw?oc=5"
    ],
-   "sources_count": 29,
-   "confirmed": true
-  },
-  {
-   "hash": "96eab7615458975e30203766934ea18b",
-   "published": "2026-12-14T00:03+05:00",
-   "time_tashkent": "00:03",
-   "region": "РЫН",
-   "type": "pay",
-   "source": "Bloomberg.com",
-   "feed": "GNews/CentralBanks",
-   "paywall": true,
-   "title": "ECB, BOE, BOJ Rate Hikes to Complete G7 Sweep in Finale of 2026",
-   "summary": "ECB, BOE, BOJ Rate Hikes to Complete G7 Sweep in Finale of 2026&nbsp;&nbsp;Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWklvMG8xSl84Vnc2eGduSzZQSVZET1B6bVFvVEFQM1J1X1ZobVJ2VzAzMTBFdjhxMktvcjNaamRmbDVob1M5R3YyeGwyOE9oSnhIVTJOc215TEZCRHZMZnJMaVg4NHVZS2RSdGJMbFdBTUxHdmQtWTVXNjBlT3EzR0RIWWF6VkdEZk1fZHpodlNUT1lQSHA4eV9wVGEyYjl3ZXdZNWdIUnJtbEU5QjRINGhDMA?oc=5",
-   "also": [
-    "Luxembourg Times"
-   ],
-   "also_links": [
-    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNalFuQzlvTFpjSXUxTmpYWUplVnZsMF8wUlc5bWV1b09GSEEzWEhOb2N1Y2hjaTFJVVZsREU3eUNRYXNSWDBUeDFMLS1rcUtmQkxLY25NRzFFR2M3ODY4Q2RudS0waTM1TFplUVNSMGpkZHMweGtsblg3d25YRkRENmhXWWtVcUN6cGQxM1ZFaU5ZQ1RaSmhYX2Y3Z0NyXzRBeVpSUXR4cnJQcUdHLUllSU51NjhlQm1xUGo0?oc=5"
-   ],
-   "sources_count": 2,
+   "sources_count": 30,
    "confirmed": true
   },
   {
