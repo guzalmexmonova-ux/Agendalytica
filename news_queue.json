@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T18:24:15.129616+05:00",
+  "updated": "2026-12-15T18:39:26.060805+05:00",
   "items": [
     {
       "hash": "47f5807eb0eed97c4c776646347c4215",
@@ -14,6 +14,21 @@
       "status": "new",
       "ts": "2026-12-15T18:19:38.073877+05:00",
       "age_min": 85.6,
+      "sources_count": 1
+    },
+    {
+      "hash": "b9384d7e22f831e0b9c8fab8d515bde9",
+      "title": "Новости Bloomberg сейчас",
+      "original_title": "Bloomberg News Now",
+      "rss_summary": "G20 in Miami\nSeries of Trade Deals Announcements from G20\nAll Roads Lead to Xi at Trump’s G20 Showpiece\nPutin Joins G20 via Video Link, Defends War in Ukraine\nG20 Leaders Warn of AI Development Risks\nOracle Rises as Cloud Growth, Site Delivery Impress\nAstraZeneca to Buy US Biotech Rhythm for Up to $11.2B\n3 Hurt After El Al Jet Chips Delta Plane at JFK Airport\nNew CCTV Video in Jacky Liang Case (Source: Bloomberg)",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-15/bloomberg-news-now-video",
+      "source": "Bloomberg",
+      "score": 7,
+      "score_raw": 10,
+      "weight": 4,
+      "status": "new",
+      "ts": "2026-12-15T18:33:57.817174+05:00",
+      "age_min": 12.2,
       "sources_count": 1
     },
     {
@@ -365,24 +380,6 @@
       "sources_count": 1
     },
     {
-      "hash": "3346b3247859f5ee5d0289f125266938",
-      "title": "Иран угрожает военным кораблям США, заявляя, что прорыв блокады начался",
-      "original_title": "Iran threatens US warships as it says blockade-breaking has begun",
-      "rss_summary": "Secretary of Iran's Supreme National Security Council Mohsen Rezaei said the armed forces have been ordered to start and warned that they will strike US bases used in any attack. CENTCOM says it has redirected scores of commercial vessels since the blockade resumed on 14 July.",
-      "link": "https://www.euronews.com/2026/12/15/iran-threatens-us-warships-as-it-says-blockade-breaking-has-begun",
-      "source": "Euronews",
-      "score": 8,
-      "score_raw": 10,
-      "weight": 3,
-      "status": "new",
-      "ts": "2026-12-15T14:33:43.923362+05:00",
-      "age_min": 7.5,
-      "also": [
-        "Euronews.com"
-      ],
-      "sources_count": 2
-    },
-    {
       "hash": "5c9e975bccb8bfa84afeea316a6b7214",
       "title": "Акционеры Trump Media одобрили слияние с фирмой по ядерному синтезу",
       "original_title": "Trump Media Shareholders Approve Merger With Nuclear Fusion Firm",
@@ -395,6 +392,54 @@
       "status": "new",
       "ts": "2026-12-15T18:20:12.183350+05:00",
       "age_min": 5.8,
+      "sources_count": 1
+    },
+    {
+      "hash": "994ec1c93b16275ed16ca49a98641481",
+      "title": "Законодатели ЕС поддерживают Пабло Эрнандеса де Коса на посту следующего президента Европейского центрального банка",
+      "original_title": "EU lawmakers endorse Pablo Hernandez de Cos for next European Central Bank president",
+      "rss_summary": "EU lawmakers endorse Pablo Hernandez de Cos for next European Central Bank president&nbsp;&nbsp;Anadolu Ajansı",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWWxmemkxRlNpdVZKYlp6NGRYS1RTaW12eGt3ZXpTbnk2N1lsNExUTGEwazBuaFVFYW9SZVRIQ1Ruck9LaDFKTzZzNGdrNGJJbTNMM1lBMUF1aFc4RENIZHE3Vl9HenIzVnhEdWJxMUNmbFhHcWlYZTV3MWFHZ1BRYjduemZGWkhwN2o2RWJwd1NvcTZGMDJ6MUtwOTJCM0hsMmtyOXp1cmd0N05aeExad3ZmVk1LYktSV21FcVR3?oc=5",
+      "source": "Anadolu Ajansı",
+      "score": 5,
+      "score_raw": 6,
+      "weight": 4,
+      "status": "new",
+      "ts": "2026-12-15T18:35:29.615865+05:00",
+      "age_min": 7.2,
+      "also": [
+        "European Parliament"
+      ],
+      "sources_count": 2
+    },
+    {
+      "hash": "9b34682a4beb6bac554cc1ca6c848bac",
+      "title": "Бразилия, Канада и Мексика сформируют группу по противодействию влиянию Трампа",
+      "original_title": "Brazil, Canada, Mexico to Form Group to Counter Trump Influence",
+      "rss_summary": "Brazil, Canada and Mexico plan to form a group to tackle trade and organized crime issues in a push to counter US President Donald Trump’s attempts to assert control over the Americas, according to two people familiar with the matter.",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-15/brazil-canada-mexico-to-form-group-to-counter-trump-influence",
+      "source": "Bloomberg Politics",
+      "score": 5,
+      "score_raw": 8,
+      "weight": 4,
+      "status": "new",
+      "ts": "2026-12-15T18:34:24.458861+05:00",
+      "age_min": 20.0,
+      "sources_count": 1
+    },
+    {
+      "hash": "b59e8101e6e6f75c41110d60891d28d0",
+      "title": "Де Кос, поддержанный Европейским парламентом, станет президентом ЕЦБ",
+      "original_title": "De Cos Backed by European Parliament to Become ECB President",
+      "rss_summary": "Pablo Hernandez de Cos won widespread support from European lawmakers for the European Central Bank presidency next year.",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-15/de-cos-backed-by-european-parliament-to-become-ecb-president",
+      "source": "Bloomberg",
+      "score": 5,
+      "score_raw": 7,
+      "weight": 4,
+      "status": "new",
+      "ts": "2026-12-15T18:33:57.839569+05:00",
+      "age_min": 87.2,
       "sources_count": 1
     },
     {
@@ -710,51 +755,6 @@
       "status": "new",
       "ts": "2026-12-15T16:06:31.474648+05:00",
       "age_min": 26.2,
-      "sources_count": 1
-    },
-    {
-      "hash": "3370f2ae58b7495aeca0ac1884289523",
-      "title": "Все дороги ведут к Си Цзиньпину на презентации Трампа в G20",
-      "original_title": "All Roads Lead to Xi at Trump’s G20 Showpiece",
-      "rss_summary": "The Chinese leader is in high demand at the summit in Miami.",
-      "link": "https://www.bloomberg.com/news/newsletters/2026-12-15/all-roads-lead-to-xi-at-trump-s-g20-showpiece",
-      "source": "Bloomberg Politics",
-      "score": 5,
-      "score_raw": 7,
-      "weight": 4,
-      "status": "new",
-      "ts": "2026-12-15T16:03:44.629925+05:00",
-      "age_min": 4.3,
-      "sources_count": 1
-    },
-    {
-      "hash": "8b8acb10fdbf723679670b2a338e250f",
-      "title": "Израиль заявляет ЕС, что «искоренит» насилие со стороны поселенцев на Западном Берегу",
-      "original_title": "Israel Tells EU It Will ‘Eradicate’ West Bank Settler Violence",
-      "rss_summary": "Israel’s foreign minister told his European Union counterpart that the new government would “eradicate” settler violence in the West Bank and repair ties with the bloc that were badly damaged under former Prime Minister Benjamin Netanyahu.",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-15/israel-tells-eu-it-will-eradicate-west-bank-settler-violence",
-      "source": "Bloomberg Politics",
-      "score": 5,
-      "score_raw": 7,
-      "weight": 4,
-      "status": "new",
-      "ts": "2026-12-15T15:33:39.931923+05:00",
-      "age_min": 14.1,
-      "sources_count": 1
-    },
-    {
-      "hash": "74b8a96ff6701fb59b532fd228e8b2b8",
-      "title": "Великобритания вводит санкции в отношении лиц, способствующих насилию и нестабильности в Южном Судане, поскольку миллионы людей сталкиваются с риском гуманитарной катастрофы",
-      "original_title": "UK sanctions individuals driving violence and instability in South Sudan as millions face risk of humanitarian catastrophe",
-      "rss_summary": "UK sanctions individuals driving violence and instability in South Sudan as millions face risk of humanitarian catastrophe&nbsp;&nbsp;GOV.UK",
-      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOZmVlMlc4QzV5czZUZnlVcDFlOHlPNDh1N2RONFpGYkFEWXlJeUR3SUJ1ZmhlYTRleDM1Y2RyS0V6TC1aLUJ5V2lGalpVa05uVjVPX3lIa1ZNckVPSnppenRic09PMmpJSWNLalozNlFRMl91NllnVVBsaS1yZTZPNktyczJRb2Utc0pheUp1elZMSGpwTDdOOHBIZHBKcWE4RFQyX0ZmNXlKSFFUeS1pUXJHUlBfUVdXQVM4WW5vS0x2RFNOS1N2c0w0LVhBeGZxSk4zNE9yZXVSdFotTjE0SEx3RUZ5T1J1U25Zbmln?oc=5",
-      "source": "GOV.UK",
-      "score": 5,
-      "score_raw": 5,
-      "weight": 4,
-      "status": "new",
-      "ts": "2026-12-15T15:18:58.007915+05:00",
-      "age_min": 10.4,
       "sources_count": 1
     }
   ]
