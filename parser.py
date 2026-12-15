@@ -187,6 +187,10 @@ RSS_FEEDS = [
     {"url": "https://www.euronews.com/rss", "source": "Euronews", "weight": 3},
     {"url": "https://www.cnbc.com/id/100003114/device/rss/rss.html", "source": "CNBC Top", "weight": 3},
     {"url": "https://en.yna.co.kr/RSS/news.xml", "source": "Yonhap", "weight": 3},
+    # 15.12.2026 — первоисточники АТР для NEWSCHAIN (проверено с компьютера владельца: лента открывается, у новостей есть дата)
+    {"url": "https://jen.jiji.com/rss/", "source": "Jiji Press", "weight": 3},
+    {"url": "https://en.yna.co.kr/RSS/nk.xml", "source": "Yonhap NK", "weight": 3},
+    {"url": "https://vietnam.vnanet.vn/english/rss/in-the-news-43.rss", "source": "VNA", "weight": 3},
     {"url": "https://www.thehindu.com/news/international/feeder/default.rss", "source": "The Hindu", "weight": 3},
     {"url": "https://www.channelnewsasia.com/api/v1/rss-outbound-feed?_format=xml", "source": "CNA", "weight": 3},
     {"url": "https://www.investing.com/rss/news.rss", "source": "Investing.com", "weight": 3},
@@ -242,6 +246,8 @@ RSS_FEEDS = [
     {"url": "https://news.google.com/rss/search?q=(site:president.go.kr%20OR%20site:mofa.go.kr%20OR%20site:mnd.go.kr%20OR%20site:korea.kr%20OR%20site:koreaherald.com%20OR%20site:koreajoongangdaily.joins.com%20OR%20site:world.kbs.co.kr%20OR%20site:38north.org)+when:6h&hl=en-US&gl=US&ceid=US:en", "source": "GNews/Корея и КНДР", "weight": 3},  # president.go.kr, mofa.go.kr, mnd.go.kr, korea.kr, koreaherald.com, koreajoongangdaily.joins.com, world.kbs.co.kr, 38north.org
     {"url": "https://news.google.com/rss/search?q=(site:nknews.org%20OR%20site:kcnawatch.org)+when:6h&hl=en-US&gl=US&ceid=US:en", "source": "GNews/Корея и КНДР 2", "weight": 3},  # nknews.org, kcnawatch.org
     {"url": "https://news.google.com/rss/search?q=(site:english.president.gov.tw%20OR%20site:en.mofa.gov.tw%20OR%20site:focustaiwan.tw%20OR%20site:taipeitimes.com%20OR%20site:hongkongfp.com%20OR%20site:news.rthk.hk)+when:6h&hl=en-US&gl=US&ceid=US:en", "source": "GNews/Тайвань и Гонконг", "weight": 3},  # english.president.gov.tw, en.mofa.gov.tw, focustaiwan.tw, taipeitimes.com, hongkongfp.com, news.rthk.hk
+    {"url": "https://news.google.com/rss/search?q=site:mnd.gov.tw+when:6h&hl=en-US&gl=US&ceid=US:en", "source": "GNews/Минобороны Тайваня", "weight": 3},  # 15.12.2026 🏛 mnd.gov.tw (своя RSS только на китайском)
+    {"url": "https://news.google.com/rss/search?q=KCNA+(site:en.yna.co.kr+OR+site:english.kyodonews.net)+when:6h&hl=en-US&gl=US&ceid=US:en", "source": "GNews/KCNA через агентства", "weight": 3},  # 15.12.2026 сообщения KCNA в пересказе Yonhap/Kyodo
     {"url": "https://news.google.com/rss/search?q=(site:straitstimes.com%20OR%20site:abc.net.au%20OR%20site:sbs.com.au%20OR%20site:pm.gov.au%20OR%20site:dfat.gov.au%20OR%20site:defence.gov.au%20OR%20site:rnz.co.nz%20OR%20site:pna.gov.ph)+when:6h&hl=en-US&gl=US&ceid=US:en", "source": "GNews/ЮВА, Австралия, Океания", "weight": 3},  # straitstimes.com, abc.net.au, sbs.com.au, pm.gov.au, dfat.gov.au, defence.gov.au, rnz.co.nz, pna.gov.ph
 
     # — Мир —
@@ -1105,6 +1111,11 @@ DAILY_FEED_META = {
     "Euronews": ("ЕВ", "smi"),
     "CNBC Top": ("РЫН", "smi"),
     "Yonhap": ("АТР", "smi"),
+    "Jiji Press": ("АТР", "smi"),          # 15.12.2026
+    "Yonhap NK": ("АТР", "smi"),           # 15.12.2026
+    "VNA": ("АТР", "gos"),                 # 15.12.2026 госагентство Вьетнама
+    "GNews/Минобороны Тайваня": ("АТР", "ofic"),     # 15.12.2026 сайт ведомства
+    "GNews/KCNA через агентства": ("АТР", "smi"),    # 15.12.2026
     "The Hindu": ("ЮА", "smi"),
     "CNA": ("АТР", "smi"),
     "Investing.com": ("РЫН", "smi"),
