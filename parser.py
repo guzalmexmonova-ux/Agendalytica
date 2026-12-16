@@ -19,6 +19,7 @@ import requests
 
 import scoring
 import digest
+import sborshik   # 16.12.2026: единый каталог сайтов — прямое чтение (katalog.json)
 
 # ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 #  КОНФИГ И КРИТИЧЕСКАЯ ВАЛИДАЦИЯ
@@ -474,7 +475,7 @@ def _throttle(url):
         _time.sleep(wait)
     _last_hit[host] = _time.time()
 
-def parse_feed(url, retries=3):
+def parse_feed(url, retries=2):   # 16.12.2026: было 3 попытки с паузами 20 и 40 с — четыре отказа подряд съедали четыре минуты запуска
     """feedparser + троттлинг + ретраи с нарастающей паузой на 429."""
     for attempt in range(retries):
         _throttle(url)
@@ -482,7 +483,7 @@ def parse_feed(url, retries=3):
                             request_headers={"Cache-Control": "no-cache"})
         status = getattr(f, "status", None)
         if status == 429:
-            back = (attempt + 1) * 20
+            back = 15
             if attempt < retries - 1:
                 print(f"  ⏳ 429 — пауза {back}с ({urlparse(url).netloc})")
                 _time.sleep(back)
@@ -673,8 +674,47 @@ def score_article(title, summary="", domain="", source="", link=""):
 # ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 #  ОСНОВНОЙ АЛГОРИТМ СБОРА ФИДОВ
 # ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+CATALOG_RUN = {}
+
+
+def collect_catalog(articles, seen_hashes, cutoff, collected=None):
+    """Каталог → файл дня (daily) и общая лента статей. Возвращает, сколько статей пошло в сводку."""
+    rows, rep, st = collected.result() if collected else sborshik.collect()
+    now = datetime.now(timezone.utc); day = datetime.now(TZ).date(); fresh = []
+    for r in rows:
+        if r["dt"] is None: continue
+        local = r["dt"].astimezone(TZ)
+        if not r["time"]:                                   # на странице есть только день: сегодняшняя — время, когда бот её увидел
+            west = r["site"]["c"] in ("US", "CA", "INT", "MKT") and r.get("new") and r["dt"].date() == day - timedelta(days=1)   # в Америке ещё вчера, а ссылка появилась только что
+            if r["dt"].date() != day and not west: continue
+            r["dt"] = now
+        elif local.date() != day or r["dt"] > now + timedelta(minutes=10): continue
+        fresh.append(r)
+    fresh, google = sborshik.real_links(fresh, st)
+    n = 0; weights = {"ofic": 4, "gos": 2, "pay": 3, "smi": 3, "anal": 3}
+    for r in fresh:
+        s = r["site"]; link, title, summary = r["link"], r["title"], r["summary"]; h = make_hash(link)
+        daily_add_site(r)
+        if h in seen_hashes or r["dt"] < cutoff: continue
+        domain = extract_domain(link)
+        if domain_in(domain, NOISE_DOMAINS): continue
+        src = s.get("n") or s["d"]; sc = score_article(title, summary, domain, src, link)
+        if sc < MIN_SCORE: continue
+        seen_hashes.add(h); n += 1
+        articles.append({"hash": h, "title": title, "original_title": title, "rss_summary": summary, "link": link, "source": src,
+                         "score": sc, "score_raw": sc, "weight": 5 if s["d"] in ("reuters.com", "apnews.com", "whitehouse.gov", "federalreserve.gov", "war.gov") else weights.get(s["t"], 3),
+                         "status": "new", "ts": datetime.now(TZ).isoformat(), "age_min": round((now - r["dt"]).total_seconds() / 60, 1)})
+    today = {}
+    for r in fresh: today.setdefault(r["site"]["d"], []).append(make_hash(r["link"])[:8])
+    CATALOG_RUN.update(rep=rep, st=st, google=google, today=today)
+    return n
+
+
 def fetch_all(cutoff=None):
     articles = []
+    # 16.12.2026: каталог читается одновременно с прежними лентами — запуск укладывается в предел задания GitHub (12 минут)
+    from concurrent.futures import ThreadPoolExecutor
+    collected = ThreadPoolExecutor(1).submit(sborshik.collect)
     if cutoff is None:
         cutoff = datetime.now(timezone.utc) - timedelta(hours=HOURS_WINDOW)
     seen_hashes = set()
@@ -728,6 +768,11 @@ def fetch_all(cutoff=None):
     # TG-мост тоже режет по IP — чередуем половины
     tg_feeds = [c for c in RSS_FEEDS if "tg.i-c-a.su" in c["url"]]
     other_feeds = [c for c in RSS_FEEDS if "tg.i-c-a.su" not in c["url"]]
+    # 16.12.2026 (владелец): сайты каталога читает sborshik.py напрямую. Здесь остаются только тематические ленты, X и Telegram —
+    # для сводки Agendalytica. Групповые запросы «8–10 сайтов в одном Google News» отключены: из общей сотни бот брал первые 40, и большие сайты съедали малые.
+    own = [s["d"].split("/")[0] for s in json.loads(sborshik.KATALOG.read_text(encoding="utf-8"))["sites"]]
+    in_catalog = lambda u: "site:" in u or (not re.search(r"news\.google\.com|nitter\.net|tg\.i-c-a\.su", u) and any(sborshik.I.on_site(u, d) for d in own + ["feeds.bbci.co.uk", "rss.nytimes.com", "feeds.skynews.com", "feeds.content.dowjones.io"]))
+    other_feeds = [c for c in other_feeds if not in_catalog(c["url"])]
     rss_batch = other_feeds + tg_feeds[slot::2]
 
     rss_ok = 0
@@ -781,6 +826,13 @@ def fetch_all(cutoff=None):
         except Exception:
             rss_fail += 1
     print(f"  ✓ RSS/TG/Nitter/GNews: {rss_ok} статей ({rss_fail} фидов с ошибками)")
+
+    # ═══ КАТАЛОГ САЙТОВ (16.12.2026) — каждый сайт читается сам; выгрузка дня и сводка получают прямые ссылки ═══
+    try:
+        cat_ok = collect_catalog(articles, seen_hashes, cutoff, collected)
+        print(f"  ✓ Из каталога в сводку: {cat_ok} статей")
+    except Exception as ex:
+        traceback.print_exc(); print(f"  ⚠ Каталог: {ex}")
 
         # Сортировка: сначала оценённые, среди равных — свежие; без даты уходят в конец
     def sort_key(x):
@@ -991,8 +1043,7 @@ def enrich(items):
 # ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 DAILY_FILE = "daily_newschain.json"
 DAILY_ARCHIVE_DIR = "daily"
-DAILY_MAX_PER_REGION = 200   # по умолчанию на регион
-DAILY_REGION_LIMITS = {"МИР": 300, "АТР": 300, "США": 300, "ЕВ": 300, "БВ": 300}   # крупные регионы — больше
+# 16.12.2026: потолок «300 новостей на регион» СНЯТ — он резал утро дня. Вместо него у каждой страны свои места: sborshik.SEATS.
 DAILY_POOL = {}            # собирается в fetch_all() за текущий запуск
 
 DAILY_KEYWORDS = [
@@ -1266,18 +1317,38 @@ def daily_collect(e, feed_name, feed_url, title, summary, link):
         if h in DAILY_POOL:
             return
         publisher, clean = (extract_publisher(title, feed_name) if "news.google.com" in feed_url else (feed_name, title))
-        region, kind = DAILY_FEED_META.get(feed_name, ("МИР", "smi"))
+        if "news.google.com" in link: return          # 16.12.2026: в файле дня только прямые ссылки на сайты; тематические ленты Google — лишь для сводки
+        _, kind = DAILY_FEED_META.get(feed_name, ("МИР", "smi")); country, region, _cc = sborshik.place(title, "INT")
         p = publisher.lower()
         if kind in ("smi", "pay"):
             if any(s in p for s in DAILY_STATE): kind = "gos"
             elif any(s in p for s in DAILY_PAYWALL): kind = "pay"
         DAILY_POOL[h] = {
             "hash": h, "published": pub_dt.isoformat(timespec="minutes"), "time_tashkent": pub_dt.strftime("%H:%M"),
-            "region": region, "type": kind, "source": publisher, "feed": feed_name, "paywall": kind == "pay",
+            "region": region, "country": country, "site_country": None, "site": domain, "vazh": 2, "type": kind, "source": publisher, "feed": feed_name, "paywall": kind == "pay",
             "title": clean, "summary": summary[:250], "link": link, "also": [], "also_links": [],
         }
     except Exception:
         pass
+
+
+def daily_add_site(r):
+    """Строка каталога → файл дня. Язык заголовка не важен: иностранная новость не выбрасывается из-за английского списка слов."""
+    s = r["site"]; link, title, summary = r["link"], r["title"], r["summary"]; h = make_hash(link)
+    if h in DAILY_POOL: return
+    domain = extract_domain(link); kw = _daily_has_keyword(title, "")
+    if s["t"] != "ofic" and _daily_noise(title, "", domain, link): return
+    country, region, cc = sborshik.place(title, s["c"]); t = r["dt"].astimezone(TZ)
+    a = {"hash": h, "published": t.isoformat(timespec="minutes"), "time_tashkent": t.strftime("%H:%M"), "region": region, "country": country, "site_country": s["c"], "site": s["d"],
+         "type": s["t"], "source": s.get("n") or s["d"], "feed": "каталог/" + r["m"], "paywall": s["t"] == "pay", "title": title, "summary": summary[:250], "link": link, "also": [], "also_links": []}
+    if not r["time"]: a["time_basis"] = "день — со страницы, час — когда бот увидел новость"
+    a["_cc"] = cc; a["vazh"] = sborshik.weight(a, kw); a.pop("_cc"); DAILY_POOL[h] = a
+
+
+def same_event(a, b):
+    """Один сюжет для файла дня: не меньше трёх общих слов и 60 % короткого заголовка (прежние 45 % склеивали разные новости и прятали малые сайты)."""
+    n = len(a & b)
+    return n >= 3 and n / max(1, min(len(a), len(b))) >= 0.6
 
 
 def save_daily_newschain():
@@ -1298,44 +1369,73 @@ def save_daily_newschain():
         print(f"📦 Daily: архив {DAILY_ARCHIVE_DIR}/{data['date']}.json")
         data = {}
     items = data.get("items", []) if data.get("date") == today else []
+    if items and data.get("schema") != "agendalytica.daily/2":    # день перехода: прежние строки получают страну и новый регион; адреса Google не переносятся
+        keep = []
+        for a in items:
+            if "news.google.com" in a.get("link", ""): continue
+            a["also_links"] = [x for x in a.get("also_links", []) if "news.google.com" not in x]
+            a["country"], a["region"], _ = sborshik.place(a["title"], "INT"); a.setdefault("site_country", None); a.setdefault("vazh", 2); a.setdefault("site", extract_domain(a["link"])); keep.append(a)
+        items = keep
     known_hash = {a["hash"] for a in items}
-    known = [(set(story_sig({"original_title": a["title"], "title": a["title"]})), a) for a in items]
+    sig_of = lambda a: set(story_sig({"original_title": a["title"], "title": a["title"]}))
+    index = {}                                        # слово → новости с этим словом: сверка не каждая с каждой, а только с похожими
+    known = []
+    def remember(a):
+        k = len(known); g = sig_of(a); known.append((g, a))
+        for w in g: index.setdefault(w, []).append(k)
+    def twin_of(g):
+        hits = {}
+        for w in g:
+            L = index.get(w, ())
+            if len(L) > 400: continue                 # слова вроде «china» есть у сотен новостей и сами по себе ничего не значат
+            for k in L: hits[k] = hits.get(k, 0) + 1
+        for k, n in sorted(hits.items(), key=lambda x: -x[1]):
+            if n < 2: break
+            if same_event(g, known[k][0]): return known[k][1]
+        return None
+    for a in items: remember(a)
     rank = {"ofic": 0, "smi": 1, "gos": 2, "pay": 3, "anal": 4, "tg": 5}
     added = 0
     for a in sorted(DAILY_POOL.values(), key=lambda x: rank.get(x["type"], 9)):   # первоисточник — первым
         if a["hash"] in known_hash:
             continue
         known_hash.add(a["hash"])
-        sig = set(story_sig({"original_title": a["title"], "title": a["title"]}))
-        twin = next((b for s, b in known if sig and sig_matches(sig, s)), None)
-        if twin is not None:                         # тот же сюжет у другого издания — подтверждение
+        twin = twin_of(sig_of(a))
+        if twin is not None and not (a["type"] == "ofic" and twin["type"] != "ofic"):   # тот же сюжет у другого издания — подтверждение; официальный сайт не прячется под газету
             if a["source"] != twin["source"] and a["source"] not in twin.setdefault("also", []):
                 twin["also"].append(a["source"])
                 twin.setdefault("also_links", []).append(a["link"])
             continue
-        known.append((sig, a))
+        remember(a)
         items.append(a)
         added += 1
     for a in items:   # ЗП-D33: подтверждено = 2 издания или 1 официальный первоисточник
         a["sources_count"] = 1 + len(a.get("also", []))
         a["confirmed"] = a["type"] == "ofic" or a["sources_count"] >= 2
-    # Лимит по регионам, а не общий: иначе АТР (много лент) вытесняет Африку и ЦА, а утро дня теряется
-    kept = []
-    for r in {a["region"] for a in items}:
-        ra = [a for a in items if a["region"] == r]
-        ra.sort(key=lambda x: (x["confirmed"], x["published"]), reverse=True)   # подтверждённые и свежие — первыми
-        kept += ra[:DAILY_REGION_LIMITS.get(r, DAILY_MAX_PER_REGION)]
-    items = sorted(kept, key=lambda x: x["published"], reverse=True)
-    regions = ["МИР", "США", "ЕВ", "УКР", "БВ", "ЦА", "ЮА", "АТР", "АФР", "РЫН"]
-    path.write_text(json.dumps({
-        "date": today,
+    items, cut = sborshik.seats(items)                # места у каждой страны (16.12.2026), потолка на регион нет
+    line = lambda a: json.dumps(a, ensure_ascii=False, separators=(",", ":"))
+    items, cut2 = sborshik.fit(items, lambda L: sum(len(line(a).encode("utf-8")) + 2 for a in L))
+    for c, n in cut2.items(): cut[c] = cut.get(c, 0) + n
+    items.sort(key=lambda x: x["published"], reverse=True)
+    cat = json.loads(sborshik.KATALOG.read_text(encoding="utf-8"))["sites"]; health = None
+    if CATALOG_RUN:
+        health = sborshik.health(cat, CATALOG_RUN["rep"], items, now, CATALOG_RUN.get("today")); sborshik.save_state(CATALOG_RUN["st"])
+    by_country = {}
+    for a in items: by_country[a["country"]] = by_country.get(a["country"], 0) + 1
+    head = {
+        "schema": "agendalytica.daily/2", "date": today,
         "window": {"from": f"{today}T00:00+05:00", "to": now.isoformat(timespec="minutes")},
         "updated": now.isoformat(timespec="minutes"),
-        "count": len(items),
-        "by_region": {r: sum(1 for a in items if a["region"] == r) for r in regions},
-        "items": items,
-    }, ensure_ascii=False, indent=1), encoding="utf-8")
-    print(f"🗞 Daily: +{added} новых, всего за день {len(items)}")
+        "count": len(items), "regions": sborshik.REGION_TITLE,
+        "by_region": {r: sum(1 for a in items if a["region"] == r) for r in sborshik.REGIONS},
+        "by_country": dict(sorted(by_country.items(), key=lambda kv: -kv[1])), "cut_by_country": cut,
+        "sites": {"catalog": len(cat), **({"read": sum(1 for z in health["sites"].values() if z["read"]), "with_news": sum(1 for z in health["sites"].values() if z.get("news"))} if health else {})},
+        "google_links": CATALOG_RUN.get("google"),
+    }
+    body = json.dumps(head, ensure_ascii=False, indent=1)[:-2] + ',\n "items": [\n' + ",\n".join(line(a) for a in items) + "\n ]\n}"
+    json.loads(body)                                  # файл дня обязан читаться — иначе прежний остаётся на месте
+    path.write_text(body, encoding="utf-8")
+    print(f"🗞 Daily: +{added} новых, всего за день {len(items)}; сайтов с новостями {head['sites'].get('with_news')} из {len(cat)}; сверх мест: {sum(cut.values())}")
 
 # ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 #  MAIN ORCHESTRATION

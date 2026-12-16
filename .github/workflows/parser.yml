@@ -38,6 +38,7 @@ jobs:
           git add news_queue.json daily_best.json
           git add daily_newschain.json 2>/dev/null || true
           git add daily/ 2>/dev/null || true
+          git add sostoyanie.json zdorovye.json 2>/dev/null || true
           git diff --staged --quiet && echo "nothing to commit" && exit 0
           git commit -m "update queue"
           for i in 1 2 3; do
