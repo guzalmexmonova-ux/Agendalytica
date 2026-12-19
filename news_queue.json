@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T15:50:45.032471+05:00",
+  "updated": "2026-12-19T16:06:08.448068+05:00",
   "items": [
     {
       "hash": "713e8165fa260863041c4bc2c511f20f",
@@ -412,21 +412,6 @@
       "sources_count": 1
     },
     {
-      "hash": "cc9a179062e85e270b01ca101f5fdf38",
-      "title": "Россия потеряла еще 1718 солдат в войне против Украины",
-      "original_title": "Russia loses 1,718 more soldiers in war against Ukraine",
-      "rss_summary": "Total combat losses among Russian troops from 24 February 2022 to 19 December 2026 amounted to approximately 1,694,757 personnel, of whom 1,718 were lost by the enemy in the last 24 hours.",
-      "link": "https://www.ukrinform.net/rubric-ato/4196930-russia-loses-1718-more-soldiers-in-war-against-ukraine.html",
-      "source": "ukrinform.net",
-      "score": 6,
-      "score_raw": 10,
-      "weight": 3,
-      "status": "new",
-      "ts": "2026-12-19T12:05:15.723852+05:00",
-      "age_min": 5.2,
-      "sources_count": 1
-    },
-    {
       "hash": "0841752eb1a607da7d605061498c96ee",
       "title": "Иран осудил нападение Израиля на миротворцев ООН в Сирии",
       "original_title": "Iran condemns Israeli attack on UN peacekeepers in Syria",
@@ -557,6 +542,86 @@
       "status": "new",
       "ts": "2026-12-19T13:02:57.617568+05:00",
       "age_min": 4.9,
+      "sources_count": 1
+    },
+    {
+      "hash": "4c84fccc87a21a97db92d7f57a66204d",
+      "title": "В Министерстве юстиции клиент всегда прав. Клиентом по-прежнему остается Дональд Трамп.",
+      "original_title": "At the Justice Dept., the Client Is Always Right. The Client Is Still Donald Trump.",
+      "rss_summary": "Nothing quite so starkly demonstrated President Trump’s hands-on approach more than his determination to defeat legal challenges to his growing list of pet construction projects.",
+      "link": "https://www.nytimes.com/2026/12/19/us/politics/justice-department-trump-blanche.html",
+      "source": "nytimes.com",
+      "score": 5,
+      "score_raw": 7,
+      "weight": 3,
+      "status": "new",
+      "ts": "2026-12-19T16:06:02.601025+05:00",
+      "age_min": 62.4,
+      "sources_count": 1
+    },
+    {
+      "hash": "b30306db1860584b0b1c6807eb9aa755",
+      "title": "Япония предоставит Украине дополнительные $3,5 млрд – Зеленский",
+      "original_title": "Japan to provide Ukraine with additional US$3.5bn – Zelenskyy",
+      "rss_summary": "Japan will provide Ukraine with an additional US$3.5 billion through World Bank mechanisms to support government budget programmes, President Volodymyr Zelenskyy says.",
+      "link": "https://www.pravda.com.ua/eng/news/2026/12/19/8068497/",
+      "source": "pravda.com.ua",
+      "score": 5,
+      "score_raw": 6,
+      "weight": 3,
+      "status": "new",
+      "ts": "2026-12-19T16:06:02.134242+05:00",
+      "age_min": 41.3,
+      "also": [
+        "kyivpost.com",
+        "aa.com.tr",
+        "ukrinform.net"
+      ],
+      "sources_count": 4
+    },
+    {
+      "hash": "67c5ea32fbd44c977a055a4d16e16d69",
+      "title": "Израиль убил нескольких членов семьи Газы в результате забастовки: больница",
+      "original_title": "Israel kills several members of Gaza family in strike: hospital",
+      "rss_summary": "Israel kills several members of Gaza family in strike: hospital Israeli forces killed a Palestinian man, his wife and their daughter on Saturday in central Gaza, according to a nearby hospital, while the Israeli military said it \"struck a Hamas terrorist\". Israel has continued its strikes in Gaza despite a US-brokered 2025 ceasefire with Hamas and a new government coming to office this month. Mohammed Adnan Abdoul Rahman, 46, his 43-year-old wife and their 14-year-old daughter were killed by \"an",
+      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/israel-kills-several-members-gaza-family-strike-hospital",
+      "source": "middleeasteye.net",
+      "score": 5,
+      "score_raw": 5,
+      "weight": 3,
+      "status": "new",
+      "ts": "2026-12-19T16:05:54.213187+05:00",
+      "age_min": 12.2,
+      "sources_count": 1
+    },
+    {
+      "hash": "4f43f51f6bae04ea59801b368f9b2811",
+      "title": "Противостояние с Ираном грозит сорвать закон США об обороне впервые за 65 лет",
+      "original_title": "Iran stand-off threatens to derail US defence bill for first time in 65 years",
+      "rss_summary": "Lawmakers are deadlocked over Democrats’ push to curtail Donald Trump’s military action against the Islamic republic",
+      "link": "https://www.ft.com/content/b008e5bd-df29-46ec-962d-5b5c22b5ca2b?syn-25a6b1a6=1",
+      "source": "FT",
+      "score": 5,
+      "score_raw": 8,
+      "weight": 3,
+      "status": "new",
+      "ts": "2026-12-19T16:05:53.208589+05:00",
+      "age_min": 4.3,
+      "sources_count": 1
+    },
+    {
+      "hash": "57a0052a72b387cd93ee8ca8edfff5d8",
+      "title": "Бюджет на 2027 год принят, но компромисса найти не удалось",
+      "original_title": "Un budget 2027 adopté, mais un compromis introuvable",
+      "rss_summary": "La France est parvenue vendredi, non sans mal, à se doter d’un budget en l’absence de majorité. Mais celui-ci doit son adoption à l’épuisement des procédures plus qu’à un accord sur les efforts à fournir pour tenir la trajectoire des finances publiques.",
+      "link": "https://www.lemonde.fr/idees/article/2026/12/19/un-budget-2027-adopte-mais-un-compromis-introuvable_6823407_3232.html",
+      "source": "lemonde.fr",
+      "score": 5,
+      "score_raw": 5,
+      "weight": 3,
+      "status": "new",
+      "ts": "2026-12-19T16:05:53.102446+05:00",
+      "age_min": 34.1,
       "sources_count": 1
     },
     {
@@ -707,66 +772,6 @@
       "status": "new",
       "ts": "2026-12-19T15:50:34.126549+05:00",
       "age_min": 88.6,
-      "sources_count": 1
-    },
-    {
-      "hash": "22a5d2cbb966949fbcc3581ec79eb337",
-      "title": "От Брексита к Бретурну? Как Британия заново открыла Европу в 2026 году",
-      "original_title": "From Brexit to Breturn? How Britain rediscovered Europe in 2026",
-      "rss_summary": "Ten years after the Brexit referendum, British Prime Minister Andy Burnham has transformed the debate about the UK's relationship with Europe, acknowledging the damage caused by leaving the EU and opening the door to a possible return.",
-      "link": "https://www.euronews.com/2026/12/19/from-brexit-to-breturn-how-britain-rediscovered-europe-in-2026",
-      "source": "Euronews",
-      "score": 5,
-      "score_raw": 7,
-      "weight": 3,
-      "status": "new",
-      "ts": "2026-12-19T15:50:33.511599+05:00",
-      "age_min": 110.7,
-      "sources_count": 1
-    },
-    {
-      "hash": "01c5808095b2d8bb646338cc637b0a3c",
-      "title": "Совет мира Трампа подписывает соглашение с Египтом о подготовке новых полицейских сил Газы",
-      "original_title": "Trump’s Board of Peace signs agreement with Egypt to train new Gaza police force",
-      "rss_summary": "US President Donald Trump’s Board of Peace and the US-backed National Committee for the Administration of Gaza have signed an agreement with Egypt to train recruits for a new civilian police force in the Palestinian enclave, the board said on Thursday. The NCAG, established to take over Gaza’s administration from militant group Hamas, opened recruitment […]",
-      "link": "https://cyprus-mail.com/2026/12/19/trumps-board-of-peace-signs-agreement-with-egypt-to-train-new-gaza-police-force",
-      "source": "cyprus-mail.com",
-      "score": 5,
-      "score_raw": 7,
-      "weight": 3,
-      "status": "new",
-      "ts": "2026-12-19T15:50:32.524308+05:00",
-      "age_min": 93.3,
-      "sources_count": 1
-    },
-    {
-      "hash": "6452a16c627811b08b2401a2da340c79",
-      "title": "Трамп рассчитывает встретиться с Ким Чен Ыном в следующем году",
-      "original_title": "Trump očekuje sastanak s Kim Jong-unom tokom naredne godine",
-      "rss_summary": "WASHINGTON, 19. decembra (FENA) - Američki predsjednik Donald Trump izjavio je da očekuje susret sa sjevernokorejskim liderom Kim Jong-unom naredne godine.",
-      "link": "https://fena.ba/article/1711035/trump-ocekuje-sastanak-s-kim-jong-unom-tokom-naredne-godine",
-      "source": "fena.ba",
-      "score": 5,
-      "score_raw": 5,
-      "weight": 3,
-      "status": "new",
-      "ts": "2026-12-19T15:50:31.411276+05:00",
-      "age_min": 77.9,
-      "sources_count": 1
-    },
-    {
-      "hash": "d696e519c9e0792180f236bc07c2ba20",
-      "title": "США-Трамп: Мы выведем войска из Южной Кореи, если не будет достигнуто торговое соглашение",
-      "original_title": "SHBA -Trump: Do të tërheqim trupat nga Koreja e Jugut nëse nuk arrihet marrëveshje tregtare",
-      "rss_summary": "UASHINGTON, 19 dhjetor /ATSH-DPA/ – Presidenti amerikan Donald Trump paralajmëroi mbrëmë se mund të tërheqë trupat amerikane nga Koreja e Jugut, nëse Seuli nuk arrin një marrëveshje me administratën e tij për tregtinë dhe kostot e pranisë ushtarake amerikane në vend. Presidenti Trump i bëri këto deklarata gjatë një takimi me presidentin e Koresë së […]",
-      "link": "https://ata.gov.al/2026/12/19/shba-trump-kercenon-me-terheqjen-e-trupave-nga-koreja-e-jugut-nese-nuk-arrihet-marreveshje-tregtare/",
-      "source": "ata.gov.al",
-      "score": 5,
-      "score_raw": 5,
-      "weight": 3,
-      "status": "new",
-      "ts": "2026-12-19T15:50:30.986127+05:00",
-      "age_min": 118.1,
       "sources_count": 1
     }
   ]
