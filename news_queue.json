@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T12:05:37.190828+05:00",
+  "updated": "2026-12-20T12:20:44.311956+05:00",
   "items": [
     {
       "hash": "8bcd8540b1b750d0843f06875cea760d",
@@ -143,6 +143,21 @@
       "status": "new",
       "ts": "2026-12-20T09:47:40.066600+05:00",
       "age_min": 7.6,
+      "sources_count": 1
+    },
+    {
+      "hash": "4cfd109974614aac1d900c9cb4329944",
+      "title": "Россия потеряла 1867 военнослужащих в войне против Украины за 24 часа",
+      "original_title": "Russia loses 1,867 troops in war against Ukraine over 24 hours",
+      "rss_summary": "The total combat losses of Russian forces since the start of the full-scale invasion of Ukraine, from 24 February 2022 to 20 December 2026, amount to 1,696,624 personnel, including 1,867 over the past 24 hours.",
+      "link": "https://www.ukrinform.net/rubric-ato/4197157-russia-loses-1867-troops-in-war-against-ukraine-over-24-hours.html",
+      "source": "ukrinform.net",
+      "score": 6,
+      "score_raw": 10,
+      "weight": 3,
+      "status": "new",
+      "ts": "2026-12-20T12:20:40.927335+05:00",
+      "age_min": 15.6,
       "sources_count": 1
     },
     {
@@ -332,21 +347,6 @@
       "sources_count": 1
     },
     {
-      "hash": "5ce4e666b103b232723c68c22afd4148",
-      "title": "Middle East war: Houthis threaten Saudi ports; Israeli strikes kill 8 in Gaza",
-      "original_title": "Middle East war: Houthis threaten Saudi ports; Israeli strikes kill 8 in Gaza",
-      "rss_summary": "",
-      "link": "https://gulfnews.com/uae/middle-east-war-houthis-threaten-saudi-ports-israeli-strikes-kill-8-in-gaza-1.500790113",
-      "source": "Gulf News",
-      "score": 6,
-      "score_raw": 10,
-      "weight": 3,
-      "status": "new",
-      "ts": "2026-12-20T08:06:03.869567+05:00",
-      "age_min": 41.5,
-      "sources_count": 1
-    },
-    {
       "hash": "8c7b990bc98e2a36cf6feae2eb37d512",
       "title": "❗️НАТО призвало крупнейшие мировые корпорации готовиться к возможной войне",
       "original_title": "❗️НАТО призвало крупнейшие мировые корпорации готовиться к возможной войне",
@@ -407,18 +407,63 @@
       "sources_count": 1
     },
     {
-      "hash": "c7b93b29c5dc425e2327bb6ea53578c0",
-      "title": "https://www.congress.gov/sitemap/senate-communication/108/index.xml.gz",
-      "original_title": "https://www.congress.gov/sitemap/senate-communication/108/index.xml.gz",
-      "rss_summary": "https://www.congress.gov/sitemap/senate-communication/108/index.xml.gz Congress.gov",
-      "link": "https://www.congress.gov/sitemap/senate-communication/108/index.xml.gz",
-      "source": "congress.gov",
-      "score": 4,
-      "score_raw": 6,
-      "weight": 4,
+      "hash": "b22a7c83f075e6f6fb9afcb2dc450d5a",
+      "title": "Ким Чен Ын представил партийные директивы на 2027 год. Он пока ничего не сказал о ядерной программе Северной Кореи",
+      "original_title": "Kim Jong Un a prezentat partidului directivele pentru 2027. Nu a spus încă nimic despre programul nuclear al Coreei de Nord",
+      "rss_summary": "Dictatorul nord-coreean Kim Jong Un a ţinut un „discurs important” referitor la planurile sale pentru anul 2027 în faţa Comitetului Central al partidului unic, aflat la putere de 77 de ani, însă acesta nu a abordat încă chestiunile nucleare atât de aşteptate.",
+      "link": "https://www.digi24.ro/stiri/externe/kim-jong-un-a-prezentat-partidului-directivele-pentru-2027-nu-a-spus-inca-nimic-despre-programul-nuclear-al-coreei-de-nord-4088175",
+      "source": "digi24.ro",
+      "score": 5,
+      "score_raw": 10,
+      "weight": 3,
       "status": "new",
-      "ts": "2026-12-20T08:06:07.299846+05:00",
-      "age_min": 60.1,
+      "ts": "2026-12-20T12:20:40.134440+05:00",
+      "age_min": 106.9,
+      "sources_count": 1
+    },
+    {
+      "hash": "72899f7d84121f18f973da16b64a5227",
+      "title": "ПОСЛЕДНИЕ НОВОСТИ: 52% против введения Японией атомной подводной лодки: опрос Kyodo",
+      "original_title": "BREAKING NEWS: 52% against Japan's introduction of nuclear submarine: Kyodo poll",
+      "rss_summary": "",
+      "link": "https://english.kyodonews.net/articles/-/95130",
+      "source": "english.kyodonews.net",
+      "score": 5,
+      "score_raw": 10,
+      "weight": 3,
+      "status": "new",
+      "ts": "2026-12-20T12:20:38.359515+05:00",
+      "age_min": 0.0,
+      "sources_count": 1
+    },
+    {
+      "hash": "df2d32ce75beeb4f1841d9a18b3e0f4a",
+      "title": "Джей Ди Вэнс: Свист республиканской молодежи на фестивале America Fest",
+      "original_title": "JD Vance: Buhrufe der Republikaner-Jugend beim America Fest",
+      "rss_summary": "Pfiffe für JD Vance, Unmut gegen Präsident Trump: In Phoenix hardert die rechte Jugendbewegung mit ihrer Führung. Turning Point gerät zur Gruppentherapie, und der Vizepräsident redet gegen die eigene Regierung.",
+      "link": "https://www.spiegel.de/ausland/jd-vance-buhrufe-der-republikaner-jugend-beim-america-fest-a-987d5cb4-6bb7-43f0-a93f-e2f740171cbf#ref=rss",
+      "source": "spiegel.de",
+      "score": 5,
+      "score_raw": 7,
+      "weight": 3,
+      "status": "new",
+      "ts": "2026-12-20T12:20:36.009672+05:00",
+      "age_min": 105.6,
+      "sources_count": 1
+    },
+    {
+      "hash": "02ce722aee5bb26452fa8c2612437212",
+      "title": "Прямой эфир: Хуситы угрожают нанести удар по портам Саудовской Аравии, когда коалиция сбила крылатую ракету",
+      "original_title": "Live: Houthis threaten to strike Saudi ports as coalition downs cruise missile",
+      "rss_summary": "Live: Houthis threaten to strike Saudi ports as coalition downs cruise missile&nbsp;&nbsp;Middle East Eye",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNc2dqR0tHT2ZrV1FKNmI1RXVhS0lqYjVZdjFxeUVrcjJVOHNPLXBTNzcyVmg3WjdDUWtQZk5pX3dESWxKRWFfMmRfNk55THhpNm52TVZ6SjVQdkx6cFhCN2swaWprVU94ZTBSWThiY0VSbXJfYTJKUFNpSzBWUUxMMXNiUS1wenJsOU80YWt4VjBTSVAtcHc?oc=5",
+      "source": "Middle East Eye",
+      "score": 5,
+      "score_raw": 5,
+      "weight": 3,
+      "status": "new",
+      "ts": "2026-12-20T12:17:30.304340+05:00",
+      "age_min": 56.8,
       "sources_count": 1
     },
     {
@@ -726,51 +771,6 @@
         "koreaherald.com"
       ],
       "sources_count": 2
-    },
-    {
-      "hash": "34ff0ccbfbd1933e428053994df31faf",
-      "title": "Непал требует от ООН расследовать нападение, в результате которого погибли четыре миротворца в Сирии",
-      "original_title": "Nepal seeks UN-led probe into attack that killed four peacekeepers in Syria",
-      "rss_summary": "Kathmandu, December 20 Foreign Minister Shishir Khanal has urged the Syrian government to cooperate fully with an independent, multilateral and impartial investigation led by the United Nations (UN) into an attack on Nepali peacekeepers serving in Syria. Khanal made the request during separate meetings with Syrian President Ahmed al-Sharaa and Foreign and Expatriates Minister Asaad […] The post Nepal seeks UN-led probe into attack that killed four peacekeepers in Syria appeared first on OnlineKh",
-      "link": "https://english.onlinekhabar.com/nepal-probe-attack-syria.html",
-      "source": "english.onlinekhabar.com",
-      "score": 5,
-      "score_raw": 8,
-      "weight": 3,
-      "status": "new",
-      "ts": "2026-12-20T11:05:43.924252+05:00",
-      "age_min": 116.9,
-      "sources_count": 1
-    },
-    {
-      "hash": "7b9dd40a6f2262337c69a4affb6a53ef",
-      "title": "Ли возвращается домой после саммита G20, беседует с Фухимори и Трампом",
-      "original_title": "Lee heads home after G20 summit, talks with Fujimori, Trump",
-      "rss_summary": "MIAMI — President Lee Jae Myung headed home Saturday, wrapping up his weeklong overseas trip that included a summit with U.S. President Donald Trump. Lee arrived in Miami last Sunday to attend the Group of 20 (G20) summit at Trump National Doral Miami over the following two days. During a summit session, he pledged to join other G20 member nations in overcoming \"structural\" low growth and opening a new path to growth through bold investment and technological innovation. Lee paid an official visi",
-      "link": "https://www.koreatimes.co.kr/southkorea/politics/20261220/lee-heads-home-after-g20-summit-talks-with-fujimori-trump?utm_source=rss",
-      "source": "koreatimes.co.kr",
-      "score": 5,
-      "score_raw": 7,
-      "weight": 3,
-      "status": "new",
-      "ts": "2026-12-20T11:05:43.121476+05:00",
-      "age_min": 2.4,
-      "sources_count": 1
-    },
-    {
-      "hash": "dca05dec7e7e64e6bb8077db0f90d829",
-      "title": "Полиция разогнала протесты во Франции",
-      "original_title": "Police crack down on France protests",
-      "rss_summary": "PARIS (AFP) -- French police using tear gas clashed with protesters Saturday as authorities used a mass presence of security forces and court orders to prevent unrest on a critical shopping day before Christmas. Police, who stepped up checks of people and bags notably at major train stations, apprehended 370 people nationwide, the Interior Ministry said. It also published figures that showed turnout at 73,000 nationwide was down on previous weekends of protest. France has over the autumn and win",
-      "link": "https://www.koreaherald.com/article/10975069",
-      "source": "koreaherald.com",
-      "score": 5,
-      "score_raw": 5,
-      "weight": 3,
-      "status": "new",
-      "ts": "2026-12-20T11:05:43.026418+05:00",
-      "age_min": 79.3,
-      "sources_count": 1
     }
   ]
 }
