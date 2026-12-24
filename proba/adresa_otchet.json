@@ -1,0 +1,4858 @@
+{
+ "vremya": "2026-12-24T09:27+00:00",
+ "itog": {
+  "saytov": 185,
+  "godnyh": 47,
+  "strok_google_u_godnyh": 223.1,
+  "strok_google_vsego": 1147.4,
+  "gdelt": {
+   "otvet": {
+    "404": 39,
+    "200": 6
+   },
+   "faylov": 6,
+   "statey": 14799,
+   "minut": 45,
+   "saytov_kataloga": 94,
+   "iz_nih_googlovskih": {
+    "govern.ad": 5,
+    "chinanews.com.cn": 7,
+    "aa.com.tr": 4,
+    "cna.org.cy": 24,
+    "efe.com": 1,
+    "sana.sy": 6
+   },
+   "nashih_statey": 936
+  }
+ },
+ "sayty": {
+  "saba.ye": {
+   "google_v_den": 96.0,
+   "strana": "YE",
+   "goden": null,
+   "probovali": [
+    {
+     "m": "rss",
+     "u": "https://www.saba.ye/en/showrss",
+     "robots": "не прочитан (403)",
+     "razresheno": false,
+     "otvet": "правила сайта не прочитан (403)"
+    },
+    {
+     "m": "page",
+     "u": "https://www.saba.ye/en",
+     "robots": "не прочитан (403)",
+     "razresheno": false,
+     "otvet": "правила сайта не прочитан (403)"
+    }
+   ]
+  },
+  "pib.gov.in": {
+   "google_v_den": 65.4,
+   "strana": "IN",
+   "goden": null,
+   "probovali": [
+    {
+     "m": "page",
+     "u": "https://www.pib.gov.in/allRel.aspx",
+     "robots": "не прочитан (403)",
+     "razresheno": false,
+     "otvet": "правила сайта не прочитан (403)"
+    },
+    {
+     "m": "rss",
+     "u": "https://pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3",
+     "robots": "не прочитан (403)",
+     "razresheno": false,
+     "otvet": "правила сайта не прочитан (403)"
+    },
+    {
+     "m": "page",
+     "u": "https://pib.gov.in/PressNoteDetails.aspx?id=161046&NoteId=161046&ModuleId=3",
+     "robots": "не прочитан (403)",
+     "razresheno": false,
+     "otvet": "правила сайта не прочитан (403)"
+    }
+   ]
+  },
+  "kuna.net.kw": {
+   "google_v_den": 53.9,
+   "strana": "KW",
+   "goden": null,
+   "probovali": [
+    {
+     "m": "page",
+     "u": "https://www.kuna.net.kw/en",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "200",
+     "strok": 0,
+     "s_datoy": 0,
+     "za_sutki": 0,
+     "za_3_dnya": 0,
+     "samaya_svezhaya_ch": null
+    }
+   ]
+  },
+  "borneobulletin.com.bn": {
+   "google_v_den": 51.3,
+   "strana": "BN",
+   "goden": null,
+   "probovali": [
+    {
+     "m": "rss",
+     "u": "https://borneobulletin.com.bn/feed/",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "403"
+    },
+    {
+     "m": "главная",
+     "u": "https://borneobulletin.com.bn/",
+     "robots": "",
+     "razresheno": true,
+     "otvet": "403"
+    }
+   ]
+  },
+  "bta.bg": {
+   "google_v_den": 41.9,
+   "strana": "BG",
+   "goden": null,
+   "probovali": [
+    {
+     "m": "rss",
+     "u": "https://www.bta.bg/en/rss/free",
+     "robots": "не прочитан (403)",
+     "razresheno": false,
+     "otvet": "правила сайта не прочитан (403)"
+    },
+    {
+     "m": "rss",
+     "u": "https://www.bta.bg/en/news/bulgaria/rss",
+     "robots": "не прочитан (403)",
+     "razresheno": false,
+     "otvet": "правила сайта не прочитан (403)"
+    }
+   ]
+  },
+  "parliament.uk": {
+   "google_v_den": 40.7,
+   "strana": "GB",
+   "goden": null,
+   "probovali": [
+    {
+     "m": "rss",
+     "u": "https://bills.parliament.uk/rss/allbills.rss",
+     "robots": "не прочитан (403)",
+     "razresheno": false,
+     "otvet": "правила сайта не прочитан (403)"
+    },
+    {
+     "m": "page",
+     "u": "https://committees.parliament.uk/news/",
+     "robots": "не прочитан (403)",
+     "razresheno": false,
+     "otvet": "правила сайта не прочитан (403)"
+    },
+    {
+     "m": "page",
+     "u": "https://www.parliament.uk/business/news/",
+     "robots": "не прочитан (403)",
+     "razresheno": false,
+     "otvet": "правила сайта не прочитан (403)"
+    }
+   ]
+  },
+  "info.gov.hk": {
+   "google_v_den": 32.9,
+   "strana": "HK",
+   "goden": {
+    "m": "rss",
+    "u": "https://www.info.gov.hk/gia/rss/general_en.xml",
+    "robots": "есть",
+    "razresheno": true,
+    "otvet": "200",
+    "strok": 100,
+    "s_datoy": 100,
+    "za_sutki": 34,
+    "za_3_dnya": 95,
+    "samaya_svezhaya_ch": 0.2
+   },
+   "probovali": [
+    {
+     "m": "rss",
+     "u": "https://www.info.gov.hk/gia/rss/general_en.xml",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "200",
+     "strok": 100,
+     "s_datoy": 100,
+     "za_sutki": 34,
+     "za_3_dnya": 95,
+     "samaya_svezhaya_ch": 0.2
+    }
+   ]
+  },
+  "gov.mt": {
+   "google_v_den": 32.1,
+   "strana": "MT",
+   "goden": null,
+   "probovali": [
+    {
+     "m": "page",
+     "u": "https://departmentofinformation.gov.mt/mt/search/press-releases",
+     "robots": "не прочитан (403)",
+     "razresheno": false,
+     "otvet": "правила сайта не прочитан (403)"
+    }
+   ]
+  },
+  "petra.gov.jo": {
+   "google_v_den": 31.7,
+   "strana": "JO",
+   "goden": null,
+   "probovali": [
+    {
+     "m": "page",
+     "u": "https://petra.gov.jo/en",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "403"
+    },
+    {
+     "m": "главная",
+     "u": "https://petra.gov.jo/",
+     "robots": "",
+     "razresheno": true,
+     "otvet": "403"
+    }
+   ]
+  },
+  "spa.gov.sa": {
+   "google_v_den": 31.3,
+   "strana": "SA",
+   "goden": null,
+   "probovali": [
+    {
+     "m": "sitemap",
+     "u": "https://www.spa.gov.sa/en/sitemap.xml",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "200",
+     "strok": 0,
+     "s_datoy": 0,
+     "za_sutki": 0,
+     "za_3_dnya": 0,
+     "samaya_svezhaya_ch": null
+    },
+    {
+     "m": "page",
+     "u": "https://www.spa.gov.sa/en",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "200",
+     "strok": 0,
+     "s_datoy": 0,
+     "za_sutki": 0,
+     "za_3_dnya": 0,
+     "samaya_svezhaya_ch": null
+    },
+    {
+     "m": "rss",
+     "u": "https://spa.gov.sa/feed/",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "200",
+     "strok": 0,
+     "s_datoy": 0,
+     "za_sutki": 0,
+     "za_3_dnya": 0,
+     "samaya_svezhaya_ch": null
+    },
+    {
+     "m": "rss",
+     "u": "https://spa.gov.sa/rss.xml",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "200",
+     "strok": 0,
+     "s_datoy": 0,
+     "za_sutki": 0,
+     "za_3_dnya": 0,
+     "samaya_svezhaya_ch": null
+    },
+    {
+     "m": "rss",
+     "u": "https://spa.gov.sa/rss",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "200",
+     "strok": 0,
+     "s_datoy": 0,
+     "za_sutki": 0,
+     "za_3_dnya": 0,
+     "samaya_svezhaya_ch": null
+    }
+   ]
+  },
+  "gov.af": {
+   "google_v_den": 29.1,
+   "strana": "AF",
+   "goden": {
+    "m": "page",
+    "u": "https://mfa.gov.af/en/",
+    "robots": "есть",
+    "razresheno": true,
+    "otvet": "200",
+    "strok": 17,
+    "s_datoy": 6,
+    "za_sutki": 0,
+    "za_3_dnya": 2,
+    "samaya_svezhaya_ch": 33.5
+   },
+   "probovali": [
+    {
+     "m": "page",
+     "u": "https://mfa.gov.af/en/",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "200",
+     "strok": 17,
+     "s_datoy": 6,
+     "za_sutki": 0,
+     "za_3_dnya": 2,
+     "samaya_svezhaya_ch": 33.5
+    }
+   ]
+  },
+  "canada.ca": {
+   "google_v_den": 27.3,
+   "strana": "CA",
+   "goden": {
+    "m": "rss",
+    "u": "https://api.io.canada.ca/io-server/gc/news/en/v2?sort=publishedDate&orderBy=desc&pick=100&format=atom&atomtitle=National%20News",
+    "robots": "нет файла",
+    "razresheno": true,
+    "otvet": "200",
+    "strok": 100,
+    "s_datoy": 100,
+    "za_sutki": 6,
+    "za_3_dnya": 33,
+    "samaya_svezhaya_ch": 11.7
+   },
+   "probovali": [
+    {
+     "m": "rss",
+     "u": "https://api.io.canada.ca/io-server/gc/news/en/v2?sort=publishedDate&orderBy=desc&pick=100&format=atom&atomtitle=National%20News",
+     "robots": "нет файла",
+     "razresheno": true,
+     "otvet": "200",
+     "strok": 100,
+     "s_datoy": 100,
+     "za_sutki": 6,
+     "za_3_dnya": 33,
+     "samaya_svezhaya_ch": 11.7
+    }
+   ]
+  },
+  "gov.il": {
+   "google_v_den": 25.4,
+   "strana": "IL",
+   "goden": null,
+   "probovali": [
+    {
+     "m": "page",
+     "u": "https://www.gov.il/en/collectors/news",
+     "robots": "нет файла",
+     "razresheno": true,
+     "otvet": "200",
+     "strok": 0,
+     "s_datoy": 0,
+     "za_sutki": 0,
+     "za_3_dnya": 0,
+     "samaya_svezhaya_ch": null
+    },
+    {
+     "m": "rss",
+     "u": "https://www.gov.il/feed/",
+     "robots": "нет файла",
+     "razresheno": true,
+     "otvet": "200",
+     "strok": 0,
+     "s_datoy": 0,
+     "za_sutki": 0,
+     "za_3_dnya": 0,
+     "samaya_svezhaya_ch": null
+    },
+    {
+     "m": "rss",
+     "u": "https://www.gov.il/rss.xml",
+     "robots": "нет файла",
+     "razresheno": true,
+     "otvet": "200",
+     "strok": 0,
+     "s_datoy": 0,
+     "za_sutki": 0,
+     "za_3_dnya": 0,
+     "samaya_svezhaya_ch": null
+    },
+    {
+     "m": "rss",
+     "u": "https://www.gov.il/rss",
+     "robots": "нет файла",
+     "razresheno": true,
+     "otvet": "404"
+    }
+   ]
+  },
+  "coe.int": {
+   "google_v_den": 24.3,
+   "strana": "EU",
+   "goden": null,
+   "probovali": [
+    {
+     "m": "page",
+     "u": "https://www.coe.int/en/web/portal/newsroom",
+     "robots": "не прочитан (403)",
+     "razresheno": false,
+     "otvet": "правила сайта не прочитан (403)"
+    }
+   ]
+  },
+  "gov.kz": {
+   "google_v_den": 21.6,
+   "strana": "KZ",
+   "goden": null,
+   "probovali": [
+    {
+     "m": "page",
+     "u": "https://primeminister.kz/en/news",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "200",
+     "strok": 8,
+     "s_datoy": 6,
+     "za_sutki": 0,
+     "za_3_dnya": 0,
+     "samaya_svezhaya_ch": 225.5
+    },
+    {
+     "m": "page",
+     "u": "https://www.gov.kz/",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "200",
+     "strok": 9,
+     "s_datoy": 3,
+     "za_sutki": 0,
+     "za_3_dnya": 0,
+     "samaya_svezhaya_ch": 53241.5
+    },
+    {
+     "m": "rss",
+     "u": "https://www.gov.kz/feed/",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "404"
+    },
+    {
+     "m": "rss",
+     "u": "https://www.gov.kz/rss.xml",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "404"
+    },
+    {
+     "m": "rss",
+     "u": "https://www.gov.kz/rss",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "404"
+    }
+   ]
+  },
+  "ina.iq": {
+   "google_v_den": 20.9,
+   "strana": "IQ",
+   "goden": null,
+   "probovali": [
+    {
+     "m": "rss",
+     "u": "https://ina.iq/eng/rss.xml",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "403"
+    },
+    {
+     "m": "page",
+     "u": "https://ina.iq/eng/",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "403"
+    },
+    {
+     "m": "rss",
+     "u": "https://ina.iq/rssdzen.xml",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "403"
+    },
+    {
+     "m": "главная",
+     "u": "https://www.ina.iq/",
+     "robots": "",
+     "razresheno": true,
+     "otvet": "403"
+    }
+   ]
+  },
+  "bna.bh": {
+   "google_v_den": 18.9,
+   "strana": "BH",
+   "goden": null,
+   "probovali": [
+    {
+     "m": "page",
+     "u": "https://www.bna.bh/en/",
+     "robots": "не прочитан (403)",
+     "razresheno": false,
+     "otvet": "правила сайта не прочитан (403)"
+    }
+   ]
+  },
+  "bssnews.net": {
+   "google_v_den": 18.1,
+   "strana": "BD",
+   "goden": null,
+   "probovali": [
+    {
+     "m": "page",
+     "u": "https://www.bssnews.net/",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "403"
+    },
+    {
+     "m": "sitemap",
+     "u": "https://www.bssnews.net/sitemap.xml",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "403"
+    },
+    {
+     "m": "главная",
+     "u": "https://www.bssnews.net/",
+     "robots": "",
+     "razresheno": true,
+     "otvet": "403"
+    }
+   ]
+  },
+  "iom.int": {
+   "google_v_den": 17.6,
+   "strana": "INT",
+   "goden": null,
+   "probovali": [
+    {
+     "m": "page",
+     "u": "https://www.iom.int/news",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "200",
+     "strok": 0,
+     "s_datoy": 0,
+     "za_sutki": 0,
+     "za_3_dnya": 0,
+     "samaya_svezhaya_ch": null
+    },
+    {
+     "m": "rss",
+     "u": "https://www.iom.int/feed/",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "200",
+     "strok": 0,
+     "s_datoy": 0,
+     "za_sutki": 0,
+     "za_3_dnya": 0,
+     "samaya_svezhaya_ch": null
+    },
+    {
+     "m": "rss",
+     "u": "https://www.iom.int/rss.xml",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "404"
+    },
+    {
+     "m": "rss",
+     "u": "https://www.iom.int/rss",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "404"
+    }
+   ]
+  },
+  "congress.gov": {
+   "google_v_den": 16.3,
+   "strana": "US",
+   "goden": null,
+   "probovali": [
+    {
+     "m": "rss",
+     "u": "https://www.congress.gov/rss/most-viewed-bills.xml",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "200",
+     "strok": 1,
+     "s_datoy": 0,
+     "za_sutki": 0,
+     "za_3_dnya": 0,
+     "samaya_svezhaya_ch": null
+    },
+    {
+     "m": "главная",
+     "u": "https://www.congress.gov/",
+     "robots": "",
+     "razresheno": true,
+     "otvet": "403"
+    }
+   ]
+  },
+  "aninews.in": {
+   "google_v_den": 16.3,
+   "strana": "IN",
+   "goden": null,
+   "probovali": [
+    {
+     "m": "rss",
+     "u": "https://www.aninews.in/rss/",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "403"
+    },
+    {
+     "m": "page",
+     "u": "https://www.aninews.in/",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "403"
+    },
+    {
+     "m": "главная",
+     "u": "https://www.aninews.in/",
+     "robots": "",
+     "razresheno": true,
+     "otvet": "403"
+    },
+    {
+     "m": "sitemap",
+     "u": "https://www.aninews.in/google-news-sitemap.xml",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "403"
+    },
+    {
+     "m": "sitemap",
+     "u": "https://www.aninews.in/sitemap.xml",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "403"
+    }
+   ]
+  },
+  "azertag.az": {
+   "google_v_den": 15.1,
+   "strana": "AZ",
+   "goden": {
+    "m": "rss",
+    "u": "https://azertag.az/en/rss",
+    "robots": "есть",
+    "razresheno": true,
+    "otvet": "200",
+    "strok": 50,
+    "s_datoy": 50,
+    "za_sutki": 50,
+    "za_3_dnya": 50,
+    "samaya_svezhaya_ch": 0.2
+   },
+   "probovali": [
+    {
+     "m": "rss",
+     "u": "https://azertag.az/en/rss",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "200",
+     "strok": 50,
+     "s_datoy": 50,
+     "za_sutki": 50,
+     "za_3_dnya": 50,
+     "samaya_svezhaya_ch": 0.2
+    }
+   ]
+  },
+  "omannews.gov.om": {
+   "google_v_den": 15.0,
+   "strana": "OM",
+   "goden": null,
+   "probovali": [
+    {
+     "m": "rss",
+     "u": "https://omannews.gov.om/rss.ona",
+     "robots": "не прочитан (сертификат)",
+     "razresheno": false,
+     "otvet": "правила сайта не прочитан (сертификат)"
+    }
+   ]
+  },
+  "usgs.gov": {
+   "google_v_den": 13.1,
+   "strana": "US",
+   "goden": {
+    "m": "rss",
+    "u": "https://www.usgs.gov/feed/",
+    "robots": "есть",
+    "razresheno": true,
+    "otvet": "200",
+    "strok": 30,
+    "s_datoy": 30,
+    "za_sutki": 2,
+    "za_3_dnya": 4,
+    "samaya_svezhaya_ch": 13.9
+   },
+   "probovali": [
+    {
+     "m": "rss",
+     "u": "https://www.usgs.gov/feed/",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "200",
+     "strok": 30,
+     "s_datoy": 30,
+     "za_sutki": 2,
+     "za_3_dnya": 4,
+     "samaya_svezhaya_ch": 13.9
+    }
+   ]
+  },
+  "wafa.ps": {
+   "google_v_den": 11.9,
+   "strana": "PS",
+   "goden": null,
+   "probovali": [
+    {
+     "m": "page",
+     "u": "https://english.wafa.ps/",
+     "robots": "нет файла",
+     "razresheno": true,
+     "otvet": "200",
+     "strok": 40,
+     "s_datoy": 0,
+     "za_sutki": 0,
+     "za_3_dnya": 0,
+     "samaya_svezhaya_ch": null
+    },
+    {
+     "m": "rss",
+     "u": "https://www.wafa.ps/feed/",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "404"
+    },
+    {
+     "m": "rss",
+     "u": "https://www.wafa.ps/rss.xml",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "404"
+    },
+    {
+     "m": "rss",
+     "u": "https://www.wafa.ps/rss",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "404"
+    }
+   ]
+  },
+  "upi.com": {
+   "google_v_den": 11.7,
+   "strana": "US",
+   "goden": {
+    "m": "rss",
+    "u": "https://rss.upi.com/news/top_news.rss",
+    "robots": "есть",
+    "razresheno": true,
+    "otvet": "200",
+    "strok": 24,
+    "s_datoy": 24,
+    "za_sutki": 24,
+    "za_3_dnya": 24,
+    "samaya_svezhaya_ch": 1.4
+   },
+   "probovali": [
+    {
+     "m": "rss",
+     "u": "https://rss.upi.com/news/top_news.rss",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "200",
+     "strok": 24,
+     "s_datoy": 24,
+     "za_sutki": 24,
+     "za_3_dnya": 24,
+     "samaya_svezhaya_ch": 1.4
+    }
+   ]
+  },
+  "gov.uz": {
+   "google_v_den": 11.4,
+   "strana": "UZ",
+   "goden": null,
+   "probovali": [
+    {
+     "m": "page",
+     "u": "https://gov.uz/en",
+     "robots": "не прочитан (403)",
+     "razresheno": false,
+     "otvet": "правила сайта не прочитан (403)"
+    }
+   ]
+  },
+  "unhcr.org": {
+   "google_v_den": 10.9,
+   "strana": "INT",
+   "goden": null,
+   "probovali": [
+    {
+     "m": "page",
+     "u": "https://www.unhcr.org/news",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "403"
+    },
+    {
+     "m": "главная",
+     "u": "https://www.unhcr.org/",
+     "robots": "",
+     "razresheno": true,
+     "otvet": "403"
+    }
+   ]
+  },
+  "sec.gov": {
+   "google_v_den": 10.4,
+   "strana": "US",
+   "goden": {
+    "m": "rss",
+    "u": "https://www.sec.gov/news/pressreleases.rss",
+    "robots": "есть",
+    "razresheno": true,
+    "otvet": "200",
+    "strok": 25,
+    "s_datoy": 25,
+    "za_sutki": 0,
+    "za_3_dnya": 1,
+    "samaya_svezhaya_ch": 64.6
+   },
+   "probovali": [
+    {
+     "m": "rss",
+     "u": "https://www.sec.gov/news/pressreleases.rss",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "200",
+     "strok": 25,
+     "s_datoy": 25,
+     "za_sutki": 0,
+     "za_3_dnya": 1,
+     "samaya_svezhaya_ch": 64.6
+    }
+   ]
+  },
+  "irna.ir": {
+   "google_v_den": 10.0,
+   "strana": "IR",
+   "goden": {
+    "m": "rss",
+    "u": "https://en.irna.ir/rss",
+    "robots": "есть",
+    "razresheno": true,
+    "otvet": "200",
+    "strok": 30,
+    "s_datoy": 30,
+    "za_sutki": 14,
+    "za_3_dnya": 30,
+    "samaya_svezhaya_ch": 0.8
+   },
+   "probovali": [
+    {
+     "m": "rss",
+     "u": "https://en.irna.ir/rss",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "200",
+     "strok": 30,
+     "s_datoy": 30,
+     "za_sutki": 14,
+     "za_3_dnya": 30,
+     "samaya_svezhaya_ch": 0.8
+    }
+   ]
+  },
+  "washingtontimes.com": {
+   "google_v_den": 9.9,
+   "strana": "US",
+   "goden": null,
+   "probovali": [
+    {
+     "m": "rss",
+     "u": "https://www.washingtontimes.com/rss/headlines/news/",
+     "robots": "не прочитан (403)",
+     "razresheno": false,
+     "otvet": "правила сайта не прочитан (403)"
+    }
+   ]
+  },
+  "gov.ge": {
+   "google_v_den": 9.6,
+   "strana": "GE",
+   "goden": null,
+   "probovali": []
+  },
+  "bakhtarnews.af": {
+   "google_v_den": 8.9,
+   "strana": "AF",
+   "goden": null,
+   "probovali": [
+    {
+     "m": "rss",
+     "u": "https://www.bakhtarnews.af/en/feed/",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "403"
+    },
+    {
+     "m": "главная",
+     "u": "https://www.bakhtarnews.af/",
+     "robots": "",
+     "razresheno": true,
+     "otvet": "403"
+    },
+    {
+     "m": "sitemap",
+     "u": "https://www.bakhtarnews.af/sitemap.xml",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "200",
+     "strok": 0,
+     "s_datoy": 0,
+     "za_sutki": 0,
+     "za_3_dnya": 0,
+     "samaya_svezhaya_ch": null
+    },
+    {
+     "m": "sitemap",
+     "u": "https://www.bakhtarnews.af/sitemap-index.xml",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "403"
+    }
+   ]
+  },
+  "sta.si": {
+   "google_v_den": 8.3,
+   "strana": "SI",
+   "goden": null,
+   "probovali": [
+    {
+     "m": "page",
+     "u": "https://english.sta.si/",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "403"
+    },
+    {
+     "m": "главная",
+     "u": "https://www.sta.si/",
+     "robots": "",
+     "razresheno": true,
+     "otvet": "403"
+    }
+   ]
+  },
+  "khmertimeskh.com": {
+   "google_v_den": 8.1,
+   "strana": "KH",
+   "goden": null,
+   "probovali": [
+    {
+     "m": "rss",
+     "u": "https://www.khmertimeskh.com/feed/",
+     "robots": "не прочитан (403)",
+     "razresheno": false,
+     "otvet": "правила сайта не прочитан (403)"
+    }
+   ]
+  },
+  "thenational.com.pg": {
+   "google_v_den": 8.0,
+   "strana": "PG",
+   "goden": {
+    "m": "page",
+    "u": "https://www.thenational.com.pg/category/news/",
+    "robots": "есть",
+    "razresheno": true,
+    "otvet": "200",
+    "strok": 29,
+    "s_datoy": 6,
+    "za_sutki": 0,
+    "za_3_dnya": 6,
+    "samaya_svezhaya_ch": 28.6
+   },
+   "probovali": [
+    {
+     "m": "page",
+     "u": "https://www.thenational.com.pg/category/news/",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "200",
+     "strok": 29,
+     "s_datoy": 6,
+     "za_sutki": 0,
+     "za_3_dnya": 6,
+     "samaya_svezhaya_ch": 28.6
+    }
+   ]
+  },
+  "admin.ch": {
+   "google_v_den": 8.0,
+   "strana": "CH",
+   "goden": {
+    "m": "page",
+    "u": "https://www.admin.ch/en/newnsb",
+    "robots": "есть",
+    "razresheno": true,
+    "otvet": "200",
+    "strok": 14,
+    "s_datoy": 12,
+    "za_sutki": 0,
+    "za_3_dnya": 8,
+    "samaya_svezhaya_ch": 33.5
+   },
+   "probovali": [
+    {
+     "m": "page",
+     "u": "https://www.admin.ch/en/newnsb",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "200",
+     "strok": 14,
+     "s_datoy": 12,
+     "za_sutki": 0,
+     "za_3_dnya": 8,
+     "samaya_svezhaya_ch": 33.5
+    }
+   ]
+  },
+  "war.gov": {
+   "google_v_den": 7.9,
+   "strana": "US",
+   "goden": null,
+   "probovali": [
+    {
+     "m": "rss",
+     "u": "https://www.war.gov/DesktopModules/ArticleCS/RSS.ashx?ContentType=1&Site=945&max=20",
+     "robots": "не прочитан (403)",
+     "razresheno": false,
+     "otvet": "правила сайта не прочитан (403)"
+    }
+   ]
+  },
+  "imf.org": {
+   "google_v_den": 7.7,
+   "strana": "INT",
+   "goden": null,
+   "probovali": [
+    {
+     "m": "rss",
+     "u": "https://www.imf.org/en/News/RSS?Language=ENG",
+     "robots": "нет файла",
+     "razresheno": true,
+     "otvet": "404"
+    },
+    {
+     "m": "page",
+     "u": "https://www.imf.org/en/News",
+     "robots": "нет файла",
+     "razresheno": true,
+     "otvet": "200",
+     "strok": 16,
+     "s_datoy": 15,
+     "za_sutki": 0,
+     "za_3_dnya": 0,
+     "samaya_svezhaya_ch": 1881.5
+    },
+    {
+     "m": "главная",
+     "u": "https://www.imf.org/",
+     "robots": "",
+     "razresheno": true,
+     "otvet": "404"
+    }
+   ]
+  },
+  "eeas.europa.eu": {
+   "google_v_den": 7.7,
+   "strana": "EU",
+   "goden": null,
+   "probovali": [
+    {
+     "m": "page",
+     "u": "https://www.eeas.europa.eu/eeas/press-material_en",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "200",
+     "strok": 80,
+     "s_datoy": 3,
+     "za_sutki": 0,
+     "za_3_dnya": 0,
+     "samaya_svezhaya_ch": 1017.5
+    },
+    {
+     "m": "rss",
+     "u": "https://eeas.europa.eu/feed/",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "404"
+    },
+    {
+     "m": "rss",
+     "u": "https://eeas.europa.eu/rss.xml",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "404"
+    },
+    {
+     "m": "rss",
+     "u": "https://eeas.europa.eu/rss",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "404"
+    }
+   ]
+  },
+  "ritzau.dk": {
+   "google_v_den": 7.6,
+   "strana": "DK",
+   "goden": null,
+   "probovali": [
+    {
+     "m": "rss",
+     "u": "https://via.ritzau.dk/rss",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "404"
+    }
+   ]
+  },
+  "gov.kg": {
+   "google_v_den": 7.4,
+   "strana": "KG",
+   "goden": null,
+   "probovali": [
+    {
+     "m": "page",
+     "u": "https://www.gov.kg/en/post",
+     "robots": "не прочитан (сертификат)",
+     "razresheno": false,
+     "otvet": "правила сайта не прочитан (сертификат)"
+    }
+   ]
+  },
+  "news.abs-cbn.com": {
+   "google_v_den": 7.0,
+   "strana": "PH",
+   "goden": null,
+   "probovali": [
+    {
+     "m": "page",
+     "u": "https://news.abs-cbn.com/",
+     "robots": "не прочитан (403)",
+     "razresheno": false,
+     "otvet": "правила сайта не прочитан (403)"
+    }
+   ]
+  },
+  "oecd.org": {
+   "google_v_den": 6.9,
+   "strana": "INT",
+   "goden": null,
+   "probovali": [
+    {
+     "m": "page",
+     "u": "https://www.oecd.org/en/about/newsroom.html",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "403"
+    },
+    {
+     "m": "главная",
+     "u": "https://www.oecd.org/",
+     "robots": "",
+     "razresheno": true,
+     "otvet": "403"
+    }
+   ]
+  },
+  "pna.gov.ph": {
+   "google_v_den": 6.4,
+   "strana": "PH",
+   "goden": {
+    "m": "page",
+    "u": "https://www.pna.gov.ph/",
+    "robots": "есть",
+    "razresheno": true,
+    "otvet": "200",
+    "strok": 70,
+    "s_datoy": 69,
+    "za_sutki": 24,
+    "za_3_dnya": 45,
+    "samaya_svezhaya_ch": 5.9
+   },
+   "probovali": [
+    {
+     "m": "page",
+     "u": "https://www.pna.gov.ph/",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "200",
+     "strok": 70,
+     "s_datoy": 69,
+     "za_sutki": 24,
+     "za_3_dnya": 45,
+     "samaya_svezhaya_ch": 5.9
+    },
+    {
+     "m": "sitemap",
+     "u": "https://pna.gov.ph/sitemap.xml",
+     "robots": "не прочитан (403)",
+     "razresheno": false,
+     "otvet": "правила сайта не прочитан (403)"
+    }
+   ]
+  },
+  "justice.gov": {
+   "google_v_den": 6.3,
+   "strana": "US",
+   "goden": {
+    "m": "rss",
+    "u": "https://www.justice.gov/news/rss?type=press_release",
+    "robots": "есть",
+    "razresheno": true,
+    "otvet": "200",
+    "strok": 25,
+    "s_datoy": 25,
+    "za_sutki": 25,
+    "za_3_dnya": 25,
+    "samaya_svezhaya_ch": 21.5
+   },
+   "probovali": [
+    {
+     "m": "rss",
+     "u": "https://www.justice.gov/news/rss?type=press_release",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "200",
+     "strok": 25,
+     "s_datoy": 25,
+     "za_sutki": 25,
+     "za_3_dnya": 25,
+     "samaya_svezhaya_ch": 21.5
+    }
+   ]
+  },
+  "cna.org.cy": {
+   "google_v_den": 6.3,
+   "strana": "CY",
+   "goden": null,
+   "probovali": [
+    {
+     "m": "page",
+     "u": "https://www.cna.org.cy/en/",
+     "robots": "не прочитан (сертификат)",
+     "razresheno": false,
+     "otvet": "правила сайта не прочитан (сертификат)"
+    }
+   ]
+  },
+  "belganewsagency.eu": {
+   "google_v_den": 6.3,
+   "strana": "BE",
+   "goden": null,
+   "probovali": [
+    {
+     "m": "page",
+     "u": "https://www.belganewsagency.eu/",
+     "robots": "есть",
+     "razresheno": false,
+     "otvet": "запрет robots.txt"
+    },
+    {
+     "m": "sitemap",
+     "u": "https://www.belganewsagency.eu/sitemap.xml",
+     "robots": "есть",
+     "razresheno": false,
+     "otvet": "запрет robots.txt"
+    }
+   ]
+  },
+  "nato.int": {
+   "google_v_den": 5.6,
+   "strana": "EU",
+   "goden": null,
+   "probovali": [
+    {
+     "m": "page",
+     "u": "https://www.nato.int/en/news-and-events/articles/news",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "200",
+     "strok": 30,
+     "s_datoy": 6,
+     "za_sutki": 0,
+     "za_3_dnya": 0,
+     "samaya_svezhaya_ch": 2073.5
+    },
+    {
+     "m": "page",
+     "u": "https://www.nato.int/cps/en/natohq/news.htm",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "200",
+     "strok": 30,
+     "s_datoy": 6,
+     "za_sutki": 0,
+     "za_3_dnya": 0,
+     "samaya_svezhaya_ch": 2073.5
+    },
+    {
+     "m": "rss",
+     "u": "https://www.nato.int/feed/",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "404"
+    },
+    {
+     "m": "rss",
+     "u": "https://www.nato.int/rss.xml",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "404"
+    },
+    {
+     "m": "rss",
+     "u": "https://www.nato.int/rss",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "404"
+    }
+   ]
+  },
+  "mea.gov.in": {
+   "google_v_den": 5.3,
+   "strana": "IN",
+   "goden": null,
+   "probovali": [
+    {
+     "m": "page",
+     "u": "https://www.mea.gov.in/press-releases.htm?51/Press_Releases",
+     "robots": "не прочитан (403)",
+     "razresheno": false,
+     "otvet": "правила сайта не прочитан (403)"
+    }
+   ]
+  },
+  "fbi.gov": {
+   "google_v_den": 5.3,
+   "strana": "US",
+   "goden": {
+    "m": "rss",
+    "u": "https://www.fbi.gov/news/stories/RSS",
+    "robots": "есть",
+    "razresheno": true,
+    "otvet": "200",
+    "strok": 15,
+    "s_datoy": 15,
+    "za_sutki": 0,
+    "za_3_dnya": 1,
+    "samaya_svezhaya_ch": 67.0
+   },
+   "probovali": [
+    {
+     "m": "rss",
+     "u": "https://www.fbi.gov/feeds/national-press-releases/rss.xml",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "200",
+     "strok": 150,
+     "s_datoy": 150,
+     "za_sutki": 0,
+     "za_3_dnya": 0,
+     "samaya_svezhaya_ch": 154.7
+    },
+    {
+     "m": "rss",
+     "u": "https://www.fbi.gov/news/stories/RSS",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "200",
+     "strok": 15,
+     "s_datoy": 15,
+     "za_sutki": 0,
+     "za_3_dnya": 1,
+     "samaya_svezhaya_ch": 67.0
+    }
+   ]
+  },
+  "gov.ly": {
+   "google_v_den": 5.1,
+   "strana": "AFR",
+   "goden": null,
+   "probovali": []
+  },
+  "vatican.va": {
+   "google_v_den": 4.9,
+   "strana": "VA",
+   "goden": {
+    "m": "rss",
+    "u": "https://www.vaticannews.va/en.rss.xml",
+    "robots": "есть",
+    "razresheno": true,
+    "otvet": "200",
+    "strok": 50,
+    "s_datoy": 50,
+    "za_sutki": 8,
+    "za_3_dnya": 22,
+    "samaya_svezhaya_ch": 16.0
+   },
+   "probovali": [
+    {
+     "m": "rss",
+     "u": "https://www.vaticannews.va/en.rss.xml",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "200",
+     "strok": 50,
+     "s_datoy": 50,
+     "za_sutki": 8,
+     "za_3_dnya": 22,
+     "samaya_svezhaya_ch": 16.0
+    }
+   ]
+  },
+  "gov.ro": {
+   "google_v_den": 4.9,
+   "strana": "RO",
+   "goden": null,
+   "probovali": [
+    {
+     "m": "rss",
+     "u": "https://gov.ro/en/rss",
+     "robots": "не прочитан (таймаут)",
+     "razresheno": false,
+     "otvet": "правила сайта не прочитан (таймаут)"
+    }
+   ]
+  },
+  "bernama.com": {
+   "google_v_den": 4.6,
+   "strana": "MY",
+   "goden": null,
+   "probovali": [
+    {
+     "m": "rss",
+     "u": "https://www.bernama.com/en/rssfeed.php",
+     "robots": "нет файла",
+     "razresheno": true,
+     "otvet": "200",
+     "strok": 10,
+     "s_datoy": 0,
+     "za_sutki": 0,
+     "za_3_dnya": 0,
+     "samaya_svezhaya_ch": null
+    },
+    {
+     "m": "sitemap",
+     "u": "https://www.bernama.com/news-sitemap.xml",
+     "robots": "нет файла",
+     "razresheno": true,
+     "otvet": "404"
+    },
+    {
+     "m": "rss",
+     "u": "https://www.bernama.com/feed/",
+     "robots": "нет файла",
+     "razresheno": true,
+     "otvet": "404"
+    },
+    {
+     "m": "rss",
+     "u": "https://www.bernama.com/rss.xml",
+     "robots": "нет файла",
+     "razresheno": true,
+     "otvet": "404"
+    },
+    {
+     "m": "rss",
+     "u": "https://www.bernama.com/rss",
+     "robots": "нет файла",
+     "razresheno": true,
+     "otvet": "404"
+    }
+   ]
+  },
+  "mofa.go.jp": {
+   "google_v_den": 4.1,
+   "strana": "JP",
+   "goden": null,
+   "probovali": [
+    {
+     "m": "page",
+     "u": "https://www.mofa.go.jp/press/release/index.html",
+     "robots": "не прочитан (403)",
+     "razresheno": false,
+     "otvet": "правила сайта не прочитан (403)"
+    }
+   ]
+  },
+  "aap.com.au": {
+   "google_v_den": 4.1,
+   "strana": "AU",
+   "goden": {
+    "m": "page",
+    "u": "https://aap.com.au/aapreleases/",
+    "robots": "есть",
+    "razresheno": true,
+    "otvet": "200",
+    "strok": 10,
+    "s_datoy": 10,
+    "za_sutki": 7,
+    "za_3_dnya": 10,
+    "samaya_svezhaya_ch": 9.5
+   },
+   "probovali": [
+    {
+     "m": "page",
+     "u": "https://aap.com.au/aapreleases/",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "200",
+     "strok": 10,
+     "s_datoy": 10,
+     "za_sutki": 7,
+     "za_3_dnya": 10,
+     "samaya_svezhaya_ch": 9.5
+    }
+   ]
+  },
+  "agerpres.ro": {
+   "google_v_den": 3.9,
+   "strana": "RO",
+   "goden": null,
+   "probovali": [
+    {
+     "m": "page",
+     "u": "https://www.agerpres.ro/english",
+     "robots": "есть",
+     "razresheno": false,
+     "otvet": "запрет robots.txt"
+    },
+    {
+     "m": "главная",
+     "u": "https://www.agerpres.ro/",
+     "robots": "",
+     "razresheno": true,
+     "otvet": "403"
+    }
+   ]
+  },
+  "understandingwar.org": {
+   "google_v_den": 3.7,
+   "strana": "US",
+   "goden": null,
+   "probovali": [
+    {
+     "m": "page",
+     "u": "https://understandingwar.org/research/",
+     "robots": "не прочитан (403)",
+     "razresheno": false,
+     "otvet": "правила сайта не прочитан (403)"
+    }
+   ]
+  },
+  "valtioneuvosto.fi": {
+   "google_v_den": 3.6,
+   "strana": "FI",
+   "goden": null,
+   "probovali": []
+  },
+  "iea.org": {
+   "google_v_den": 3.6,
+   "strana": "MKT",
+   "goden": null,
+   "probovali": [
+    {
+     "m": "page",
+     "u": "https://www.iea.org/news",
+     "robots": "не прочитан (403)",
+     "razresheno": false,
+     "otvet": "правила сайта не прочитан (403)"
+    }
+   ]
+  },
+  "icc-cpi.int": {
+   "google_v_den": 3.6,
+   "strana": "INT",
+   "goden": {
+    "m": "rss",
+    "u": "https://www.icc-cpi.int/rss/news/all",
+    "robots": "есть",
+    "razresheno": true,
+    "otvet": "200",
+    "strok": 30,
+    "s_datoy": 30,
+    "za_sutki": 0,
+    "za_3_dnya": 1,
+    "samaya_svezhaya_ch": 46.3
+   },
+   "probovali": [
+    {
+     "m": "rss",
+     "u": "https://www.icc-cpi.int/rss/news/all",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "200",
+     "strok": 30,
+     "s_datoy": 30,
+     "za_sutki": 0,
+     "za_3_dnya": 1,
+     "samaya_svezhaya_ch": 46.3
+    }
+   ]
+  },
+  "u.ae": {
+   "google_v_den": 3.4,
+   "strana": "AE",
+   "goden": null,
+   "probovali": [
+    {
+     "m": "page",
+     "u": "https://u.ae/",
+     "robots": "нет файла",
+     "razresheno": true,
+     "otvet": "200",
+     "strok": 80,
+     "s_datoy": 0,
+     "za_sutki": 0,
+     "za_3_dnya": 0,
+     "samaya_svezhaya_ch": null
+    }
+   ]
+  },
+  "pa.media": {
+   "google_v_den": 3.4,
+   "strana": "GB",
+   "goden": {
+    "m": "page",
+    "u": "https://www.pa.media/",
+    "robots": "нет файла",
+    "razresheno": true,
+    "otvet": "200",
+    "strok": 10,
+    "s_datoy": 9,
+    "za_sutki": 9,
+    "za_3_dnya": 9,
+    "samaya_svezhaya_ch": 0.1
+   },
+   "probovali": [
+    {
+     "m": "rss",
+     "u": "https://pressassociation.com/feed.xml",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "200",
+     "strok": 20,
+     "s_datoy": 20,
+     "za_sutki": 0,
+     "za_3_dnya": 0,
+     "samaya_svezhaya_ch": 328.7
+    },
+    {
+     "m": "rss",
+     "u": "https://www.pa.media/feed/",
+     "robots": "нет файла",
+     "razresheno": true,
+     "otvet": "200",
+     "strok": 0,
+     "s_datoy": 0,
+     "za_sutki": 0,
+     "za_3_dnya": 0,
+     "samaya_svezhaya_ch": null
+    },
+    {
+     "m": "rss",
+     "u": "https://www.pa.media/rss.xml",
+     "robots": "нет файла",
+     "razresheno": true,
+     "otvet": "200",
+     "strok": 0,
+     "s_datoy": 0,
+     "za_sutki": 0,
+     "za_3_dnya": 0,
+     "samaya_svezhaya_ch": null
+    },
+    {
+     "m": "rss",
+     "u": "https://www.pa.media/rss",
+     "robots": "нет файла",
+     "razresheno": true,
+     "otvet": "200",
+     "strok": 0,
+     "s_datoy": 0,
+     "za_sutki": 0,
+     "za_3_dnya": 0,
+     "samaya_svezhaya_ch": null
+    },
+    {
+     "m": "page",
+     "u": "https://www.pa.media/",
+     "robots": "нет файла",
+     "razresheno": true,
+     "otvet": "200",
+     "strok": 10,
+     "s_datoy": 9,
+     "za_sutki": 9,
+     "za_3_dnya": 9,
+     "samaya_svezhaya_ch": 0.1
+    }
+   ]
+  },
+  "esteri.it": {
+   "google_v_den": 3.4,
+   "strana": "IT",
+   "goden": {
+    "m": "rss",
+    "u": "https://www.esteri.it/it/feed/",
+    "robots": "есть",
+    "razresheno": true,
+    "otvet": "200",
+    "strok": 10,
+    "s_datoy": 10,
+    "za_sutki": 1,
+    "za_3_dnya": 8,
+    "samaya_svezhaya_ch": 19.7
+   },
+   "probovali": [
+    {
+     "m": "rss",
+     "u": "https://www.esteri.it/it/feed/",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "200",
+     "strok": 10,
+     "s_datoy": 10,
+     "za_sutki": 1,
+     "za_3_dnya": 8,
+     "samaya_svezhaya_ch": 19.7
+    }
+   ]
+  },
+  "moldpres.md": {
+   "google_v_den": 3.3,
+   "strana": "MD",
+   "goden": null,
+   "probovali": [
+    {
+     "m": "page",
+     "u": "https://www.moldpres.md/en",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "404"
+    },
+    {
+     "m": "rss",
+     "u": "https://www.moldpres.md/feed/",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "500"
+    },
+    {
+     "m": "rss",
+     "u": "https://www.moldpres.md/rss.xml",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "404"
+    },
+    {
+     "m": "rss",
+     "u": "https://www.moldpres.md/rss",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "500"
+    }
+   ]
+  },
+  "bls.gov": {
+   "google_v_den": 3.3,
+   "strana": "US",
+   "goden": null,
+   "probovali": [
+    {
+     "m": "rss",
+     "u": "https://www.bls.gov/feed/bls_latest.rss",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "200",
+     "strok": 1,
+     "s_datoy": 1,
+     "za_sutki": 0,
+     "za_3_dnya": 0,
+     "samaya_svezhaya_ch": 138.4
+    },
+    {
+     "m": "rss",
+     "u": "https://www.bls.gov/feed/",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "200",
+     "strok": 0,
+     "s_datoy": 0,
+     "za_sutki": 0,
+     "za_3_dnya": 0,
+     "samaya_svezhaya_ch": null
+    },
+    {
+     "m": "rss",
+     "u": "https://www.bls.gov/rss.xml",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "404"
+    },
+    {
+     "m": "rss",
+     "u": "https://www.bls.gov/rss",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "404"
+    }
+   ]
+  },
+  "pco.gov.ph": {
+   "google_v_den": 3.1,
+   "strana": "PH",
+   "goden": null,
+   "probovali": [
+    {
+     "m": "rss",
+     "u": "https://pco.gov.ph/feed/",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "403"
+    },
+    {
+     "m": "главная",
+     "u": "https://pco.gov.ph/",
+     "robots": "",
+     "razresheno": true,
+     "otvet": "403"
+    }
+   ]
+  },
+  "amna.gr": {
+   "google_v_den": 3.1,
+   "strana": "GR",
+   "goden": null,
+   "probovali": [
+    {
+     "m": "rss",
+     "u": "https://www.amna.gr/feed/",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "200",
+     "strok": 0,
+     "s_datoy": 0,
+     "za_sutki": 0,
+     "za_3_dnya": 0,
+     "samaya_svezhaya_ch": null
+    },
+    {
+     "m": "rss",
+     "u": "https://www.amna.gr/rss.xml",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "200",
+     "strok": 0,
+     "s_datoy": 0,
+     "za_sutki": 0,
+     "za_3_dnya": 0,
+     "samaya_svezhaya_ch": null
+    },
+    {
+     "m": "rss",
+     "u": "https://www.amna.gr/rss",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "200",
+     "strok": 0,
+     "s_datoy": 0,
+     "za_sutki": 0,
+     "za_3_dnya": 0,
+     "samaya_svezhaya_ch": null
+    },
+    {
+     "m": "page",
+     "u": "https://www.amna.gr/",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "200",
+     "strok": 0,
+     "s_datoy": 0,
+     "za_sutki": 0,
+     "za_3_dnya": 0,
+     "samaya_svezhaya_ch": null
+    }
+   ]
+  },
+  "pap.pl": {
+   "google_v_den": 3.0,
+   "strana": "PL",
+   "goden": null,
+   "probovali": [
+    {
+     "m": "rss",
+     "u": "https://www.pap.pl/en/rss.xml",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "200",
+     "strok": 2,
+     "s_datoy": 2,
+     "za_sutki": 0,
+     "za_3_dnya": 0,
+     "samaya_svezhaya_ch": 12573.5
+    },
+    {
+     "m": "rss",
+     "u": "https://www.pap.pl/feed/",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "404"
+    },
+    {
+     "m": "rss",
+     "u": "https://www.pap.pl/rss.xml",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "200",
+     "strok": 0,
+     "s_datoy": 0,
+     "za_sutki": 0,
+     "za_3_dnya": 0,
+     "samaya_svezhaya_ch": null
+    },
+    {
+     "m": "rss",
+     "u": "https://www.pap.pl/rss",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "404"
+    }
+   ]
+  },
+  "kpl.gov.la": {
+   "google_v_den": 3.0,
+   "strana": "LA",
+   "goden": {
+    "m": "page",
+    "u": "https://kpl.gov.la/En/",
+    "robots": "нет файла",
+    "razresheno": true,
+    "otvet": "200",
+    "strok": 36,
+    "s_datoy": 30,
+    "za_sutki": 13,
+    "za_3_dnya": 14,
+    "samaya_svezhaya_ch": 9.5
+   },
+   "probovali": [
+    {
+     "m": "page",
+     "u": "https://kpl.gov.la/En/",
+     "robots": "нет файла",
+     "razresheno": true,
+     "otvet": "200",
+     "strok": 36,
+     "s_datoy": 30,
+     "za_sutki": 13,
+     "za_3_dnya": 14,
+     "samaya_svezhaya_ch": 9.5
+    }
+   ]
+  },
+  "jordantimes.com": {
+   "google_v_den": 3.0,
+   "strana": "JO",
+   "goden": null,
+   "probovali": [
+    {
+     "m": "page",
+     "u": "https://jordantimes.com/",
+     "robots": "не прочитан (403)",
+     "razresheno": false,
+     "otvet": "правила сайта не прочитан (403)"
+    }
+   ]
+  },
+  "tt.se": {
+   "google_v_den": 2.9,
+   "strana": "SE",
+   "goden": null,
+   "probovali": [
+    {
+     "m": "page",
+     "u": "https://tt.se/",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "200",
+     "strok": 8,
+     "s_datoy": 0,
+     "za_sutki": 0,
+     "za_3_dnya": 0,
+     "samaya_svezhaya_ch": null
+    },
+    {
+     "m": "rss",
+     "u": "https://www.tt.se/feed/",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "404"
+    },
+    {
+     "m": "rss",
+     "u": "https://www.tt.se/rss.xml",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "404"
+    },
+    {
+     "m": "rss",
+     "u": "https://www.tt.se/rss",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "404"
+    }
+   ]
+  },
+  "ntb.no": {
+   "google_v_den": 2.9,
+   "strana": "NO",
+   "goden": null,
+   "probovali": [
+    {
+     "m": "rss",
+     "u": "https://www.ntb.no/feed/",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "404"
+    },
+    {
+     "m": "rss",
+     "u": "https://www.ntb.no/rss.xml",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "404"
+    },
+    {
+     "m": "rss",
+     "u": "https://www.ntb.no/rss",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "404"
+    },
+    {
+     "m": "page",
+     "u": "https://www.ntb.no/",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "200",
+     "strok": 0,
+     "s_datoy": 0,
+     "za_sutki": 0,
+     "za_3_dnya": 0,
+     "samaya_svezhaya_ch": null
+    }
+   ]
+  },
+  "mofa.gov.pk": {
+   "google_v_den": 2.9,
+   "strana": "PK",
+   "goden": null,
+   "probovali": []
+  },
+  "state.gov": {
+   "google_v_den": 2.7,
+   "strana": "US",
+   "goden": null,
+   "probovali": [
+    {
+     "m": "rss",
+     "u": "https://www.state.gov/rss-feed/press-releases/feed/",
+     "robots": "не прочитан (403)",
+     "razresheno": false,
+     "otvet": "правила сайта не прочитан (403)"
+    }
+   ]
+  },
+  "mfa.tj": {
+   "google_v_den": 2.7,
+   "strana": "TJ",
+   "goden": null,
+   "probovali": []
+  },
+  "diwan.gov.qa": {
+   "google_v_den": 2.7,
+   "strana": "QA",
+   "goden": null,
+   "probovali": [
+    {
+     "m": "rss",
+     "u": "https://diwan.gov.qa/feed/",
+     "robots": "нет файла",
+     "razresheno": true,
+     "otvet": "200",
+     "strok": 0,
+     "s_datoy": 0,
+     "za_sutki": 0,
+     "za_3_dnya": 0,
+     "samaya_svezhaya_ch": null
+    },
+    {
+     "m": "rss",
+     "u": "https://diwan.gov.qa/rss.xml",
+     "robots": "нет файла",
+     "razresheno": true,
+     "otvet": "200",
+     "strok": 0,
+     "s_datoy": 0,
+     "za_sutki": 0,
+     "za_3_dnya": 0,
+     "samaya_svezhaya_ch": null
+    },
+    {
+     "m": "rss",
+     "u": "https://diwan.gov.qa/rss",
+     "robots": "нет файла",
+     "razresheno": true,
+     "otvet": "200",
+     "strok": 0,
+     "s_datoy": 0,
+     "za_sutki": 0,
+     "za_3_dnya": 0,
+     "samaya_svezhaya_ch": null
+    },
+    {
+     "m": "page",
+     "u": "https://diwan.gov.qa/",
+     "robots": "нет файла",
+     "razresheno": true,
+     "otvet": "200",
+     "strok": 11,
+     "s_datoy": 0,
+     "za_sutki": 0,
+     "za_3_dnya": 0,
+     "samaya_svezhaya_ch": null
+    }
+   ]
+  },
+  "federalregister.gov": {
+   "google_v_den": 2.6,
+   "strana": "US",
+   "goden": null,
+   "probovali": [
+    {
+     "m": "rss",
+     "u": "https://www.federalregister.gov/en/rss",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "200",
+     "strok": 0,
+     "s_datoy": 0,
+     "za_sutki": 0,
+     "za_3_dnya": 0,
+     "samaya_svezhaya_ch": null
+    },
+    {
+     "m": "rss",
+     "u": "https://www.federalregister.gov/feed/",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "200",
+     "strok": 0,
+     "s_datoy": 0,
+     "za_sutki": 0,
+     "za_3_dnya": 0,
+     "samaya_svezhaya_ch": null
+    },
+    {
+     "m": "rss",
+     "u": "https://www.federalregister.gov/rss.xml",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "200",
+     "strok": 0,
+     "s_datoy": 0,
+     "za_sutki": 0,
+     "za_3_dnya": 0,
+     "samaya_svezhaya_ch": null
+    },
+    {
+     "m": "rss",
+     "u": "https://www.federalregister.gov/rss",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "200",
+     "strok": 0,
+     "s_datoy": 0,
+     "za_sutki": 0,
+     "za_3_dnya": 0,
+     "samaya_svezhaya_ch": null
+    }
+   ]
+  },
+  "unctad.org": {
+   "google_v_den": 2.4,
+   "strana": "MKT",
+   "goden": null,
+   "probovali": [
+    {
+     "m": "page",
+     "u": "https://unctad.org/media-centre",
+     "robots": "не прочитан (403)",
+     "razresheno": false,
+     "otvet": "правила сайта не прочитан (403)"
+    }
+   ]
+  },
+  "sciencebusiness.net": {
+   "google_v_den": 2.3,
+   "strana": "EU",
+   "goden": null,
+   "probovali": []
+  },
+  "lrv.lt": {
+   "google_v_den": 2.3,
+   "strana": "LT",
+   "goden": null,
+   "probovali": []
+  },
+  "mod.gov.ua": {
+   "google_v_den": 2.1,
+   "strana": "UA",
+   "goden": {
+    "m": "sitemap",
+    "u": "https://mod.gov.ua/sitemap-news.xml",
+    "robots": "есть",
+    "razresheno": true,
+    "otvet": "200",
+    "strok": 13,
+    "s_datoy": 13,
+    "za_sutki": 6,
+    "za_3_dnya": 13,
+    "samaya_svezhaya_ch": 1.4
+   },
+   "probovali": [
+    {
+     "m": "sitemap",
+     "u": "https://mod.gov.ua/sitemap-news.xml",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "200",
+     "strok": 13,
+     "s_datoy": 13,
+     "za_sutki": 6,
+     "za_3_dnya": 13,
+     "samaya_svezhaya_ch": 1.4
+    }
+   ]
+  },
+  "africacdc.org": {
+   "google_v_den": 2.1,
+   "strana": "AFR",
+   "goden": {
+    "m": "rss",
+    "u": "https://africacdc.org/feed/",
+    "robots": "есть",
+    "razresheno": true,
+    "otvet": "200",
+    "strok": 10,
+    "s_datoy": 10,
+    "za_sutki": 0,
+    "za_3_dnya": 3,
+    "samaya_svezhaya_ch": 28.5
+   },
+   "probovali": [
+    {
+     "m": "rss",
+     "u": "https://africacdc.org/feed/",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "200",
+     "strok": 10,
+     "s_datoy": 10,
+     "za_sutki": 0,
+     "za_3_dnya": 3,
+     "samaya_svezhaya_ch": 28.5
+    }
+   ]
+  },
+  "sloveniatimes.com": {
+   "google_v_den": 2.0,
+   "strana": "SI",
+   "goden": null,
+   "probovali": [
+    {
+     "m": "rss",
+     "u": "https://sloveniatimes.com/feed",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "403"
+    },
+    {
+     "m": "главная",
+     "u": "https://www.sloveniatimes.com/",
+     "robots": "",
+     "razresheno": true,
+     "otvet": "403"
+    }
+   ]
+  },
+  "mnd.gov.tw": {
+   "google_v_den": 1.9,
+   "strana": "TW",
+   "goden": null,
+   "probovali": []
+  },
+  "mfa.uz": {
+   "google_v_den": 1.9,
+   "strana": "UZ",
+   "goden": null,
+   "probovali": []
+  },
+  "mfa.go.th": {
+   "google_v_den": 1.9,
+   "strana": "TH",
+   "goden": null,
+   "probovali": [
+    {
+     "m": "page",
+     "u": "https://mfa.go.th/en/page/press-release-information-2?menu=5d5bd3cb15e39c306002a9b9",
+     "robots": "нет файла",
+     "razresheno": true,
+     "otvet": "200",
+     "strok": 15,
+     "s_datoy": 0,
+     "za_sutki": 0,
+     "za_3_dnya": 0,
+     "samaya_svezhaya_ch": null
+    },
+    {
+     "m": "rss",
+     "u": "https://mfa.go.th/feed/",
+     "robots": "нет файла",
+     "razresheno": true,
+     "otvet": "404"
+    },
+    {
+     "m": "rss",
+     "u": "https://mfa.go.th/rss.xml",
+     "robots": "нет файла",
+     "razresheno": true,
+     "otvet": "404"
+    },
+    {
+     "m": "rss",
+     "u": "https://mfa.go.th/rss",
+     "robots": "нет файла",
+     "razresheno": true,
+     "otvet": "404"
+    }
+   ]
+  },
+  "iletisim.gov.tr": {
+   "google_v_den": 1.9,
+   "strana": "TR",
+   "goden": null,
+   "probovali": [
+    {
+     "m": "page",
+     "u": "https://www.iletisim.gov.tr/turkce",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "200",
+     "strok": 23,
+     "s_datoy": 0,
+     "za_sutki": 0,
+     "za_3_dnya": 0,
+     "samaya_svezhaya_ch": null
+    },
+    {
+     "m": "rss",
+     "u": "https://iletisim.gov.tr/feed/",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "404"
+    },
+    {
+     "m": "rss",
+     "u": "https://iletisim.gov.tr/rss.xml",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "404"
+    },
+    {
+     "m": "rss",
+     "u": "https://iletisim.gov.tr/rss",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "404"
+    }
+   ]
+  },
+  "um.dk": {
+   "google_v_den": 1.7,
+   "strana": "DK",
+   "goden": null,
+   "probovali": [
+    {
+     "m": "rss",
+     "u": "https://www.um.dk/feed/",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "404"
+    },
+    {
+     "m": "rss",
+     "u": "https://www.um.dk/rss.xml",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "404"
+    },
+    {
+     "m": "rss",
+     "u": "https://www.um.dk/rss",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "404"
+    },
+    {
+     "m": "page",
+     "u": "https://www.um.dk/",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "200",
+     "strok": 6,
+     "s_datoy": 2,
+     "za_sutki": 0,
+     "za_3_dnya": 0,
+     "samaya_svezhaya_ch": 4905.5
+    }
+   ]
+  },
+  "rba.gov.au": {
+   "google_v_den": 1.6,
+   "strana": "AU",
+   "goden": {
+    "m": "rss",
+    "u": "https://www.rba.gov.au/rss/rss-cb-exchange-rates.xml",
+    "robots": "есть",
+    "razresheno": true,
+    "otvet": "200",
+    "strok": 21,
+    "s_datoy": 21,
+    "za_sutki": 21,
+    "za_3_dnya": 21,
+    "samaya_svezhaya_ch": 4.0
+   },
+   "probovali": [
+    {
+     "m": "rss",
+     "u": "https://www.rba.gov.au/rss/rss-cb-bulletin.xml",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "200",
+     "strok": 2,
+     "s_datoy": 2,
+     "za_sutki": 0,
+     "za_3_dnya": 0,
+     "samaya_svezhaya_ch": 681.0
+    },
+    {
+     "m": "rss",
+     "u": "https://www.rba.gov.au/rss/rss-cb-exchange-rates.xml",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "200",
+     "strok": 21,
+     "s_datoy": 21,
+     "za_sutki": 21,
+     "za_3_dnya": 21,
+     "samaya_svezhaya_ch": 4.0
+    }
+   ]
+  },
+  "mod.go.jp": {
+   "google_v_den": 1.6,
+   "strana": "JP",
+   "goden": null,
+   "probovali": []
+  },
+  "orient.tm": {
+   "google_v_den": 1.4,
+   "strana": "TM",
+   "goden": {
+    "m": "page",
+    "u": "https://www.orient.tm/en/news",
+    "robots": "есть",
+    "razresheno": true,
+    "otvet": "200",
+    "strok": 12,
+    "s_datoy": 12,
+    "za_sutki": 4,
+    "za_3_dnya": 9,
+    "samaya_svezhaya_ch": 6.6
+   },
+   "probovali": [
+    {
+     "m": "page",
+     "u": "https://www.orient.tm/en/news",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "200",
+     "strok": 12,
+     "s_datoy": 12,
+     "za_sutki": 4,
+     "za_3_dnya": 9,
+     "samaya_svezhaya_ch": 6.6
+    }
+   ]
+  },
+  "nna-leb.gov.lb": {
+   "google_v_den": 1.4,
+   "strana": "LB",
+   "goden": null,
+   "probovali": []
+  },
+  "mfa.gov.ua": {
+   "google_v_den": 1.4,
+   "strana": "UA",
+   "goden": null,
+   "probovali": []
+  },
+  "greekreporter.com": {
+   "google_v_den": 1.4,
+   "strana": "GR",
+   "goden": null,
+   "probovali": [
+    {
+     "m": "rss",
+     "u": "https://greekreporter.com/feed/",
+     "robots": "не прочитан (403)",
+     "razresheno": false,
+     "otvet": "правила сайта не прочитан (403)"
+    }
+   ]
+  },
+  "unocha.org": {
+   "google_v_den": 1.3,
+   "strana": "INT",
+   "goden": {
+    "m": "rss",
+    "u": "https://www.unocha.org/rss.xml",
+    "robots": "есть",
+    "razresheno": true,
+    "otvet": "200",
+    "strok": 10,
+    "s_datoy": 10,
+    "za_sutki": 3,
+    "za_3_dnya": 9,
+    "samaya_svezhaya_ch": 11.5
+   },
+   "probovali": [
+    {
+     "m": "rss",
+     "u": "https://www.unocha.org/rss.xml",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "200",
+     "strok": 10,
+     "s_datoy": 10,
+     "za_sutki": 3,
+     "za_3_dnya": 9,
+     "samaya_svezhaya_ch": 11.5
+    }
+   ]
+  },
+  "icrc.org": {
+   "google_v_den": 1.3,
+   "strana": "INT",
+   "goden": {
+    "m": "rss",
+    "u": "https://www.icrc.org/en/rss/general",
+    "robots": "есть",
+    "razresheno": true,
+    "otvet": "200",
+    "strok": 100,
+    "s_datoy": 100,
+    "za_sutki": 0,
+    "za_3_dnya": 4,
+    "samaya_svezhaya_ch": 33.5
+   },
+   "probovali": [
+    {
+     "m": "rss",
+     "u": "https://www.icrc.org/en/rss/general",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "200",
+     "strok": 100,
+     "s_datoy": 100,
+     "za_sutki": 0,
+     "za_3_dnya": 4,
+     "samaya_svezhaya_ch": 33.5
+    }
+   ]
+  },
+  "gov.cy": {
+   "google_v_den": 1.3,
+   "strana": "CY",
+   "goden": null,
+   "probovali": [
+    {
+     "m": "rss",
+     "u": "https://www.gov.cy/en/feed/",
+     "robots": "не прочитан (403)",
+     "razresheno": false,
+     "otvet": "правила сайта не прочитан (403)"
+    }
+   ]
+  },
+  "gouv.mc": {
+   "google_v_den": 1.3,
+   "strana": "MC",
+   "goden": {
+    "m": "rss",
+    "u": "https://www.gouv.mc/rss/feed/portail-gouv-actualites-fr",
+    "robots": "есть",
+    "razresheno": true,
+    "otvet": "200",
+    "strok": 10,
+    "s_datoy": 10,
+    "za_sutki": 3,
+    "za_3_dnya": 6,
+    "samaya_svezhaya_ch": 16.3
+   },
+   "probovali": [
+    {
+     "m": "rss",
+     "u": "https://www.gouv.mc/rss/feed/portail-gouv-actualites-fr",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "200",
+     "strok": 10,
+     "s_datoy": 10,
+     "za_sutki": 3,
+     "za_3_dnya": 6,
+     "samaya_svezhaya_ch": 16.3
+    }
+   ]
+  },
+  "abs.gov.au": {
+   "google_v_den": 1.3,
+   "strana": "AU",
+   "goden": null,
+   "probovali": []
+  },
+  "nbp.pl": {
+   "google_v_den": 1.1,
+   "strana": "PL",
+   "goden": null,
+   "probovali": []
+  },
+  "international.gc.ca": {
+   "google_v_den": 1.1,
+   "strana": "CA",
+   "goden": null,
+   "probovali": [
+    {
+     "m": "rss",
+     "u": "https://international.gc.ca/feed/",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "404"
+    },
+    {
+     "m": "rss",
+     "u": "https://international.gc.ca/rss.xml",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "404"
+    },
+    {
+     "m": "rss",
+     "u": "https://international.gc.ca/rss",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "404"
+    },
+    {
+     "m": "page",
+     "u": "https://international.gc.ca/",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "200",
+     "strok": 0,
+     "s_datoy": 0,
+     "za_sutki": 0,
+     "za_3_dnya": 0,
+     "samaya_svezhaya_ch": null
+    }
+   ]
+  },
+  "setkab.go.id": {
+   "google_v_den": 1.0,
+   "strana": "ID",
+   "goden": null,
+   "probovali": [
+    {
+     "m": "rss",
+     "u": "https://setkab.go.id/feed/",
+     "robots": "нет файла",
+     "razresheno": true,
+     "otvet": "200",
+     "strok": 10,
+     "s_datoy": 10,
+     "za_sutki": 0,
+     "za_3_dnya": 0,
+     "samaya_svezhaya_ch": 170.4
+    },
+    {
+     "m": "rss",
+     "u": "https://setkab.go.id/rss.xml",
+     "robots": "нет файла",
+     "razresheno": true,
+     "otvet": "404"
+    },
+    {
+     "m": "rss",
+     "u": "https://setkab.go.id/rss",
+     "robots": "нет файла",
+     "razresheno": true,
+     "otvet": "200",
+     "strok": 10,
+     "s_datoy": 10,
+     "za_sutki": 0,
+     "za_3_dnya": 0,
+     "samaya_svezhaya_ch": 170.4
+    },
+    {
+     "m": "page",
+     "u": "https://setkab.go.id/",
+     "robots": "нет файла",
+     "razresheno": true,
+     "otvet": "200",
+     "strok": 25,
+     "s_datoy": 16,
+     "za_sutki": 0,
+     "za_3_dnya": 0,
+     "samaya_svezhaya_ch": 170.4
+    }
+   ]
+  },
+  "phnompenhpost.com": {
+   "google_v_den": 1.0,
+   "strana": "KH",
+   "goden": null,
+   "probovali": [
+    {
+     "m": "rss",
+     "u": "https://www.phnompenhpost.com/rss",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "403"
+    },
+    {
+     "m": "главная",
+     "u": "https://www.phnompenhpost.com/",
+     "robots": "",
+     "razresheno": true,
+     "otvet": "403"
+    }
+   ]
+  },
+  "mofa.gov.iq": {
+   "google_v_den": 1.0,
+   "strana": "IQ",
+   "goden": {
+    "m": "rss",
+    "u": "https://mofa.gov.iq/en/feed/",
+    "robots": "есть",
+    "razresheno": true,
+    "otvet": "200",
+    "strok": 6,
+    "s_datoy": 6,
+    "za_sutki": 6,
+    "za_3_dnya": 6,
+    "samaya_svezhaya_ch": 13.2
+   },
+   "probovali": [
+    {
+     "m": "rss",
+     "u": "https://mofa.gov.iq/en/feed/",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "200",
+     "strok": 6,
+     "s_datoy": 6,
+     "za_sutki": 6,
+     "za_3_dnya": 6,
+     "samaya_svezhaya_ch": 13.2
+    }
+   ]
+  },
+  "mfa.gr": {
+   "google_v_den": 1.0,
+   "strana": "GR",
+   "goden": null,
+   "probovali": []
+  },
+  "fgov.be": {
+   "google_v_den": 1.0,
+   "strana": "BE",
+   "goden": null,
+   "probovali": [
+    {
+     "m": "rss",
+     "u": "https://www.fgov.be/feed/",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "404"
+    },
+    {
+     "m": "rss",
+     "u": "https://www.fgov.be/rss.xml",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "200",
+     "strok": 0,
+     "s_datoy": 0,
+     "za_sutki": 0,
+     "za_3_dnya": 0,
+     "samaya_svezhaya_ch": null
+    },
+    {
+     "m": "rss",
+     "u": "https://www.fgov.be/rss",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "404"
+    },
+    {
+     "m": "page",
+     "u": "https://www.fgov.be/",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "200",
+     "strok": 0,
+     "s_datoy": 0,
+     "za_sutki": 0,
+     "za_3_dnya": 0,
+     "samaya_svezhaya_ch": null
+    }
+   ]
+  },
+  "efe.com": {
+   "google_v_den": 1.0,
+   "strana": "ES",
+   "goden": {
+    "m": "sitemap",
+    "u": "https://efe.com/sitemap_index.xml",
+    "robots": "есть",
+    "razresheno": true,
+    "otvet": "200",
+    "strok": 150,
+    "s_datoy": 150,
+    "za_sutki": 117,
+    "za_3_dnya": 150,
+    "samaya_svezhaya_ch": 0.1
+   },
+   "probovali": [
+    {
+     "m": "sitemap",
+     "u": "https://efe.com/sitemap_index.xml",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "200",
+     "strok": 150,
+     "s_datoy": 150,
+     "za_sutki": 117,
+     "za_3_dnya": 150,
+     "samaya_svezhaya_ch": 0.1
+    }
+   ]
+  },
+  "osce.org": {
+   "google_v_den": 0.9,
+   "strana": "EU",
+   "goden": null,
+   "probovali": [
+    {
+     "m": "page",
+     "u": "https://news.osce.org/newsroom",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "403"
+    },
+    {
+     "m": "главная",
+     "u": "https://www.osce.org/",
+     "robots": "",
+     "razresheno": true,
+     "otvet": "403"
+    }
+   ]
+  },
+  "nationalbanken.dk": {
+   "google_v_den": 0.9,
+   "strana": "DK",
+   "goden": null,
+   "probovali": [
+    {
+     "m": "rss",
+     "u": "https://www.nationalbanken.dk/feed/",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "404"
+    },
+    {
+     "m": "rss",
+     "u": "https://www.nationalbanken.dk/rss.xml",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "404"
+    },
+    {
+     "m": "rss",
+     "u": "https://www.nationalbanken.dk/rss",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "404"
+    },
+    {
+     "m": "page",
+     "u": "https://www.nationalbanken.dk/",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "200",
+     "strok": 2,
+     "s_datoy": 2,
+     "za_sutki": 0,
+     "za_3_dnya": 0,
+     "samaya_svezhaya_ch": 153.5
+    }
+   ]
+  },
+  "mfa.gov.bn": {
+   "google_v_den": 0.9,
+   "strana": "BN",
+   "goden": null,
+   "probovali": []
+  },
+  "mas.gov.sg": {
+   "google_v_den": 0.9,
+   "strana": "SG",
+   "goden": null,
+   "probovali": []
+  },
+  "leta.lv": {
+   "google_v_den": 0.9,
+   "strana": "LV",
+   "goden": null,
+   "probovali": []
+  },
+  "government.se": {
+   "google_v_den": 0.9,
+   "strana": "SE",
+   "goden": null,
+   "probovali": [
+    {
+     "m": "главная",
+     "u": "https://www.government.se/",
+     "robots": "",
+     "razresheno": true,
+     "otvet": "403"
+    }
+   ]
+  },
+  "government.bg": {
+   "google_v_den": 0.9,
+   "strana": "BG",
+   "goden": null,
+   "probovali": [
+    {
+     "m": "page",
+     "u": "https://www.government.bg/en/Press-center/News",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "200",
+     "strok": 12,
+     "s_datoy": 12,
+     "za_sutki": 0,
+     "za_3_dnya": 0,
+     "samaya_svezhaya_ch": 1329.5
+    },
+    {
+     "m": "rss",
+     "u": "https://www.government.bg/feed/",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "200",
+     "strok": 0,
+     "s_datoy": 0,
+     "za_sutki": 0,
+     "za_3_dnya": 0,
+     "samaya_svezhaya_ch": null
+    },
+    {
+     "m": "rss",
+     "u": "https://www.government.bg/rss.xml",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "200",
+     "strok": 0,
+     "s_datoy": 0,
+     "za_sutki": 0,
+     "za_3_dnya": 0,
+     "samaya_svezhaya_ch": null
+    },
+    {
+     "m": "rss",
+     "u": "https://www.government.bg/rss",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "200",
+     "strok": 0,
+     "s_datoy": 0,
+     "za_sutki": 0,
+     "za_3_dnya": 0,
+     "samaya_svezhaya_ch": null
+    }
+   ]
+  },
+  "mofa.go.kr": {
+   "google_v_den": 0.7,
+   "strana": "KR",
+   "goden": null,
+   "probovali": [
+    {
+     "m": "rss",
+     "u": "https://mofa.go.kr/feed/",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "404"
+    },
+    {
+     "m": "rss",
+     "u": "https://mofa.go.kr/rss.xml",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "404"
+    },
+    {
+     "m": "rss",
+     "u": "https://mofa.go.kr/rss",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "404"
+    },
+    {
+     "m": "page",
+     "u": "https://mofa.go.kr/",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "200",
+     "strok": 0,
+     "s_datoy": 0,
+     "za_sutki": 0,
+     "za_3_dnya": 0,
+     "samaya_svezhaya_ch": null
+    }
+   ]
+  },
+  "mfa.gov.az": {
+   "google_v_den": 0.7,
+   "strana": "AZ",
+   "goden": null,
+   "probovali": [
+    {
+     "m": "rss",
+     "u": "https://mfa.gov.az/feed/",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "200",
+     "strok": 0,
+     "s_datoy": 0,
+     "za_sutki": 0,
+     "za_3_dnya": 0,
+     "samaya_svezhaya_ch": null
+    },
+    {
+     "m": "rss",
+     "u": "https://mfa.gov.az/rss.xml",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "200",
+     "strok": 0,
+     "s_datoy": 0,
+     "za_sutki": 0,
+     "za_3_dnya": 0,
+     "samaya_svezhaya_ch": null
+    },
+    {
+     "m": "rss",
+     "u": "https://mfa.gov.az/rss",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "200",
+     "strok": 0,
+     "s_datoy": 0,
+     "za_sutki": 0,
+     "za_3_dnya": 0,
+     "samaya_svezhaya_ch": null
+    },
+    {
+     "m": "page",
+     "u": "https://mfa.gov.az/",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "200",
+     "strok": 7,
+     "s_datoy": 0,
+     "za_sutki": 0,
+     "za_3_dnya": 0,
+     "samaya_svezhaya_ch": null
+    }
+   ]
+  },
+  "kln.gov.my": {
+   "google_v_den": 0.7,
+   "strana": "MY",
+   "goden": null,
+   "probovali": []
+  },
+  "exteriores.gob.es": {
+   "google_v_den": 0.7,
+   "strana": "ES",
+   "goden": null,
+   "probovali": [
+    {
+     "m": "page",
+     "u": "https://www.exteriores.gob.es/en/Comunicacion/Noticias",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "200",
+     "strok": 30,
+     "s_datoy": 9,
+     "za_sutki": 0,
+     "za_3_dnya": 0,
+     "samaya_svezhaya_ch": 537.5
+    },
+    {
+     "m": "rss",
+     "u": "https://exteriores.gob.es/feed/",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "404"
+    },
+    {
+     "m": "rss",
+     "u": "https://exteriores.gob.es/rss.xml",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "404"
+    },
+    {
+     "m": "rss",
+     "u": "https://exteriores.gob.es/rss",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "404"
+    }
+   ]
+  },
+  "cnb.cz": {
+   "google_v_den": 0.7,
+   "strana": "CZ",
+   "goden": null,
+   "probovali": [
+    {
+     "m": "page",
+     "u": "https://www.cnb.cz/en/cnb-news/",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "200",
+     "strok": 80,
+     "s_datoy": 1,
+     "za_sutki": 0,
+     "za_3_dnya": 0,
+     "samaya_svezhaya_ch": 18825.5
+    },
+    {
+     "m": "rss",
+     "u": "https://www.cnb.cz/feed/",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "404"
+    },
+    {
+     "m": "rss",
+     "u": "https://www.cnb.cz/rss.xml",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "404"
+    },
+    {
+     "m": "rss",
+     "u": "https://www.cnb.cz/rss",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "404"
+    }
+   ]
+  },
+  "centcom.mil": {
+   "google_v_den": 0.7,
+   "strana": "US",
+   "goden": null,
+   "probovali": []
+  },
+  "bportugal.pt": {
+   "google_v_den": 0.7,
+   "strana": "PT",
+   "goden": null,
+   "probovali": []
+  },
+  "bmeia.gv.at": {
+   "google_v_den": 0.7,
+   "strana": "AT",
+   "goden": null,
+   "probovali": [
+    {
+     "m": "page",
+     "u": "https://www.bmeia.gv.at/en/european-foreign-policy/international-cultural-policy/news",
+     "robots": "есть",
+     "razresheno": false,
+     "otvet": "запрет robots.txt"
+    }
+   ]
+  },
+  "rbi.org.in": {
+   "google_v_den": 0.6,
+   "strana": "IN",
+   "goden": null,
+   "probovali": [
+    {
+     "m": "page",
+     "u": "https://rbi.org.in/scripts/AboutUsDisplay.aspx?pg=MediaKit.htm",
+     "robots": "нет файла",
+     "razresheno": true,
+     "otvet": "таймаут"
+    },
+    {
+     "m": "главная",
+     "u": "https://rbi.org.in/",
+     "robots": "",
+     "razresheno": true,
+     "otvet": "таймаут"
+    }
+   ]
+  },
+  "mofa.gov.sa": {
+   "google_v_den": 0.6,
+   "strana": "SA",
+   "goden": null,
+   "probovali": []
+  },
+  "mfa.gov.af": {
+   "google_v_den": 0.6,
+   "strana": "AF",
+   "goden": null,
+   "probovali": [
+    {
+     "m": "rss",
+     "u": "https://mfa.gov.af/feed/",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "200",
+     "strok": 0,
+     "s_datoy": 0,
+     "za_sutki": 0,
+     "za_3_dnya": 0,
+     "samaya_svezhaya_ch": null
+    },
+    {
+     "m": "rss",
+     "u": "https://mfa.gov.af/rss.xml",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "404"
+    },
+    {
+     "m": "rss",
+     "u": "https://mfa.gov.af/rss",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "200",
+     "strok": 0,
+     "s_datoy": 0,
+     "za_sutki": 0,
+     "za_3_dnya": 0,
+     "samaya_svezhaya_ch": null
+    },
+    {
+     "m": "page",
+     "u": "https://mfa.gov.af/",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "200",
+     "strok": 4,
+     "s_datoy": 1,
+     "za_sutki": 0,
+     "za_3_dnya": 0,
+     "samaya_svezhaya_ch": 1401.5
+    }
+   ]
+  },
+  "fiji.gov.fj": {
+   "google_v_den": 0.6,
+   "strana": "FJ",
+   "goden": null,
+   "probovali": []
+  },
+  "commerce.gov": {
+   "google_v_den": 0.6,
+   "strana": "US",
+   "goden": null,
+   "probovali": []
+  },
+  "belta.by": {
+   "google_v_den": 0.6,
+   "strana": "BY",
+   "goden": {
+    "m": "rss",
+    "u": "https://belta.by/rss",
+    "robots": "есть",
+    "razresheno": true,
+    "otvet": "200",
+    "strok": 30,
+    "s_datoy": 30,
+    "za_sutki": 30,
+    "za_3_dnya": 30,
+    "samaya_svezhaya_ch": 0.2
+   },
+   "probovali": [
+    {
+     "m": "rss",
+     "u": "https://belta.by/rss",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "200",
+     "strok": 30,
+     "s_datoy": 30,
+     "za_sutki": 30,
+     "za_3_dnya": 30,
+     "samaya_svezhaya_ch": 0.2
+    }
+   ]
+  },
+  "sana.sy": {
+   "google_v_den": 0.4,
+   "strana": "SY",
+   "goden": {
+    "m": "rss",
+    "u": "https://sana.sy/feed/",
+    "robots": "есть",
+    "razresheno": true,
+    "otvet": "200",
+    "strok": 150,
+    "s_datoy": 150,
+    "za_sutki": 150,
+    "za_3_dnya": 150,
+    "samaya_svezhaya_ch": 0.0
+   },
+   "probovali": [
+    {
+     "m": "rss",
+     "u": "https://sana.sy/feed/",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "200",
+     "strok": 150,
+     "s_datoy": 150,
+     "za_sutki": 150,
+     "za_3_dnya": 150,
+     "samaya_svezhaya_ch": 0.0
+    }
+   ]
+  },
+  "mfa.gov.jo": {
+   "google_v_den": 0.4,
+   "strana": "JO",
+   "goden": null,
+   "probovali": [
+    {
+     "m": "rss",
+     "u": "https://mfa.gov.jo/feed/",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "404"
+    },
+    {
+     "m": "rss",
+     "u": "https://mfa.gov.jo/rss.xml",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "404"
+    },
+    {
+     "m": "rss",
+     "u": "https://mfa.gov.jo/rss",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "404"
+    },
+    {
+     "m": "page",
+     "u": "https://mfa.gov.jo/",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "200",
+     "strok": 41,
+     "s_datoy": 5,
+     "za_sutki": 0,
+     "za_3_dnya": 0,
+     "samaya_svezhaya_ch": 225.5
+    }
+   ]
+  },
+  "kryeministria.al": {
+   "google_v_den": 0.4,
+   "strana": "AL",
+   "goden": null,
+   "probovali": [
+    {
+     "m": "rss",
+     "u": "https://www.kryeministria.al/feed/",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "403"
+    },
+    {
+     "m": "rss",
+     "u": "https://www.kryeministria.al/rss.xml",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "404"
+    },
+    {
+     "m": "rss",
+     "u": "https://www.kryeministria.al/rss",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "403"
+    },
+    {
+     "m": "page",
+     "u": "https://www.kryeministria.al/",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "200",
+     "strok": 17,
+     "s_datoy": 6,
+     "za_sutki": 0,
+     "za_3_dnya": 0,
+     "samaya_svezhaya_ch": 189.1
+    }
+   ]
+  },
+  "gov.sm": {
+   "google_v_den": 0.4,
+   "strana": "SM",
+   "goden": null,
+   "probovali": [
+    {
+     "m": "page",
+     "u": "https://www.gov.sm/pub2/GovSM/Archivio-notizie.html",
+     "robots": "не прочитан (таймаут)",
+     "razresheno": false,
+     "otvet": "правила сайта не прочитан (таймаут)"
+    }
+   ]
+  },
+  "dhs.gov": {
+   "google_v_den": 0.4,
+   "strana": "US",
+   "goden": {
+    "m": "page",
+    "u": "https://www.dhs.gov/news",
+    "robots": "есть",
+    "razresheno": true,
+    "otvet": "200",
+    "strok": 23,
+    "s_datoy": 6,
+    "za_sutki": 2,
+    "za_3_dnya": 2,
+    "samaya_svezhaya_ch": 9.6
+   },
+   "probovali": [
+    {
+     "m": "page",
+     "u": "https://www.dhs.gov/news",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "200",
+     "strok": 23,
+     "s_datoy": 6,
+     "za_sutki": 2,
+     "za_3_dnya": 2,
+     "samaya_svezhaya_ch": 9.6
+    }
+   ]
+  },
+  "wort.lu": {
+   "google_v_den": 0.3,
+   "strana": "LU",
+   "goden": null,
+   "probovali": [
+    {
+     "m": "главная",
+     "u": "https://www.wort.lu/",
+     "robots": "",
+     "razresheno": true,
+     "otvet": "403"
+    },
+    {
+     "m": "sitemap",
+     "u": "https://www.wort.lu/sitemap-news.xml",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "403"
+    }
+   ]
+  },
+  "stats.gov.cn": {
+   "google_v_den": 0.3,
+   "strana": "CN",
+   "goden": null,
+   "probovali": []
+  },
+  "report.az": {
+   "google_v_den": 0.3,
+   "strana": "AZ",
+   "goden": {
+    "m": "sitemap",
+    "u": "https://report.az/news-sitemap.xml",
+    "robots": "есть",
+    "razresheno": true,
+    "otvet": "200",
+    "strok": 150,
+    "s_datoy": 150,
+    "za_sutki": 150,
+    "za_3_dnya": 150,
+    "samaya_svezhaya_ch": 0
+   },
+   "probovali": [
+    {
+     "m": "rss",
+     "u": "https://report.az/en/rss/",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "403"
+    },
+    {
+     "m": "главная",
+     "u": "https://www.report.az/",
+     "robots": "",
+     "razresheno": true,
+     "otvet": "403"
+    },
+    {
+     "m": "sitemap",
+     "u": "https://report.az/news-sitemap.xml",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "200",
+     "strok": 150,
+     "s_datoy": 150,
+     "za_sutki": 150,
+     "za_3_dnya": 150,
+     "samaya_svezhaya_ch": 0
+    }
+   ]
+  },
+  "rbnz.govt.nz": {
+   "google_v_den": 0.3,
+   "strana": "NZ",
+   "goden": null,
+   "probovali": [
+    {
+     "m": "главная",
+     "u": "https://rbnz.govt.nz/",
+     "robots": "",
+     "razresheno": true,
+     "otvet": "403"
+    }
+   ]
+  },
+  "presidency.eg": {
+   "google_v_den": 0.3,
+   "strana": "EG",
+   "goden": null,
+   "probovali": [
+    {
+     "m": "page",
+     "u": "https://www.presidency.eg/en/قسم-الأخبار/أخبار-رئاسية/",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "200",
+     "strok": 7,
+     "s_datoy": 0,
+     "za_sutki": 0,
+     "za_3_dnya": 0,
+     "samaya_svezhaya_ch": null
+    },
+    {
+     "m": "rss",
+     "u": "https://www.presidency.eg/feed/",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "404"
+    },
+    {
+     "m": "rss",
+     "u": "https://www.presidency.eg/rss.xml",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "403"
+    },
+    {
+     "m": "rss",
+     "u": "https://www.presidency.eg/rss",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "200",
+     "strok": 0,
+     "s_datoy": 0,
+     "za_sutki": 0,
+     "za_3_dnya": 0,
+     "samaya_svezhaya_ch": null
+    }
+   ]
+  },
+  "pid.gov.pk": {
+   "google_v_den": 0.3,
+   "strana": "PK",
+   "goden": null,
+   "probovali": []
+  },
+  "mofa.gov.sy": {
+   "google_v_den": 0.3,
+   "strana": "SY",
+   "goden": null,
+   "probovali": []
+  },
+  "mofa.gov.kw": {
+   "google_v_den": 0.3,
+   "strana": "KW",
+   "goden": null,
+   "probovali": []
+  },
+  "mofa.gov.bd": {
+   "google_v_den": 0.3,
+   "strana": "BD",
+   "goden": null,
+   "probovali": [
+    {
+     "m": "rss",
+     "u": "https://mofa.gov.bd/feed/",
+     "robots": "нет файла",
+     "razresheno": true,
+     "otvet": "404"
+    },
+    {
+     "m": "rss",
+     "u": "https://mofa.gov.bd/rss.xml",
+     "robots": "нет файла",
+     "razresheno": true,
+     "otvet": "404"
+    },
+    {
+     "m": "rss",
+     "u": "https://mofa.gov.bd/rss",
+     "robots": "нет файла",
+     "razresheno": true,
+     "otvet": "404"
+    },
+    {
+     "m": "page",
+     "u": "https://mofa.gov.bd/",
+     "robots": "нет файла",
+     "razresheno": true,
+     "otvet": "200",
+     "strok": 32,
+     "s_datoy": 0,
+     "za_sutki": 0,
+     "za_3_dnya": 0,
+     "samaya_svezhaya_ch": null
+    }
+   ]
+  },
+  "mnd.go.kr": {
+   "google_v_den": 0.3,
+   "strana": "KR",
+   "goden": null,
+   "probovali": [
+    {
+     "m": "rss",
+     "u": "https://mnd.go.kr/feed/",
+     "robots": "есть",
+     "razresheno": false,
+     "otvet": "запрет robots.txt"
+    },
+    {
+     "m": "rss",
+     "u": "https://mnd.go.kr/rss.xml",
+     "robots": "есть",
+     "razresheno": false,
+     "otvet": "запрет robots.txt"
+    },
+    {
+     "m": "rss",
+     "u": "https://mnd.go.kr/rss",
+     "robots": "есть",
+     "razresheno": false,
+     "otvet": "запрет robots.txt"
+    },
+    {
+     "m": "page",
+     "u": "https://mnd.go.kr/",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "200",
+     "strok": 0,
+     "s_datoy": 0,
+     "za_sutki": 0,
+     "za_3_dnya": 0,
+     "samaya_svezhaya_ch": null
+    }
+   ]
+  },
+  "keystone-sda.ch": {
+   "google_v_den": 0.3,
+   "strana": "CH",
+   "goden": null,
+   "probovali": [
+    {
+     "m": "page",
+     "u": "https://www.keystone-sda.ch/en/news/communications",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "200",
+     "strok": 80,
+     "s_datoy": 80,
+     "za_sutki": 0,
+     "za_3_dnya": 0,
+     "samaya_svezhaya_ch": 177.5
+    },
+    {
+     "m": "rss",
+     "u": "https://www.keystone-sda.ch/feed/",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "404"
+    },
+    {
+     "m": "rss",
+     "u": "https://www.keystone-sda.ch/rss.xml",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "404"
+    },
+    {
+     "m": "rss",
+     "u": "https://www.keystone-sda.ch/rss",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "404"
+    }
+   ]
+  },
+  "idf.il": {
+   "google_v_den": 0.3,
+   "strana": "IL",
+   "goden": null,
+   "probovali": [
+    {
+     "m": "rss",
+     "u": "https://www.idf.il/feed/",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "404"
+    },
+    {
+     "m": "rss",
+     "u": "https://www.idf.il/rss.xml",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "404"
+    },
+    {
+     "m": "rss",
+     "u": "https://www.idf.il/rss",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "404"
+    },
+    {
+     "m": "page",
+     "u": "https://www.idf.il/",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "200",
+     "strok": 48,
+     "s_datoy": 0,
+     "za_sutki": 0,
+     "za_3_dnya": 0,
+     "samaya_svezhaya_ch": null
+    }
+   ]
+  },
+  "government.nl": {
+   "google_v_den": 0.3,
+   "strana": "NL",
+   "goden": null,
+   "probovali": [
+    {
+     "m": "page",
+     "u": "https://www.government.nl/",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "200",
+     "strok": 29,
+     "s_datoy": 13,
+     "za_sutki": 0,
+     "za_3_dnya": 0,
+     "samaya_svezhaya_ch": 177.5
+    },
+    {
+     "m": "rss",
+     "u": "https://www.government.nl/feed/",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "404"
+    },
+    {
+     "m": "rss",
+     "u": "https://www.government.nl/rss.xml",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "404"
+    },
+    {
+     "m": "rss",
+     "u": "https://www.government.nl/rss",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "404"
+    }
+   ]
+  },
+  "europeanwesternbalkans.com": {
+   "google_v_den": 0.3,
+   "strana": "RS",
+   "goden": {
+    "m": "rss",
+    "u": "https://europeanwesternbalkans.com/feed/",
+    "robots": "есть",
+    "razresheno": true,
+    "otvet": "200",
+    "strok": 10,
+    "s_datoy": 10,
+    "za_sutki": 1,
+    "za_3_dnya": 5,
+    "samaya_svezhaya_ch": 23.4
+   },
+   "probovali": [
+    {
+     "m": "rss",
+     "u": "https://europeanwesternbalkans.com/feed/",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "200",
+     "strok": 10,
+     "s_datoy": 10,
+     "za_sutki": 1,
+     "za_3_dnya": 5,
+     "samaya_svezhaya_ch": 23.4
+    }
+   ]
+  },
+  "euractiv.com": {
+   "google_v_den": 0.3,
+   "strana": "EU",
+   "goden": null,
+   "probovali": [
+    {
+     "m": "главная",
+     "u": "https://www.euractiv.com/",
+     "robots": "",
+     "razresheno": true,
+     "otvet": "403"
+    },
+    {
+     "m": "sitemap",
+     "u": "https://www.rapporteur.com/news-sitemap.xml",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "403"
+    }
+   ]
+  },
+  "en.mofa.gov.tw": {
+   "google_v_den": 0.3,
+   "strana": "TW",
+   "goden": {
+    "m": "page",
+    "u": "https://en.mofa.gov.tw/News.aspx?n=1328&sms=273",
+    "robots": "нет файла",
+    "razresheno": true,
+    "otvet": "200",
+    "strok": 30,
+    "s_datoy": 21,
+    "za_sutki": 0,
+    "za_3_dnya": 1,
+    "samaya_svezhaya_ch": 57.5
+   },
+   "probovali": [
+    {
+     "m": "page",
+     "u": "https://en.mofa.gov.tw/News.aspx?n=1328&sms=273",
+     "robots": "нет файла",
+     "razresheno": true,
+     "otvet": "200",
+     "strok": 30,
+     "s_datoy": 21,
+     "za_sutki": 0,
+     "za_3_dnya": 1,
+     "samaya_svezhaya_ch": 57.5
+    }
+   ]
+  },
+  "diplomatie.gouv.fr": {
+   "google_v_den": 0.3,
+   "strana": "FR",
+   "goden": null,
+   "probovali": [
+    {
+     "m": "page",
+     "u": "https://www.diplomatie.gouv.fr/en/press/news",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "200",
+     "strok": 31,
+     "s_datoy": 3,
+     "za_sutki": 0,
+     "za_3_dnya": 0,
+     "samaya_svezhaya_ch": 81.5
+    },
+    {
+     "m": "главная",
+     "u": "https://diplomatie.gouv.fr/",
+     "robots": "",
+     "razresheno": true,
+     "otvet": "нет связи: ConnectionError"
+    }
+   ]
+  },
+  "commission.europa.eu": {
+   "google_v_den": 0.3,
+   "strana": "EU",
+   "goden": null,
+   "probovali": [
+    {
+     "m": "page",
+     "u": "https://commission.europa.eu/news-and-media/news_en",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "200",
+     "strok": 30,
+     "s_datoy": 6,
+     "za_sutki": 0,
+     "za_3_dnya": 0,
+     "samaya_svezhaya_ch": 1029.5
+    },
+    {
+     "m": "rss",
+     "u": "https://commission.europa.eu/feed/",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "429"
+    },
+    {
+     "m": "rss",
+     "u": "https://commission.europa.eu/rss.xml",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "429"
+    },
+    {
+     "m": "rss",
+     "u": "https://commission.europa.eu/rss",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "429"
+    }
+   ]
+  },
+  "centralbank.ie": {
+   "google_v_den": 0.3,
+   "strana": "IE",
+   "goden": null,
+   "probovali": [
+    {
+     "m": "page",
+     "u": "https://www.centralbank.ie/news-media",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "200",
+     "strok": 80,
+     "s_datoy": 1,
+     "za_sutki": 0,
+     "za_3_dnya": 0,
+     "samaya_svezhaya_ch": 22329.5
+    },
+    {
+     "m": "rss",
+     "u": "https://www.centralbank.ie/feed/",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "404"
+    },
+    {
+     "m": "rss",
+     "u": "https://www.centralbank.ie/rss.xml",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "404"
+    },
+    {
+     "m": "rss",
+     "u": "https://www.centralbank.ie/rss",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "404"
+    }
+   ]
+  },
+  "bok.or.kr": {
+   "google_v_den": 0.3,
+   "strana": "KR",
+   "goden": null,
+   "probovali": []
+  },
+  "bankofengland.co.uk": {
+   "google_v_den": 0.3,
+   "strana": "GB",
+   "goden": {
+    "m": "rss",
+    "u": "https://www.bankofengland.co.uk/rss/news",
+    "robots": "есть",
+    "razresheno": true,
+    "otvet": "200",
+    "strok": 50,
+    "s_datoy": 50,
+    "za_sutki": 1,
+    "za_3_dnya": 3,
+    "samaya_svezhaya_ch": 19.5
+   },
+   "probovali": [
+    {
+     "m": "rss",
+     "u": "https://www.bankofengland.co.uk/rss/news",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "200",
+     "strok": 50,
+     "s_datoy": 50,
+     "za_sutki": 1,
+     "za_3_dnya": 3,
+     "samaya_svezhaya_ch": 19.5
+    }
+   ]
+  },
+  "aa.com.tr": {
+   "google_v_den": 0.3,
+   "strana": "TR",
+   "goden": {
+    "m": "rss",
+    "u": "https://www.aa.com.tr/en/rss/default?cat=guncel",
+    "robots": "есть",
+    "razresheno": true,
+    "otvet": "200",
+    "strok": 30,
+    "s_datoy": 30,
+    "za_sutki": 30,
+    "za_3_dnya": 30,
+    "samaya_svezhaya_ch": 0.1
+   },
+   "probovali": [
+    {
+     "m": "rss",
+     "u": "https://www.aa.com.tr/en/rss/default?cat=guncel",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "200",
+     "strok": 30,
+     "s_datoy": 30,
+     "za_sutki": 30,
+     "za_3_dnya": 30,
+     "samaya_svezhaya_ch": 0.1
+    }
+   ]
+  },
+  "timor-leste.gov.tl": {
+   "google_v_den": 0.1,
+   "strana": "TL",
+   "goden": null,
+   "probovali": []
+  },
+  "thelocal.at": {
+   "google_v_den": 0.1,
+   "strana": "AT",
+   "goden": {
+    "m": "rss",
+    "u": "https://feeds.thelocal.com/rss/at",
+    "robots": "есть",
+    "razresheno": true,
+    "otvet": "200",
+    "strok": 20,
+    "s_datoy": 20,
+    "za_sutki": 3,
+    "za_3_dnya": 6,
+    "samaya_svezhaya_ch": 1.4
+   },
+   "probovali": [
+    {
+     "m": "rss",
+     "u": "https://feeds.thelocal.com/rss/at",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "200",
+     "strok": 20,
+     "s_datoy": 20,
+     "za_sutki": 3,
+     "za_3_dnya": 6,
+     "samaya_svezhaya_ch": 1.4
+    }
+   ]
+  },
+  "thaigov.go.th": {
+   "google_v_den": 0.1,
+   "strana": "TH",
+   "goden": null,
+   "probovali": []
+  },
+  "tatoli.tl": {
+   "google_v_den": 0.1,
+   "strana": "TL",
+   "goden": {
+    "m": "rss",
+    "u": "https://tatoli.tl/feed/",
+    "robots": "есть",
+    "razresheno": true,
+    "otvet": "200",
+    "strok": 10,
+    "s_datoy": 10,
+    "za_sutki": 0,
+    "za_3_dnya": 10,
+    "samaya_svezhaya_ch": 24.4
+   },
+   "probovali": [
+    {
+     "m": "rss",
+     "u": "https://tatoli.tl/feed/",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "200",
+     "strok": 10,
+     "s_datoy": 10,
+     "za_sutki": 0,
+     "za_3_dnya": 10,
+     "samaya_svezhaya_ch": 24.4
+    }
+   ]
+  },
+  "quirinale.it": {
+   "google_v_den": 0.1,
+   "strana": "IT",
+   "goden": null,
+   "probovali": [
+    {
+     "m": "page",
+     "u": "https://www.quirinale.it/ricerca/notizie",
+     "robots": "не прочитан (403)",
+     "razresheno": false,
+     "otvet": "правила сайта не прочитан (403)"
+    }
+   ]
+  },
+  "president.uz": {
+   "google_v_den": 0.1,
+   "strana": "UZ",
+   "goden": null,
+   "probovali": [
+    {
+     "m": "page",
+     "u": "https://president.uz/en/lists/news",
+     "robots": "не прочитан (403)",
+     "razresheno": false,
+     "otvet": "правила сайта не прочитан (403)"
+    }
+   ]
+  },
+  "president.ee": {
+   "google_v_den": 0.1,
+   "strana": "EE",
+   "goden": {
+    "m": "rss",
+    "u": "https://president.ee/rss-feeds/rss.xml",
+    "robots": "есть",
+    "razresheno": true,
+    "otvet": "200",
+    "strok": 100,
+    "s_datoy": 100,
+    "za_sutki": 0,
+    "za_3_dnya": 6,
+    "samaya_svezhaya_ch": 26.0
+   },
+   "probovali": [
+    {
+     "m": "rss",
+     "u": "https://president.ee/rss-feeds/rss.xml",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "200",
+     "strok": 100,
+     "s_datoy": 100,
+     "za_sutki": 0,
+     "za_3_dnya": 6,
+     "samaya_svezhaya_ch": 26.0
+    }
+   ]
+  },
+  "ochaopt.org": {
+   "google_v_den": 0.1,
+   "strana": "PS",
+   "goden": {
+    "m": "page",
+    "u": "https://www.ochaopt.org/page/updates",
+    "robots": "есть",
+    "razresheno": true,
+    "otvet": "200",
+    "strok": 12,
+    "s_datoy": 9,
+    "za_sutki": 0,
+    "za_3_dnya": 1,
+    "samaya_svezhaya_ch": 57.5
+   },
+   "probovali": [
+    {
+     "m": "page",
+     "u": "https://www.ochaopt.org/page/updates",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "200",
+     "strok": 12,
+     "s_datoy": 9,
+     "za_sutki": 0,
+     "za_3_dnya": 1,
+     "samaya_svezhaya_ch": 57.5
+    }
+   ]
+  },
+  "mofa.gov.vn": {
+   "google_v_den": 0.1,
+   "strana": "VN",
+   "goden": {
+    "m": "page",
+    "u": "https://mofa.gov.vn/",
+    "robots": "есть",
+    "razresheno": true,
+    "otvet": "200",
+    "strok": 41,
+    "s_datoy": 15,
+    "za_sutki": 0,
+    "za_3_dnya": 7,
+    "samaya_svezhaya_ch": 33.5
+   },
+   "probovali": [
+    {
+     "m": "rss",
+     "u": "https://mofa.gov.vn/feed/",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "404"
+    },
+    {
+     "m": "rss",
+     "u": "https://mofa.gov.vn/rss.xml",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "404"
+    },
+    {
+     "m": "rss",
+     "u": "https://mofa.gov.vn/rss",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "404"
+    },
+    {
+     "m": "page",
+     "u": "https://mofa.gov.vn/",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "200",
+     "strok": 41,
+     "s_datoy": 15,
+     "za_sutki": 0,
+     "za_3_dnya": 7,
+     "samaya_svezhaya_ch": 33.5
+    }
+   ]
+  },
+  "mofa.gov.np": {
+   "google_v_den": 0.1,
+   "strana": "NP",
+   "goden": {
+    "m": "page",
+    "u": "https://mofa.gov.np/content/1732/press-release-2026-01-07/",
+    "robots": "есть",
+    "razresheno": true,
+    "otvet": "200",
+    "strok": 80,
+    "s_datoy": 17,
+    "za_sutki": 0,
+    "za_3_dnya": 1,
+    "samaya_svezhaya_ch": 57.5
+   },
+   "probovali": [
+    {
+     "m": "page",
+     "u": "https://mofa.gov.np/content/1732/press-release-2026-01-07/",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "200",
+     "strok": 80,
+     "s_datoy": 17,
+     "za_sutki": 0,
+     "za_3_dnya": 1,
+     "samaya_svezhaya_ch": 57.5
+    }
+   ]
+  },
+  "mfat.govt.nz": {
+   "google_v_den": 0.1,
+   "strana": "NZ",
+   "goden": null,
+   "probovali": [
+    {
+     "m": "page",
+     "u": "https://www.mfat.govt.nz:443/en",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "200",
+     "strok": 0,
+     "s_datoy": 0,
+     "za_sutki": 0,
+     "za_3_dnya": 0,
+     "samaya_svezhaya_ch": null
+    },
+    {
+     "m": "rss",
+     "u": "https://mfat.govt.nz/feed/",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "404"
+    },
+    {
+     "m": "rss",
+     "u": "https://mfat.govt.nz/rss.xml",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "404"
+    },
+    {
+     "m": "rss",
+     "u": "https://mfat.govt.nz/rss",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "404"
+    }
+   ]
+  },
+  "issafrica.org": {
+   "google_v_den": 0.1,
+   "strana": "AFR",
+   "goden": null,
+   "probovali": [
+    {
+     "m": "page",
+     "u": "https://issafrica.org/media",
+     "robots": "нет файла",
+     "razresheno": true,
+     "otvet": "200",
+     "strok": 6,
+     "s_datoy": 0,
+     "za_sutki": 0,
+     "za_3_dnya": 0,
+     "samaya_svezhaya_ch": null
+    },
+    {
+     "m": "rss",
+     "u": "https://www.issafrica.org/feed/",
+     "robots": "нет файла",
+     "razresheno": true,
+     "otvet": "200",
+     "strok": 0,
+     "s_datoy": 0,
+     "za_sutki": 0,
+     "za_3_dnya": 0,
+     "samaya_svezhaya_ch": null
+    },
+    {
+     "m": "rss",
+     "u": "https://www.issafrica.org/rss.xml",
+     "robots": "нет файла",
+     "razresheno": true,
+     "otvet": "200",
+     "strok": 0,
+     "s_datoy": 0,
+     "za_sutki": 0,
+     "za_3_dnya": 0,
+     "samaya_svezhaya_ch": null
+    },
+    {
+     "m": "rss",
+     "u": "https://www.issafrica.org/rss",
+     "robots": "нет файла",
+     "razresheno": true,
+     "otvet": "200",
+     "strok": 0,
+     "s_datoy": 0,
+     "za_sutki": 0,
+     "za_3_dnya": 0,
+     "samaya_svezhaya_ch": null
+    }
+   ]
+  },
+  "indianexpress.com": {
+   "google_v_den": 0.1,
+   "strana": "IN",
+   "goden": null,
+   "probovali": [
+    {
+     "m": "rss",
+     "u": "https://indianexpress.com/section/india/feed/",
+     "robots": "не прочитан (403)",
+     "razresheno": false,
+     "otvet": "правила сайта не прочитан (403)"
+    }
+   ]
+  },
+  "imo.org": {
+   "google_v_den": 0.1,
+   "strana": "MKT",
+   "goden": null,
+   "probovali": [
+    {
+     "m": "page",
+     "u": "https://www.imo.org/en/MediaCentre/Pages/default.aspx",
+     "robots": "не прочитан (нет связи: TooManyRedirects)",
+     "razresheno": false,
+     "otvet": "правила сайта не прочитан (нет связи: TooManyRedirects)"
+    }
+   ]
+  },
+  "govern.ad": {
+   "google_v_den": 0.1,
+   "strana": "AD",
+   "goden": null,
+   "probovali": [
+    {
+     "m": "page",
+     "u": "https://www.govern.ad/ca/actualitat",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "200",
+     "strok": 36,
+     "s_datoy": 0,
+     "za_sutki": 0,
+     "za_3_dnya": 0,
+     "samaya_svezhaya_ch": null
+    },
+    {
+     "m": "rss",
+     "u": "https://www.govern.ad/feed/",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "404"
+    },
+    {
+     "m": "rss",
+     "u": "https://www.govern.ad/rss.xml",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "404"
+    },
+    {
+     "m": "rss",
+     "u": "https://www.govern.ad/rss",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "404"
+    }
+   ]
+  },
+  "foreignminister.gov.au": {
+   "google_v_den": 0.1,
+   "strana": "AU",
+   "goden": null,
+   "probovali": []
+  },
+  "energy.gov": {
+   "google_v_den": 0.1,
+   "strana": "US",
+   "goden": {
+    "m": "rss",
+    "u": "https://www.energy.gov/feed/",
+    "robots": "есть",
+    "razresheno": true,
+    "otvet": "200",
+    "strok": 10,
+    "s_datoy": 10,
+    "za_sutki": 1,
+    "za_3_dnya": 2,
+    "samaya_svezhaya_ch": 12.8
+   },
+   "probovali": [
+    {
+     "m": "rss",
+     "u": "https://www.energy.gov/feed/",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "200",
+     "strok": 10,
+     "s_datoy": 10,
+     "za_sutki": 1,
+     "za_3_dnya": 2,
+     "samaya_svezhaya_ch": 12.8
+    }
+   ]
+  },
+  "en.tatoli.tl": {
+   "google_v_den": 0.1,
+   "strana": "TL",
+   "goden": {
+    "m": "rss",
+    "u": "https://en.tatoli.tl/feed/",
+    "robots": "есть",
+    "razresheno": true,
+    "otvet": "200",
+    "strok": 10,
+    "s_datoy": 10,
+    "za_sutki": 0,
+    "za_3_dnya": 8,
+    "samaya_svezhaya_ch": 26.5
+   },
+   "probovali": [
+    {
+     "m": "rss",
+     "u": "https://en.tatoli.tl/feed/",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "200",
+     "strok": 10,
+     "s_datoy": 10,
+     "za_sutki": 0,
+     "za_3_dnya": 8,
+     "samaya_svezhaya_ch": 26.5
+    }
+   ]
+  },
+  "eia.gov": {
+   "google_v_den": 0.1,
+   "strana": "MKT",
+   "goden": null,
+   "probovali": [
+    {
+     "m": "rss",
+     "u": "https://www.eia.gov/rss/todayinenergy.xml",
+     "robots": "есть",
+     "razresheno": false,
+     "otvet": "запрет robots.txt"
+    },
+    {
+     "m": "rss",
+     "u": "https://www.eia.gov/rss/press_rss.xml",
+     "robots": "есть",
+     "razresheno": false,
+     "otvet": "запрет robots.txt"
+    },
+    {
+     "m": "rss",
+     "u": "https://www.eia.gov/feed/",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "404"
+    },
+    {
+     "m": "rss",
+     "u": "https://www.eia.gov/rss.xml",
+     "robots": "есть",
+     "razresheno": false,
+     "otvet": "запрет robots.txt"
+    },
+    {
+     "m": "rss",
+     "u": "https://www.eia.gov/rss",
+     "robots": "есть",
+     "razresheno": false,
+     "otvet": "запрет robots.txt"
+    }
+   ]
+  },
+  "difesa.it": {
+   "google_v_den": 0.1,
+   "strana": "IT",
+   "goden": null,
+   "probovali": []
+  },
+  "dfat.gov.au": {
+   "google_v_den": 0.1,
+   "strana": "AU",
+   "goden": null,
+   "probovali": []
+  },
+  "defense.gouv.fr": {
+   "google_v_den": 0.1,
+   "strana": "FR",
+   "goden": null,
+   "probovali": [
+    {
+     "m": "rss",
+     "u": "https://defense.gouv.fr/feed/",
+     "robots": "нет файла",
+     "razresheno": true,
+     "otvet": "200",
+     "strok": 0,
+     "s_datoy": 0,
+     "za_sutki": 0,
+     "za_3_dnya": 0,
+     "samaya_svezhaya_ch": null
+    },
+    {
+     "m": "rss",
+     "u": "https://defense.gouv.fr/rss.xml",
+     "robots": "нет файла",
+     "razresheno": true,
+     "otvet": "200",
+     "strok": 0,
+     "s_datoy": 0,
+     "za_sutki": 0,
+     "za_3_dnya": 0,
+     "samaya_svezhaya_ch": null
+    },
+    {
+     "m": "rss",
+     "u": "https://defense.gouv.fr/rss",
+     "robots": "нет файла",
+     "razresheno": true,
+     "otvet": "200",
+     "strok": 0,
+     "s_datoy": 0,
+     "za_sutki": 0,
+     "za_3_dnya": 0,
+     "samaya_svezhaya_ch": null
+    },
+    {
+     "m": "page",
+     "u": "https://defense.gouv.fr/",
+     "robots": "нет файла",
+     "razresheno": true,
+     "otvet": "200",
+     "strok": 0,
+     "s_datoy": 0,
+     "za_sutki": 0,
+     "za_3_dnya": 0,
+     "samaya_svezhaya_ch": null
+    }
+   ]
+  },
+  "defensa.gob.es": {
+   "google_v_den": 0.1,
+   "strana": "ES",
+   "goden": {
+    "m": "page",
+    "u": "https://www.defensa.gob.es/gabinete/notasPrensa/",
+    "robots": "есть",
+    "razresheno": true,
+    "otvet": "200",
+    "strok": 58,
+    "s_datoy": 41,
+    "za_sutki": 0,
+    "za_3_dnya": 1,
+    "samaya_svezhaya_ch": 57.5
+   },
+   "probovali": [
+    {
+     "m": "page",
+     "u": "https://www.defensa.gob.es/gabinete/notasPrensa/",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "200",
+     "strok": 58,
+     "s_datoy": 41,
+     "za_sutki": 0,
+     "za_3_dnya": 1,
+     "samaya_svezhaya_ch": 57.5
+    }
+   ]
+  },
+  "csrc.gov.cn": {
+   "google_v_den": 0.1,
+   "strana": "CN",
+   "goden": null,
+   "probovali": []
+  },
+  "chinanews.com.cn": {
+   "google_v_den": 0.1,
+   "strana": "CN",
+   "goden": null,
+   "probovali": []
+  },
+  "auswaertiges-amt.de": {
+   "google_v_den": 0.1,
+   "strana": "DE",
+   "goden": null,
+   "probovali": [
+    {
+     "m": "page",
+     "u": "https://www.auswaertiges-amt.de/en/newsroom/news",
+     "robots": "нет файла",
+     "razresheno": true,
+     "otvet": "400"
+    },
+    {
+     "m": "главная",
+     "u": "https://www.auswaertiges-amt.de/",
+     "robots": "",
+     "razresheno": true,
+     "otvet": "400"
+    }
+   ]
+  },
+  "anp.nl": {
+   "google_v_den": 0.1,
+   "strana": "NL",
+   "goden": {
+    "m": "page",
+    "u": "https://www.anp.nl/",
+    "robots": "есть",
+    "razresheno": true,
+    "otvet": "200",
+    "strok": 8,
+    "s_datoy": 1,
+    "za_sutki": 0,
+    "za_3_dnya": 1,
+    "samaya_svezhaya_ch": 33.5
+   },
+   "probovali": [
+    {
+     "m": "page",
+     "u": "https://www.anp.nl/",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "200",
+     "strok": 8,
+     "s_datoy": 1,
+     "za_sutki": 0,
+     "za_3_dnya": 1,
+     "samaya_svezhaya_ch": 33.5
+    }
+   ]
+  },
+  "akorda.kz": {
+   "google_v_den": 0.1,
+   "strana": "KZ",
+   "goden": {
+    "m": "rss",
+    "u": "https://www.akorda.kz/en/rss",
+    "robots": "есть",
+    "razresheno": true,
+    "otvet": "200",
+    "strok": 10,
+    "s_datoy": 10,
+    "za_sutki": 0,
+    "za_3_dnya": 4,
+    "samaya_svezhaya_ch": 40.1
+   },
+   "probovali": [
+    {
+     "m": "rss",
+     "u": "https://www.akorda.kz/en/rss",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "200",
+     "strok": 10,
+     "s_datoy": 10,
+     "za_sutki": 0,
+     "za_3_dnya": 4,
+     "samaya_svezhaya_ch": 40.1
+    },
+    {
+     "m": "page",
+     "u": "https://www.akorda.kz/en/events",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "200",
+     "strok": 20,
+     "s_datoy": 10,
+     "za_sutki": 0,
+     "za_3_dnya": 3,
+     "samaya_svezhaya_ch": 57.5
+    }
+   ]
+  }
+ }
+}
