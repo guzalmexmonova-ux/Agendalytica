@@ -2307,27 +2307,76 @@
    ]
   },
   "2026-12-25": {
-   "prohodov": 1,
+   "prohodov": 2,
    "novye": {
     "belta.by": {
-     "belta.by/sport/view/sbornaja-mchs-belarusi-oderzhala-pobedu-v-prednovogodnem-hokkejnom-turnire-na-krasnoj-ploschadi-817240-2026": "Сборная МЧС Беларуси одержала победу в предновогоднем хоккейном турнире на Красной площади"
+     "belta.by/sport/view/sbornaja-mchs-belarusi-oderzhala-pobedu-v-prednovogodnem-hokkejnom-turnire-na-krasnoj-ploschadi-817240-2026": "Сборная МЧС Беларуси одержала победу в предновогоднем хоккейном турнире на Красной площади",
+     "belta.by/society/view/za-schet-chego-v-belarusi-razvivaetsja-meditsinskij-turizm-rasskazal-doktor-meditsinskih-nauk-817244-2026": "За счет чего в Беларуси развивается медицинский туризм, рассказал доктор медицинских наук",
+     "belta.by/society/view/tsihaja-noch-svjataja-noch-katoliki-belarusi-prazdnujut-rozhdestvo-hristovo-817243-2026": "\"Ціхая ноч, святая ноч...\" Католики Беларуси празднуют Рождество Христово",
+     "belta.by/society/view/mozhet-li-ii-sozdat-universalnoe-lekarstvo-ot-raka-otvetil-ekspert-817242-2026": "Может ли ИИ создать универсальное лекарство от рака? Ответил эксперт",
+     "belta.by/society/view/otvlech-ot-gadzhetov-chem-militsija-zajmet-podrostkov-na-zimnih-kanikulah-817241-2026": "Отвлечь от гаджетов. Чем милиция займет подростков на зимних каникулах"
     },
     "report.az": {
      "report.az/en/other-countries/western-oil-majors-profits-expected-to-top-200-billion-as-iran-war-lifts-energy-prices": "Western oil majors' profits expected to top $200 billion as Iran war lifts energy prices",
      "report.az/region-xeberleri/turkiyede-12-sagird-temizlik-vasitelerinden-zeherlenib": "Türkiyədə təmizlik vasitələri 12 şagirdin zəhərlənməsinə səbəb olub",
      "report.az/ru/drugie-strany/pri-udare-bpla-po-dvum-avtomobilyam-v-irake-pogibli-pyat-chelovek": "При ударе БПЛА по двум автомобилям в Ираке погибли пять человек",
      "report.az/ru/v-regione/ksir-zayavil-o-privodnenii-amerikanskogo-bespilotnika-mq-9-reaper-v-persidskom-zalive": "КСИР заявил о приводнении американского беспилотника MQ-9 Reaper в Персидском заливе",
-     "report.az/diger-olkeler/iranla-muharibe-qerb-neft-sirketlerinin-menfeetini-218-milyard-dollara-qeder-artiracaq": "İranla müharibə Qərb neft şirkətlərinin mənfəətini 218 milyard dollara qədər artıracaq"
+     "report.az/diger-olkeler/iranla-muharibe-qerb-neft-sirketlerinin-menfeetini-218-milyard-dollara-qeder-artiracaq": "İranla müharibə Qərb neft şirkətlərinin mənfəətini 218 milyard dollara qədər artıracaq",
+     "report.az/en/religion/catholics-around-the-world-celebrate-christmas": "Catholics around the world celebrate Christmas",
+     "report.az/ru/drugie-strany/tramp-zayavil-chto-v-blizhajshie-nedeli-reshit-vopros-o-voennoj-operacii-protiv-kuby": "Трамп заявил, что в ближайшие недели решит вопрос о военной операции против Кубы",
+     "report.az/en/domestic-politics/two-years-since-azerbaijan-airlines-flight-j2-8243-crashed-near-aktau": "Two years since Azerbaijan Airlines Flight J2-8243 crashed near Aktau",
+     "report.az/dini-xeberler/bu-gun-dunya-katolikleri-milad-bayramini-qeyd-edir2512": "Bu gün dünya katolikləri Milad bayramını qeyd edir",
+     "report.az/ru/vnutrennyaya-politika/segodnya-vtoraya-godovshina-krusheniya-samoleta-azal": "Сегодня вторая годовщина крушения самолета AZAL",
+     "report.az/daxili-siyaset/bu-gun-azal-teyyaresinin-qezaya-ugramasinin-ikinci-ildonumudur": "Bu gün AZAL təyyarəsinin qəzaya uğramasının ikinci ildönümüdür",
+     "report.az/ru/v-regione/v-postradavshij-ot-zemletryaseniya-rajon-turcii-napravili-230-zhilyh-kontejnerov": "В пострадавший от землетрясения район Турции направили 230 жилых контейнеров",
+     "report.az/en/other-countries/us-democrats-vow-to-oppose-military-intervention-in-cuba": "US Democrats vow to oppose military intervention in Cuba",
+     "report.az/diger-olkeler/xelife-haftar-liviyanin-milli-ordusuna-komandanligi-oglu-seddama-tehvil-verib": "Xəlifə Haftar Liviyanın Milli Ordusuna komandanlığı oğlu Səddama təhvil verib",
+     "report.az/ru/drugie-strany/halifa-haftar-peredal-komandovanie-livijskoj-armiej-synu-saddamu": "Халифа Хафтар передал командование Ливийской армией сыну Саддаму",
+     "report.az/region-xeberleri/turkiyede-zelzele-bolgesine-230-yasayis-konteyneri-gonderilib": "Türkiyədə zəlzələ bölgəsinə 230 yaşayış konteyneri göndərilib",
+     "report.az/en/other-countries/drone-strike-hits-vehicles-believed-to-belong-to-kataib-hezbollah-killing-five": "Drone strike hits vehicles believed to belong to Kataib Hezbollah, killing five",
+     "report.az/diger-olkeler/ft-demokratlar-abs-nin-kubaya-qarsi-istenilen-herbi-emeliyyatinin-eleyhine-cixis-edecekler": "FT: Demokratlar ABŞ-nin Kubaya qarşı istənilən hərbi əməliyyatının əleyhinə çıxış edəcəklər",
+     "report.az/ru/v-regione/v-turcii-12-uchashihsya-liceya-otravilis-chistyashimi-sredstvami": "В Турции 12 учащихся лицея отравились чистящими средствами",
+     "report.az/ru/drugie-strany/ft-demokraty-vystupayut-protiv-kakih-libo-voennyh-dejstvij-ssha-na-kube": "FT: Демократы выступают против каких-либо военных действий США на Кубе",
+     "report.az/diger-olkeler/iraqda-pua-hucumu-neticesinde-bes-nefer-olub": "İraqda PUA hücumu nəticəsində beş nəfər ölüb"
     },
     "aa.com.tr": {
-     "aa.com.tr/en/science-technology/china-announces-8-space-missions-for-2027-including-2-lunar-missions/4170383": "China announces 8 space missions for 2027, including 2 lunar missions"
+     "aa.com.tr/en/science-technology/china-announces-8-space-missions-for-2027-including-2-lunar-missions/4170383": "China announces 8 space missions for 2027, including 2 lunar missions",
+     "aa.com.tr/en/science-technology/data-of-11m-people-compromised-in-singapore-health-group-cyberattack/4170430": "Data of 1.1M people compromised in Singapore health group cyberattack",
+     "aa.com.tr/en/americas/deadly-winter-storm-disrupts-christmas-travel-across-us/4170427": "Deadly winter storm disrupts Christmas travel across US",
+     "aa.com.tr/en/science-technology/dutch-court-bans-sales-of-meta-s-camera-equipped-smart-glasses/4170429": "Dutch court bans sales of Meta’s camera-equipped smart glasses",
+     "aa.com.tr/en/americas/trump-says-us-to-decide-in-coming-weeks-on-possible-military-action-against-cuba/4170425": "US to decide in coming weeks on military action against Cuba: Trump"
+    },
+    "upi.com": {
+     "upi.com/top_news/us/2026/12/24/asian-stock-markets-santa-claus-rally/9811798140122": "U.S. stock markets up on 'Santa Claus rally' in shortened week",
+     "upi.com/top_news/us/2026/12/24/abdul-el-sayed-wall-street-journal-libel/8671798139624": "El-Sayed accuses WSJ of libel over 'slaughter of Jews' opinion piece"
+    },
+    "irna.ir": {
+     "en.irna.ir/news/86358378/iran-brings-down-us-mq-9-drone-over-persian-gulf": "Iran brings down US MQ-9 Drone over Persian Gulf",
+     "en.irna.ir/news/86358375/araghchi-no-justification-can-exempt-those-responsible-for-minab": "Araghchi: No justification can exempt those responsible for Minab crime from accountability",
+     "en.irna.ir/news/86358371/us-convicted-to-pay-over-200-million-in-compensation-to-iran": "US convicted to pay over $200 million in compensation to Iran"
+    },
+    "pa.media": {
+     "pressassociation.com/wire/kate-says-need-for-connection-never-greater-in-christmas-20e48b26-c010-40a9-be3b-ddc7fa68348a": "News Kate says need for connection ‘never greater’ in Christmas message The Princess of Wales and her family celebrated the spirit of Christmas at her annual ca"
+    },
+    "efe.com": {
+     "efe.com/espana/2026-12-24/felipe-vi-pide-respeto-concordia-nueva-legislatura-pacto-convivencia": "El rey Felipe VI apela a un pacto de convivencia y pide respeto y concordia para esta legislatura",
+     "efe.com/espana/2026-12-24/rey-inicia-mensaje-recordando-sufrimiento-accidentes-trenes-ceuta": "El rey inicia su mensaje recordando el sufrimiento por los accidentes de trenes y Ceuta",
+     "efe.com/navarra/2026-12-24/pamplona-llena-las-calles-para-recibir-a-olentzero-en-el-tradicional-desfile": "Pamplona llena las calles para recibir a Olentzero en el tradicional desfile",
+     "efe.com/mundo/2026-12-24/gobierno-chile-demanda-empresa-contaminacion-rio-mapocho": "El Gobierno de Chile anuncia demanda contra Anglo American por contaminación del río Mapocho",
+     "efe.com/economia/2026-12-24/trump-firma-ley-chips-avanzados-china-estados-unidos": "Trump asegura que promulgará la ley de chips a pesar de la oposición de China"
+    },
+    "sana.sy": {
+     "sana.sy/governorates/homs/2674502": "بعد مطالبات من الاهالي.. وزارة الدفاع تبدأ بإنشاء جسر حربي بريف حمص الغربي",
+     "sana.sy/locals/2674510": "دير الزور.. واردات الفرات ترتفع لـ 1000 متر مكعب بالثانية والتدفق ضمن الحدود الآمنة",
+     "sana.sy/governorates/damascus/2674511": "محافظة دمشق تعرض تفاصيل مشروع “بوابة دمشق” لإعادة إعمار جوبر والقابون"
     }
    },
    "otkazy": {
-    "azertag.az": 1
+    "azertag.az": 2
    },
    "vremya": [
-    "00:20"
+    "00:20",
+    "01:21"
    ],
    "daty_google": {
     "upi.com/korea-regional-review/directors-corner/korean-news-commentary-2026-12-24": "",
@@ -2336,46 +2385,134 @@
     "canada.ca/en/immigration-refugees-citizenship/corporate/accessibility/progress-reports/progress-report-2026.html": "2026-12-24",
     "bssnews.net/special-stories/460253": "",
     "app.com.pk/national/gilani-extends-christmas-greetings-to-christian-community-worldwide": "",
-    "app.com.pk/national/pm-greets-christians-reaffirms-commitment-to-minority-rights": ""
+    "app.com.pk/national/pm-greets-christians-reaffirms-commitment-to-minority-rights": "",
+    "english.wafa.ps/pages/details/178101": "",
+    "sec.gov/archives/edgar/data/93410/000009341026000217/0000093410-26-000217-index.htm": "2026-12-21",
+    "borneobulletin.com.bn/brunei-runner-continues-record-breaking-progress": "",
+    "saba.ye/en/news3867522.htm": "",
+    "borneobulletin.com.bn/financial-institutions-vigilance-strengthened-amid-cybersecurity-incidents": "",
+    "en.irna.ir/news/86358378/iran-brings-down-us-mq-9-drone-over-persian-gulf": "",
+    "washingtontimes.com/news/2026/dec/24/army-testing-autonomous-drone-supply-ship-caribbean-amid-tension-cuba": "",
+    "english.wafa.ps/pages/details/178100": "",
+    "en.irna.ir/news/86358371/us-convicted-to-pay-over-200-million-in-compensation-to-iran": "",
+    "bna.bh/en/interiorministryorganisesbahrainpoliceparadeatheritagevillage.aspx": "",
+    "upi.com/top_news/us/2026/12/24/asian-stock-markets-santa-claus-rally/9811798140122": "",
+    "saba.ye/en/news3867507.htm": "",
+    "upi.com/top_news/us/2026/12/24/abdul-el-sayed-wall-street-journal-libel/8671798139624": "",
+    "washingtontimes.com/news/2026/dec/24/bruce-willis-no-longer-say-iconic-die-hard-cowboy-line-dementia": "",
+    "bssnews.net/news-flash/460150": "",
+    "data.bls.gov/cew/apps/bls_naics/v3/bls_naics_app.htm": "",
+    "spa.gov.sa/en/n2764542": "",
+    "app.com.pk/photos-section/pakistan-high-commission-london-hosted-a-commemorative-event-titled-jinnah-in-britain-people-places-legacy-at-the-pakistan-high-commission-in-london-to-mark-the-150th-bi": "",
+    "app.com.pk/photos-section/embassy-of-the-islamic-republic-of-pakistan-in-riyadh-kingdom-of-saudi-arabia-organized-an-exhibition-of-historic-photos-of-quaid-e-azam-muhammad-ali-jinnah-on-his-150th-birth-anniversary": "",
+    "spa.gov.sa/en/n2764536": "",
+    "bna.bh/en/northerngovernorchairsfourthcoordinationcouncilmeeting.aspx": "",
+    "aapnews.aap.com.au/news/mysterious-bat-raves-filmed-in-australian-cave": "2026-12-24"
    },
    "staryo": {
-    "data_naydena": 1,
+    "data_naydena": 3,
     "starshe_3_dney": 0,
-    "bez_daty": 6
+    "bez_daty": 26
    },
-   "google_segodnya": 11,
+   "google_segodnya": 50,
    "po_regionam": {
-    "США": {
-     "google": 3,
-     "nashli_napryamuyu": 0
-    },
     "БВ": {
-     "google": 2,
+     "google": 13,
+     "nashli_napryamuyu": 2
+    },
+    "США": {
+     "google": 14,
+     "nashli_napryamuyu": 2
+    },
+    "АЗИЯ": {
+     "google": 19,
      "nashli_napryamuyu": 0
     },
     "МИР": {
-     "google": 1,
+     "google": 2,
      "nashli_napryamuyu": 0
     },
-    "АЗИЯ": {
-     "google": 5,
+    "СНГ": {
+     "google": 2,
      "nashli_napryamuyu": 0
     }
    },
-   "net_u_bota": 6,
+   "net_u_bota": 27,
    "gdelt_google_sayty": {
     "efe.com": [
      "efe.com/mundo/2026-12-24/rusia-ucrania-tregua-guerra"
+    ],
+    "agerpres.ro": [
+     "agerpres.ro/politic-extern/2026/12/24/rusia-extinde-lista-oficialilor-europeni-cu-interdictie-de-intrare-pe-teritoriul-sau-ca-raspuns-la-n--1625462",
+     "agerpres.ro/politic-extern/2026/12/24/presedintele-iranian-respinge-ferm-acuzatiile-frantei-privind-atacurile-cibernetice-asupra-unor-supe--1625461",
+     "agerpres.ro/planeta/2026/12/24/val-de-caldura-extrema-in-brazilia-43-de-grade-celsius-in-rio-de-janeiro--1625460",
+     "agerpres.ro/planeta/2026/12/24/cutremur-cu-magnitudinea-6-in-largul-sudului-filipinelor--1625459",
+     "agerpres.ro/politic-extern/2026/12/24/trump-spune-ca-va-decide-in-urmatoarele-saptamani-daca-sua-vor-interveni-militar-impotriva-cubei--1625463"
+    ],
+    "aa.com.tr": [
+     "aa.com.tr/tr/spor/besiktas-eskisehirsporu-5-golle-gecerek-kupada-son-16-turuna-yukseldi/4170404",
+     "aa.com.tr/sq/bota/sulmi-kibernetik-me-ndihm%c3%abn-e-ia-s%c3%ab-ekspozon-t%c3%ab-dh%c3%abnat-personale-n%c3%ab-sistemin-grek-t%c3%ab-pagesave-dias/4170203",
+     "aa.com.tr/sq/bota/irak-raportohet-sulm-ajror-ndaj-automjeteve-t%c3%ab-lidhura-me-grupin-e-mb%c3%abshtetur-nga-irani-kataib-hezbollah/4170417",
+     "aa.com.tr/tr/spor/galatasarayda-osimhen-ve-leao-ozel-programlari-dogrultusunda-calisti/4170396",
+     "aa.com.tr/tr/dunya/abdli-kongre-uyesi-greenden-sinirlari-muzakere-edilecek-sekilde-filistin-devletinin-taninmasi-cagrisi/4170406"
+    ],
+    "sana.sy": [
+     "sana.sy/es/local/2351130",
+     "sana.sy/es/local/2351115",
+     "sana.sy/fr/syria-and-the-world/2350545",
+     "sana.sy/fr/syria-and-the-world/2350568",
+     "sana.sy/es/local/2351127",
+     "sana.sy/fr/presidency/2350548",
+     "sana.sy/international/2674397",
+     "sana.sy/international/2674330",
+     "sana.sy/presidency/2674460",
+     "sana.sy/locals/2674353",
+     "sana.sy/international/2674358",
+     "sana.sy/international/2674292",
+     "sana.sy/locals/2674430",
+     "sana.sy/governorates/2674300",
+     "sana.sy/economy/2674501",
+     "sana.sy/education/2674370",
+     "sana.sy/locals/2674510",
+     "sana.sy/politics/2674438",
+     "sana.sy/culture-and-arts/2674395",
+     "sana.sy/economy/syrian-economy/2674315",
+     "sana.sy/locals/2674350",
+     "sana.sy/economy/syrian-economy/2674410",
+     "sana.sy/locals/2674424",
+     "sana.sy/politics/2674302",
+     "sana.sy/politics/2674425",
+     "sana.sy/education/2674075",
+     "sana.sy/en/syria/2371378",
+     "sana.sy/en/syria/2371374",
+     "sana.sy/en/presidency/2371396",
+     "sana.sy/en/politics/2371395",
+     "sana.sy/en/syria/2371382",
+     "sana.sy/en/syria/2371354",
+     "sana.sy/en/international/2371371",
+     "sana.sy/en/international/2371368",
+     "sana.sy/en/syria/2371385",
+     "sana.sy/en/syria/2371392",
+     "sana.sy/en/middle-east/2371362",
+     "sana.sy/es/local/2351108",
+     "sana.sy/es/local/2351103"
+    ],
+    "cna.org.cy": [
+     "cna.org.cy/article/11397228/tmima-meteorologias-deltio-kairoy"
     ]
    },
    "gdelt_prohody": [
     [
      3,
      6848
+    ],
+    [
+     8,
+     15644
     ]
    ],
-   "novyh_strok": 7,
-   "obnovleno": "2026-12-24T19:20+00:00"
+   "novyh_strok": 45,
+   "obnovleno": "2026-12-24T20:21+00:00"
   }
  }
 }
