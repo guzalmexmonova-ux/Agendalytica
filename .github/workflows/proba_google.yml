@@ -1,0 +1,23 @@
+name: Proba (Google News replacement)
+# Отдельная проба: бот, его расписание и файлы не затрагиваются. Пишет только в ветку proba-google.
+on:
+  push:
+    branches: [proba-google]
+concurrency: {group: proba-google, cancel-in-progress: false}
+jobs:
+  adresa:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions: {contents: write}
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: proba-google}
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - run: pip install -r requirements.txt
+      - run: python proba/test_proba.py
+      - run: python proba/proba.py adresa
+      - run: |
+          git config user.email "actions@github.com"; git config user.name "GitHub Actions"
+          git add proba/adresa_otchet.json
+          git diff --staged --quiet || (git commit -m "proba: адреса" && git push origin HEAD:proba-google)
