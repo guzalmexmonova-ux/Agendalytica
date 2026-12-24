@@ -1,0 +1,35 @@
+name: Proba ryadom (Google News replacement)
+# Временная проба, 24-27.12.2026: раз в час читает новые прямые адреса рядом с ботом и сравнивает с тем, что бот взял через Google.
+# Код и отчёт — только в ветке proba-google. parser.yml, файлы бота и его запуск через cron-job.org не затрагиваются.
+# После 27.12.2026 19:15 UTC ничего не делает; этот файл можно удалить.
+on:
+  schedule:
+    - cron: '40 * 24-27 12 *'
+  workflow_dispatch:
+concurrency: {group: proba-ryadom, cancel-in-progress: false}
+permissions: {contents: write}
+jobs:
+  ryadom:
+    runs-on: ubuntu-latest
+    timeout-minutes: 14
+    steps:
+      - id: srok
+        run: '[ "$(date -u +%s)" -lt "$(date -u -d "2026-12-27 19:15" +%s)" ] && echo "idti=1" >> "$GITHUB_OUTPUT" || echo "проба закончена"'
+      - if: steps.srok.outputs.idti
+        uses: actions/checkout@v4
+        with: {ref: proba-google}
+      - if: steps.srok.outputs.idti
+        uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - if: steps.srok.outputs.idti
+        run: |
+          pip install -r requirements.txt
+          git fetch --depth 1 origin main
+          git show FETCH_HEAD:daily_newschain.json > daily_newschain.json
+          python proba/proba.py ryadom
+          git checkout -- daily_newschain.json
+          git config user.email "actions@github.com"; git config user.name "GitHub Actions"
+          git add proba/ryadom.json
+          git diff --staged --quiet && exit 0
+          git commit -m "proba: рядом"
+          git pull --rebase origin proba-google && git push origin HEAD:proba-google
