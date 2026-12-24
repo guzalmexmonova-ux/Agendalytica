@@ -17,6 +17,9 @@ I.UA = "AgendalyticaBot/1.0 (news reader; respects robots.txt)"; AGENT = "agenda
 class Gap(dict):
     def get(self, k, d=None): return super().get(k, 1.0)                # не чаще раза в секунду на один сайт
 I.HOST_GAP = Gap(I.HOST_GAP)
+_any = I.any_date
+I.any_date = lambda t: _any(re.sub(r"(\d{1,2})/([A-Za-z]{3,9})/(20\d\d)", r"\1 \2 \3", t or ""))     # «24/December/2026» у wafa.ps
+NE_NOVOSTI = re.compile(r"exchange-rates|comments/feed", re.I)          # лента отвечает, но это курсы валют или комментарии
 NE_PROVERYAEM = {"reuters.com", "apnews.com", "afp.com", "www3.nhk.or.jp", "luxtimes.lu"}
 NOW = datetime.now(timezone.utc); TZ = timezone(timedelta(hours=5)); MAX_DELAY = 60
 R_FILE, S_FILE, P_FILE = DIR / "adresa_otchet.json", DIR / "ryadom.json", DIR / "adresa.json"
@@ -92,7 +95,7 @@ def try_one(m, u, d):
     return z, rows
 
 
-def godnost(z): return bool(z.get("razresheno")) and z.get("za_3_dnya", 0) > 0
+def godnost(z): return bool(z.get("razresheno")) and z.get("za_3_dnya", 0) > 0 and not NE_NOVOSTI.search(z["u"])
 
 
 def site(d, known):
@@ -176,6 +179,21 @@ def norm(u): p = urlparse(u); return (p.netloc.lower().removeprefix("www.") + p.
 def words(t): return {w for w in re.findall(r"\w{3,}", unicodedata.normalize("NFKD", (t or "").lower()))}
 
 
+def staryo(D, G, n=20):
+    """Настоящая дата строк от Google: открываем до n статей за проход там, где robots.txt разрешает, и смотрим дату издания."""
+    z = D.setdefault("daty_google", {}); per = {}
+    todo = []
+    for a in G:
+        if norm(a["link"]) in z or a["site"] in NE_PROVERYAEM or per.get(a["site"], 0) >= 2: continue
+        per[a["site"]] = per.get(a["site"], 0) + 1; todo.append(a)
+    def one(l, link): return I.article_date(link)[0] if robots(link)[0] else None
+    R = pool(one, [(norm(a["link"]), a["link"]) for a in todo[:n * 3]], 90)
+    for a in todo[:n * 3]:
+        r = R.get(norm(a["link"])); z[norm(a["link"])] = r.strftime("%Y-%m-%d") if isinstance(r, datetime) else ""
+    known = [v for v in z.values() if v]; lim = (NOW - timedelta(days=3)).strftime("%Y-%m-%d")
+    D["staryo"] = {"data_naydena": len(known), "starshe_3_dney": sum(v < lim for v in known), "bez_daty": len(z) - len(known)}
+
+
 def ryadom():
     """Один проход: прочитать годные адреса, добавить новые строки за сегодня и сравнить с файлом дня бота."""
     A = json.loads(R_FILE.read_text(encoding="utf-8"))["sayty"]; good = [(d, z["goden"]["m"], z["goden"]["u"]) for d, z in A.items() if z["goden"]]
@@ -194,10 +212,17 @@ def ryadom():
         for a in G:
             t = reg.setdefault(a["region"], [0, 0]); t[0] += 1; N = D["novye"].get(a["site"], {}); w = words(a["title"])
             if norm(a["link"]) in N or any(w and len(w & words(b)) / len(w) >= 0.7 for b in N.values()): t[1] += 1
+        staryo(D, G)
         D["google_segodnya"] = len(G); D["po_regionam"] = {r: {"google": v[0], "nashli_napryamuyu": v[1]} for r, v in reg.items()}
+    known = {norm(a["link"]) for a in day.get("items", [])} if day.get("date") == today else set()
+    D["net_u_bota"] = sum(1 for v in D["novye"].values() for l in v if l not in known)
+    info, rows = gdelt(60); gs = set(A); seen = D.setdefault("gdelt_google_sayty", {}); D.setdefault("gdelt_prohody", []).append([info.get("faylov"), info.get("statey")])
+    for a in rows:
+        parts = I.host(a.get("url", "")).split("."); m = next((".".join(parts[i:]) for i in range(len(parts)) if ".".join(parts[i:]) in gs), None)
+        if m and norm(a["url"]) not in seen.setdefault(m, []) and len(seen[m]) < 400: seen[m].append(norm(a["url"]))
     D["novyh_strok"] = sum(len(v) for v in D["novye"].values()); D["obnovleno"] = NOW.isoformat(timespec="minutes")
     S_FILE.write_text(json.dumps(st, ensure_ascii=False, indent=1), encoding="utf-8")
-    print(json.dumps({k: v for k, v in D.items() if k != "novye"}, ensure_ascii=False, indent=1))
+    print(json.dumps({k: v for k, v in D.items() if k not in ("novye", "daty_google", "gdelt_google_sayty")}, ensure_ascii=False, indent=1))
 
 
 if __name__ == "__main__":

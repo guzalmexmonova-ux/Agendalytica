@@ -10,4 +10,6 @@ class T(unittest.TestCase):
     def test_gruppa(self): self.assertFalse(self.ok("User-agent: Bingbot\nUser-agent: *\nDisallow: /rss", "/rss/all"))
     def test_pauza(self): self.assertEqual(P.robots_parse("User-agent: *\nCrawl-delay: 60\nDisallow: /bin\nSitemap: https://a.b/news.xml")[1:], (60.0, ["https://a.b/news.xml"]))
     def test_isklyucheny(self): self.assertFalse(P.NE_PROVERYAEM & set(__import__("json").loads(P.P_FILE.read_text(encoding="utf-8"))))
+    def test_data_wafa(self): self.assertEqual(P.I.any_date("24/December/2026 11:07 AM").day, 24)
+    def test_kursy(self): self.assertFalse(P.godnost({"razresheno": True, "za_3_dnya": 5, "u": "https://a.b/rss-cb-exchange-rates.xml"}))
 if __name__ == "__main__": unittest.main()
