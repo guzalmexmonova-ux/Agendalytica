@@ -1,9 +1,9 @@
 {
- "vremya": "2026-12-24T09:27+00:00",
+ "vremya": "2026-12-24T09:30+00:00",
  "itog": {
   "saytov": 185,
-  "godnyh": 47,
-  "strok_google_u_godnyh": 223.1,
+  "godnyh": 46,
+  "strok_google_u_godnyh": 228.1,
   "strok_google_vsego": 1147.4,
   "gdelt": {
    "otvet": {
@@ -176,8 +176,8 @@
     "strok": 100,
     "s_datoy": 100,
     "za_sutki": 34,
-    "za_3_dnya": 95,
-    "samaya_svezhaya_ch": 0.2
+    "za_3_dnya": 92,
+    "samaya_svezhaya_ch": 0.3
    },
    "probovali": [
     {
@@ -189,8 +189,8 @@
      "strok": 100,
      "s_datoy": 100,
      "za_sutki": 34,
-     "za_3_dnya": 95,
-     "samaya_svezhaya_ch": 0.2
+     "za_3_dnya": 92,
+     "samaya_svezhaya_ch": 0.3
     }
    ]
   },
@@ -628,37 +628,16 @@
     {
      "m": "rss",
      "u": "https://www.aninews.in/rss/",
-     "robots": "есть",
-     "razresheno": true,
-     "otvet": "403"
+     "robots": "не прочитан (403)",
+     "razresheno": false,
+     "otvet": "правила сайта не прочитан (403)"
     },
     {
      "m": "page",
      "u": "https://www.aninews.in/",
-     "robots": "есть",
-     "razresheno": true,
-     "otvet": "403"
-    },
-    {
-     "m": "главная",
-     "u": "https://www.aninews.in/",
-     "robots": "",
-     "razresheno": true,
-     "otvet": "403"
-    },
-    {
-     "m": "sitemap",
-     "u": "https://www.aninews.in/google-news-sitemap.xml",
-     "robots": "есть",
-     "razresheno": true,
-     "otvet": "403"
-    },
-    {
-     "m": "sitemap",
-     "u": "https://www.aninews.in/sitemap.xml",
-     "robots": "есть",
-     "razresheno": true,
-     "otvet": "403"
+     "robots": "не прочитан (403)",
+     "razresheno": false,
+     "otvet": "правила сайта не прочитан (403)"
     }
    ]
   },
@@ -675,7 +654,7 @@
     "s_datoy": 50,
     "za_sutki": 50,
     "za_3_dnya": 50,
-    "samaya_svezhaya_ch": 0.2
+    "samaya_svezhaya_ch": 0.3
    },
    "probovali": [
     {
@@ -688,7 +667,7 @@
      "s_datoy": 50,
      "za_sutki": 50,
      "za_3_dnya": 50,
-     "samaya_svezhaya_ch": 0.2
+     "samaya_svezhaya_ch": 0.3
     }
    ]
   },
@@ -719,7 +698,7 @@
     "s_datoy": 30,
     "za_sutki": 2,
     "za_3_dnya": 4,
-    "samaya_svezhaya_ch": 13.9
+    "samaya_svezhaya_ch": 14.0
    },
    "probovali": [
     {
@@ -732,14 +711,25 @@
      "s_datoy": 30,
      "za_sutki": 2,
      "za_3_dnya": 4,
-     "samaya_svezhaya_ch": 13.9
+     "samaya_svezhaya_ch": 14.0
     }
    ]
   },
   "wafa.ps": {
    "google_v_den": 11.9,
    "strana": "PS",
-   "goden": null,
+   "goden": {
+    "m": "page",
+    "u": "https://english.wafa.ps/",
+    "robots": "нет файла",
+    "razresheno": true,
+    "otvet": "200",
+    "strok": 40,
+    "s_datoy": 26,
+    "za_sutki": 0,
+    "za_3_dnya": 17,
+    "samaya_svezhaya_ch": 33.5
+   },
    "probovali": [
     {
      "m": "page",
@@ -748,31 +738,10 @@
      "razresheno": true,
      "otvet": "200",
      "strok": 40,
-     "s_datoy": 0,
+     "s_datoy": 26,
      "za_sutki": 0,
-     "za_3_dnya": 0,
-     "samaya_svezhaya_ch": null
-    },
-    {
-     "m": "rss",
-     "u": "https://www.wafa.ps/feed/",
-     "robots": "есть",
-     "razresheno": true,
-     "otvet": "404"
-    },
-    {
-     "m": "rss",
-     "u": "https://www.wafa.ps/rss.xml",
-     "robots": "есть",
-     "razresheno": true,
-     "otvet": "404"
-    },
-    {
-     "m": "rss",
-     "u": "https://www.wafa.ps/rss",
-     "robots": "есть",
-     "razresheno": true,
-     "otvet": "404"
+     "za_3_dnya": 17,
+     "samaya_svezhaya_ch": 33.5
     }
    ]
   },
@@ -789,7 +758,7 @@
     "s_datoy": 24,
     "za_sutki": 24,
     "za_3_dnya": 24,
-    "samaya_svezhaya_ch": 1.4
+    "samaya_svezhaya_ch": 1.5
    },
    "probovali": [
     {
@@ -802,7 +771,7 @@
      "s_datoy": 24,
      "za_sutki": 24,
      "za_3_dnya": 24,
-     "samaya_svezhaya_ch": 1.4
+     "samaya_svezhaya_ch": 1.5
     }
    ]
   },
@@ -882,9 +851,9 @@
     "otvet": "200",
     "strok": 30,
     "s_datoy": 30,
-    "za_sutki": 14,
+    "za_sutki": 15,
     "za_3_dnya": 30,
-    "samaya_svezhaya_ch": 0.8
+    "samaya_svezhaya_ch": 0.1
    },
    "probovali": [
     {
@@ -895,9 +864,9 @@
      "otvet": "200",
      "strok": 30,
      "s_datoy": 30,
-     "za_sutki": 14,
+     "za_sutki": 15,
      "za_3_dnya": 30,
-     "samaya_svezhaya_ch": 0.8
+     "samaya_svezhaya_ch": 0.1
     }
    ]
   },
@@ -1009,7 +978,7 @@
     "s_datoy": 6,
     "za_sutki": 0,
     "za_3_dnya": 6,
-    "samaya_svezhaya_ch": 28.6
+    "samaya_svezhaya_ch": 28.7
    },
    "probovali": [
     {
@@ -1022,7 +991,7 @@
      "s_datoy": 6,
      "za_sutki": 0,
      "za_3_dnya": 6,
-     "samaya_svezhaya_ch": 28.6
+     "samaya_svezhaya_ch": 28.7
     }
    ]
   },
@@ -1377,18 +1346,7 @@
   "fbi.gov": {
    "google_v_den": 5.3,
    "strana": "US",
-   "goden": {
-    "m": "rss",
-    "u": "https://www.fbi.gov/news/stories/RSS",
-    "robots": "есть",
-    "razresheno": true,
-    "otvet": "200",
-    "strok": 15,
-    "s_datoy": 15,
-    "za_sutki": 0,
-    "za_3_dnya": 1,
-    "samaya_svezhaya_ch": 67.0
-   },
+   "goden": null,
    "probovali": [
     {
      "m": "rss",
@@ -1411,8 +1369,92 @@
      "strok": 15,
      "s_datoy": 15,
      "za_sutki": 0,
-     "za_3_dnya": 1,
-     "samaya_svezhaya_ch": 67.0
+     "za_3_dnya": 0,
+     "samaya_svezhaya_ch": 310.0
+    },
+    {
+     "m": "rss",
+     "u": "https://www.fbi.gov/news/stories/rss.xml",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "200",
+     "strok": 15,
+     "s_datoy": 15,
+     "za_sutki": 0,
+     "za_3_dnya": 0,
+     "samaya_svezhaya_ch": 310.0
+    },
+    {
+     "m": "rss",
+     "u": "https://www.fbi.gov/news/stories/atom.xml",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "200",
+     "strok": 15,
+     "s_datoy": 15,
+     "za_sutki": 0,
+     "za_3_dnya": 0,
+     "samaya_svezhaya_ch": 310.0
+    },
+    {
+     "m": "rss",
+     "u": "https://www.fbi.gov/news/press-releases/RSS",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "200",
+     "strok": 15,
+     "s_datoy": 15,
+     "za_sutki": 0,
+     "za_3_dnya": 0,
+     "samaya_svezhaya_ch": 154.7
+    },
+    {
+     "m": "rss",
+     "u": "https://www.fbi.gov/news/press-releases/rss.xml",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "200",
+     "strok": 15,
+     "s_datoy": 15,
+     "za_sutki": 0,
+     "za_3_dnya": 0,
+     "samaya_svezhaya_ch": 154.7
+    },
+    {
+     "m": "rss",
+     "u": "https://www.fbi.gov/news/press-releases/atom.xml",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "200",
+     "strok": 15,
+     "s_datoy": 15,
+     "za_sutki": 0,
+     "za_3_dnya": 0,
+     "samaya_svezhaya_ch": 154.7
+    },
+    {
+     "m": "rss",
+     "u": "https://www.fbi.gov/news/speeches-and-testimony/RSS",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "200",
+     "strok": 15,
+     "s_datoy": 15,
+     "za_sutki": 0,
+     "za_3_dnya": 0,
+     "samaya_svezhaya_ch": 861.5
+    },
+    {
+     "m": "rss",
+     "u": "https://www.fbi.gov/news/speeches-and-testimony/rss.xml",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "200",
+     "strok": 15,
+     "s_datoy": 15,
+     "za_sutki": 0,
+     "za_3_dnya": 0,
+     "samaya_svezhaya_ch": 861.5
     }
    ]
   },
@@ -1474,7 +1516,7 @@
     {
      "m": "rss",
      "u": "https://www.bernama.com/en/rssfeed.php",
-     "robots": "нет файла",
+     "robots": "есть",
      "razresheno": true,
      "otvet": "200",
      "strok": 10,
@@ -1486,28 +1528,28 @@
     {
      "m": "sitemap",
      "u": "https://www.bernama.com/news-sitemap.xml",
-     "robots": "нет файла",
+     "robots": "есть",
      "razresheno": true,
-     "otvet": "404"
+     "otvet": "карта пропущена: сайт просит паузу"
     },
     {
      "m": "rss",
      "u": "https://www.bernama.com/feed/",
-     "robots": "нет файла",
+     "robots": "есть",
      "razresheno": true,
      "otvet": "404"
     },
     {
      "m": "rss",
      "u": "https://www.bernama.com/rss.xml",
-     "robots": "нет файла",
+     "robots": "есть",
      "razresheno": true,
      "otvet": "404"
     },
     {
      "m": "rss",
      "u": "https://www.bernama.com/rss",
-     "robots": "нет файла",
+     "robots": "есть",
      "razresheno": true,
      "otvet": "404"
     }
@@ -1674,7 +1716,7 @@
     "s_datoy": 9,
     "za_sutki": 9,
     "za_3_dnya": 9,
-    "samaya_svezhaya_ch": 0.1
+    "samaya_svezhaya_ch": 0.0
    },
    "probovali": [
     {
@@ -1687,7 +1729,7 @@
      "s_datoy": 20,
      "za_sutki": 0,
      "za_3_dnya": 0,
-     "samaya_svezhaya_ch": 328.7
+     "samaya_svezhaya_ch": 328.8
     },
     {
      "m": "rss",
@@ -1735,7 +1777,7 @@
      "s_datoy": 9,
      "za_sutki": 9,
      "za_3_dnya": 9,
-     "samaya_svezhaya_ch": 0.1
+     "samaya_svezhaya_ch": 0.0
     }
    ]
   },
@@ -1752,7 +1794,7 @@
     "s_datoy": 10,
     "za_sutki": 1,
     "za_3_dnya": 8,
-    "samaya_svezhaya_ch": 19.7
+    "samaya_svezhaya_ch": 19.8
    },
    "probovali": [
     {
@@ -1765,7 +1807,7 @@
      "s_datoy": 10,
      "za_sutki": 1,
      "za_3_dnya": 8,
-     "samaya_svezhaya_ch": 19.7
+     "samaya_svezhaya_ch": 19.8
     }
    ]
   },
@@ -1819,7 +1861,7 @@
      "s_datoy": 1,
      "za_sutki": 0,
      "za_3_dnya": 0,
-     "samaya_svezhaya_ch": 138.4
+     "samaya_svezhaya_ch": 138.5
     },
     {
      "m": "rss",
@@ -2269,7 +2311,7 @@
     "s_datoy": 13,
     "za_sutki": 6,
     "za_3_dnya": 13,
-    "samaya_svezhaya_ch": 1.4
+    "samaya_svezhaya_ch": 1.5
    },
    "probovali": [
     {
@@ -2282,37 +2324,21 @@
      "s_datoy": 13,
      "za_sutki": 6,
      "za_3_dnya": 13,
-     "samaya_svezhaya_ch": 1.4
+     "samaya_svezhaya_ch": 1.5
     }
    ]
   },
   "africacdc.org": {
    "google_v_den": 2.1,
    "strana": "AFR",
-   "goden": {
-    "m": "rss",
-    "u": "https://africacdc.org/feed/",
-    "robots": "есть",
-    "razresheno": true,
-    "otvet": "200",
-    "strok": 10,
-    "s_datoy": 10,
-    "za_sutki": 0,
-    "za_3_dnya": 3,
-    "samaya_svezhaya_ch": 28.5
-   },
+   "goden": null,
    "probovali": [
     {
      "m": "rss",
      "u": "https://africacdc.org/feed/",
-     "robots": "есть",
-     "razresheno": true,
-     "otvet": "200",
-     "strok": 10,
-     "s_datoy": 10,
-     "za_sutki": 0,
-     "za_3_dnya": 3,
-     "samaya_svezhaya_ch": 28.5
+     "robots": "не прочитан (сертификат)",
+     "razresheno": false,
+     "otvet": "правила сайта не прочитан (сертификат)"
     }
    ]
   },
@@ -2474,15 +2500,15 @@
    "strana": "AU",
    "goden": {
     "m": "rss",
-    "u": "https://www.rba.gov.au/rss/rss-cb-exchange-rates.xml",
+    "u": "https://www.rba.gov.au/rss/rss-cb-foi.xml",
     "robots": "есть",
     "razresheno": true,
     "otvet": "200",
-    "strok": 21,
-    "s_datoy": 21,
-    "za_sutki": 21,
-    "za_3_dnya": 21,
-    "samaya_svezhaya_ch": 4.0
+    "strok": 1,
+    "s_datoy": 1,
+    "za_sutki": 0,
+    "za_3_dnya": 1,
+    "samaya_svezhaya_ch": 30.5
    },
    "probovali": [
     {
@@ -2508,6 +2534,18 @@
      "za_sutki": 21,
      "za_3_dnya": 21,
      "samaya_svezhaya_ch": 4.0
+    },
+    {
+     "m": "rss",
+     "u": "https://www.rba.gov.au/rss/rss-cb-foi.xml",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "200",
+     "strok": 1,
+     "s_datoy": 1,
+     "za_sutki": 0,
+     "za_3_dnya": 1,
+     "samaya_svezhaya_ch": 30.5
     }
    ]
   },
@@ -2530,7 +2568,7 @@
     "s_datoy": 12,
     "za_sutki": 4,
     "za_3_dnya": 9,
-    "samaya_svezhaya_ch": 6.6
+    "samaya_svezhaya_ch": 6.7
    },
    "probovali": [
     {
@@ -2543,7 +2581,7 @@
      "s_datoy": 12,
      "za_sutki": 4,
      "za_3_dnya": 9,
-     "samaya_svezhaya_ch": 6.6
+     "samaya_svezhaya_ch": 6.7
     }
    ]
   },
@@ -2586,7 +2624,7 @@
     "s_datoy": 10,
     "za_sutki": 3,
     "za_3_dnya": 9,
-    "samaya_svezhaya_ch": 11.5
+    "samaya_svezhaya_ch": 11.6
    },
    "probovali": [
     {
@@ -2599,7 +2637,7 @@
      "s_datoy": 10,
      "za_sutki": 3,
      "za_3_dnya": 9,
-     "samaya_svezhaya_ch": 11.5
+     "samaya_svezhaya_ch": 11.6
     }
    ]
   },
@@ -2660,7 +2698,7 @@
     "s_datoy": 10,
     "za_sutki": 3,
     "za_3_dnya": 6,
-    "samaya_svezhaya_ch": 16.3
+    "samaya_svezhaya_ch": 16.4
    },
    "probovali": [
     {
@@ -2673,7 +2711,7 @@
      "s_datoy": 10,
      "za_sutki": 3,
      "za_3_dnya": 6,
-     "samaya_svezhaya_ch": 16.3
+     "samaya_svezhaya_ch": 16.4
     }
    ]
   },
@@ -2813,7 +2851,7 @@
     "s_datoy": 6,
     "za_sutki": 6,
     "za_3_dnya": 6,
-    "samaya_svezhaya_ch": 13.2
+    "samaya_svezhaya_ch": 13.3
    },
    "probovali": [
     {
@@ -2826,7 +2864,7 @@
      "s_datoy": 6,
      "za_sutki": 6,
      "za_3_dnya": 6,
-     "samaya_svezhaya_ch": 13.2
+     "samaya_svezhaya_ch": 13.3
     }
    ]
   },
@@ -3269,21 +3307,30 @@
   "rbi.org.in": {
    "google_v_den": 0.6,
    "strana": "IN",
-   "goden": null,
+   "goden": {
+    "m": "page",
+    "u": "https://rbi.org.in/scripts/AboutUsDisplay.aspx?pg=MediaKit.htm",
+    "robots": "нет файла",
+    "razresheno": true,
+    "otvet": "200",
+    "strok": 12,
+    "s_datoy": 1,
+    "za_sutki": 1,
+    "za_3_dnya": 1,
+    "samaya_svezhaya_ch": 9.5
+   },
    "probovali": [
     {
      "m": "page",
      "u": "https://rbi.org.in/scripts/AboutUsDisplay.aspx?pg=MediaKit.htm",
      "robots": "нет файла",
      "razresheno": true,
-     "otvet": "таймаут"
-    },
-    {
-     "m": "главная",
-     "u": "https://rbi.org.in/",
-     "robots": "",
-     "razresheno": true,
-     "otvet": "таймаут"
+     "otvet": "200",
+     "strok": 12,
+     "s_datoy": 1,
+     "za_sutki": 1,
+     "za_3_dnya": 1,
+     "samaya_svezhaya_ch": 9.5
     }
    ]
   },
@@ -3368,7 +3415,7 @@
     "s_datoy": 30,
     "za_sutki": 30,
     "za_3_dnya": 30,
-    "samaya_svezhaya_ch": 0.2
+    "samaya_svezhaya_ch": 0.1
    },
    "probovali": [
     {
@@ -3381,7 +3428,7 @@
      "s_datoy": 30,
      "za_sutki": 30,
      "za_3_dnya": 30,
-     "samaya_svezhaya_ch": 0.2
+     "samaya_svezhaya_ch": 0.1
     }
    ]
   },
@@ -3398,7 +3445,7 @@
     "s_datoy": 150,
     "za_sutki": 150,
     "za_3_dnya": 150,
-    "samaya_svezhaya_ch": 0.0
+    "samaya_svezhaya_ch": 0.1
    },
    "probovali": [
     {
@@ -3411,7 +3458,7 @@
      "s_datoy": 150,
      "za_sutki": 150,
      "za_3_dnya": 150,
-     "samaya_svezhaya_ch": 0.0
+     "samaya_svezhaya_ch": 0.1
     }
    ]
   },
@@ -3491,7 +3538,7 @@
      "s_datoy": 6,
      "za_sutki": 0,
      "za_3_dnya": 0,
-     "samaya_svezhaya_ch": 189.1
+     "samaya_svezhaya_ch": 189.2
     }
    ]
   },
@@ -3579,7 +3626,7 @@
     "s_datoy": 150,
     "za_sutki": 150,
     "za_3_dnya": 150,
-    "samaya_svezhaya_ch": 0
+    "samaya_svezhaya_ch": 0.0
    },
    "probovali": [
     {
@@ -3606,7 +3653,7 @@
      "s_datoy": 150,
      "za_sutki": 150,
      "za_3_dnya": 150,
-     "samaya_svezhaya_ch": 0
+     "samaya_svezhaya_ch": 0.0
     }
    ]
   },
@@ -3840,10 +3887,10 @@
      "razresheno": true,
      "otvet": "200",
      "strok": 48,
-     "s_datoy": 0,
+     "s_datoy": 1,
      "za_sutki": 0,
      "za_3_dnya": 0,
-     "samaya_svezhaya_ch": null
+     "samaya_svezhaya_ch": 47913.5
     }
    ]
   },
@@ -3900,7 +3947,7 @@
     "s_datoy": 10,
     "za_sutki": 1,
     "za_3_dnya": 5,
-    "samaya_svezhaya_ch": 23.4
+    "samaya_svezhaya_ch": 23.5
    },
    "probovali": [
     {
@@ -3913,7 +3960,7 @@
      "s_datoy": 10,
      "za_sutki": 1,
      "za_3_dnya": 5,
-     "samaya_svezhaya_ch": 23.4
+     "samaya_svezhaya_ch": 23.5
     }
    ]
   },
@@ -4006,7 +4053,7 @@
      "razresheno": true,
      "otvet": "200",
      "strok": 30,
-     "s_datoy": 6,
+     "s_datoy": 8,
      "za_sutki": 0,
      "za_3_dnya": 0,
      "samaya_svezhaya_ch": 1029.5
@@ -4123,7 +4170,7 @@
     "s_datoy": 30,
     "za_sutki": 30,
     "za_3_dnya": 30,
-    "samaya_svezhaya_ch": 0.1
+    "samaya_svezhaya_ch": 0.0
    },
    "probovali": [
     {
@@ -4136,7 +4183,7 @@
      "s_datoy": 30,
      "za_sutki": 30,
      "za_3_dnya": 30,
-     "samaya_svezhaya_ch": 0.1
+     "samaya_svezhaya_ch": 0.0
     }
    ]
   },
@@ -4253,7 +4300,7 @@
     "s_datoy": 100,
     "za_sutki": 0,
     "za_3_dnya": 6,
-    "samaya_svezhaya_ch": 26.0
+    "samaya_svezhaya_ch": 26.1
    },
    "probovali": [
     {
@@ -4266,7 +4313,7 @@
      "s_datoy": 100,
      "za_sutki": 0,
      "za_3_dnya": 6,
-     "samaya_svezhaya_ch": 26.0
+     "samaya_svezhaya_ch": 26.1
     }
    ]
   },
@@ -4354,30 +4401,40 @@
   "mofa.gov.np": {
    "google_v_den": 0.1,
    "strana": "NP",
-   "goden": {
-    "m": "page",
-    "u": "https://mofa.gov.np/content/1732/press-release-2026-01-07/",
-    "robots": "есть",
-    "razresheno": true,
-    "otvet": "200",
-    "strok": 80,
-    "s_datoy": 17,
-    "za_sutki": 0,
-    "za_3_dnya": 1,
-    "samaya_svezhaya_ch": 57.5
-   },
+   "goden": null,
    "probovali": [
     {
      "m": "page",
      "u": "https://mofa.gov.np/content/1732/press-release-2026-01-07/",
      "robots": "есть",
      "razresheno": true,
+     "otvet": "500"
+    },
+    {
+     "m": "rss",
+     "u": "https://mofa.gov.np/feed/",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "404"
+    },
+    {
+     "m": "rss",
+     "u": "https://mofa.gov.np/rss.xml",
+     "robots": "есть",
+     "razresheno": true,
+     "otvet": "404"
+    },
+    {
+     "m": "rss",
+     "u": "https://mofa.gov.np/rss",
+     "robots": "есть",
+     "razresheno": true,
      "otvet": "200",
-     "strok": 80,
-     "s_datoy": 17,
+     "strok": 20,
+     "s_datoy": 0,
      "za_sutki": 0,
-     "za_3_dnya": 1,
-     "samaya_svezhaya_ch": 57.5
+     "za_3_dnya": 0,
+     "samaya_svezhaya_ch": null
     }
    ]
   },
@@ -4593,7 +4650,7 @@
     "s_datoy": 10,
     "za_sutki": 0,
     "za_3_dnya": 8,
-    "samaya_svezhaya_ch": 26.5
+    "samaya_svezhaya_ch": 26.6
    },
    "probovali": [
     {
@@ -4606,7 +4663,7 @@
      "s_datoy": 10,
      "za_sutki": 0,
      "za_3_dnya": 8,
-     "samaya_svezhaya_ch": 26.5
+     "samaya_svezhaya_ch": 26.6
     }
    ]
   },
@@ -4825,7 +4882,7 @@
     "s_datoy": 10,
     "za_sutki": 0,
     "za_3_dnya": 4,
-    "samaya_svezhaya_ch": 40.1
+    "samaya_svezhaya_ch": 40.2
    },
    "probovali": [
     {
@@ -4838,7 +4895,7 @@
      "s_datoy": 10,
      "za_sutki": 0,
      "za_3_dnya": 4,
-     "samaya_svezhaya_ch": 40.1
+     "samaya_svezhaya_ch": 40.2
     },
     {
      "m": "page",
