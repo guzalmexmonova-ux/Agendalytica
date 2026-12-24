@@ -3,6 +3,7 @@ name: Proba (Google News replacement)
 on:
   push:
     branches: [proba-google]
+    paths: ['proba/adresa.json']      # список адресов на время сравнения не меняется
 concurrency: {group: proba-google, cancel-in-progress: false}
 jobs:
   adresa:

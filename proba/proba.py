@@ -199,7 +199,7 @@ def ryadom():
     A = json.loads(R_FILE.read_text(encoding="utf-8"))["sayty"]; good = [(d, z["goden"]["m"], z["goden"]["u"]) for d, z in A.items() if z["goden"]]
     st = json.loads(S_FILE.read_text(encoding="utf-8")) if S_FILE.exists() else {"dni": {}}
     R = pool(lambda d, m, u: try_one(m, u, d), good, 300); today = NOW.astimezone(TZ).strftime("%Y-%m-%d"); D = st["dni"].setdefault(today, {"prohodov": 0, "novye": {}, "otkazy": {}})
-    D["prohodov"] += 1
+    D["prohodov"] += 1; D.setdefault("vremya", []).append(NOW.astimezone(TZ).strftime("%H:%M"))   # по этому списку видно пропущенные часы
     for d, m, u in good:
         r = R.get(d)
         if not isinstance(r, tuple) or r[0]["otvet"] != "200": D["otkazy"][d] = D["otkazy"].get(d, 0) + 1; continue
@@ -222,9 +222,18 @@ def ryadom():
         if m and norm(a["url"]) not in seen.setdefault(m, []) and len(seen[m]) < 400: seen[m].append(norm(a["url"]))
     D["novyh_strok"] = sum(len(v) for v in D["novye"].values()); D["obnovleno"] = NOW.isoformat(timespec="minutes")
     S_FILE.write_text(json.dumps(st, ensure_ascii=False, indent=1), encoding="utf-8")
-    print(json.dumps({k: v for k, v in D.items() if k not in ("novye", "daty_google", "gdelt_google_sayty")}, ensure_ascii=False, indent=1))
+    print(json.dumps({k: v for k, v in D.items() if k not in ("vremya", "novye", "daty_google", "gdelt_google_sayty")}, ensure_ascii=False, indent=1))
+
+
+def pora(minut=50):
+    """Печатает 1, если с прошлого прохода прошло не меньше minut минут и срок пробы не вышел."""
+    last = None
+    if S_FILE.exists():
+        L = [d.get("obnovleno") for d in json.loads(S_FILE.read_text(encoding="utf-8"))["dni"].values() if d.get("obnovleno")]; last = max(L, default=None)
+    ok = NOW < datetime(2026, 12, 27, 19, 15, tzinfo=timezone.utc) and (last is None or NOW - datetime.fromisoformat(last) >= timedelta(minutes=minut))
+    print("idti=1" if ok else "idti=")
 
 
 if __name__ == "__main__":
-    {"adresa": adresa, "ryadom": ryadom}[sys.argv[1]](); sys.stdout.flush()
+    {"adresa": adresa, "ryadom": ryadom, "pora": pora}[sys.argv[1]](); sys.stdout.flush()
     import os; os._exit(0)                                               # зависшие чтения медленных сайтов не держат задание
