@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T12:36:20.291312+05:00",
+  "updated": "2026-12-25T12:49:46.581565+05:00",
   "items": [
     {
       "hash": "75cdd6035c908d8f619ea0770fb796e5",
@@ -111,6 +111,21 @@
       "status": "new",
       "ts": "2026-12-25T08:50:10.177238+05:00",
       "age_min": 73.4,
+      "sources_count": 1
+    },
+    {
+      "hash": "fa2a36d3bee6eaa096ee4a9283df96c3",
+      "title": "Украина-Россия: последние часы прекращения огня — взаимные обвинения в нарушениях. Трамп: «Мы отправим ракеты Патриот в Киев»",
+      "original_title": "Ukraine-Russia: Final Hours of the Ceasefire—Mutual Accusations of Violations. Trump: \"We Will Send Patriot Missiles to Kyiv\"",
+      "rss_summary": "(Adnkronos) - It will remain in effect until 10 p.m. The U.S. president: “We hope the ceasefire holds.” FSB: “Attack on senior official in Moscow foiled”",
+      "link": "https://www.adnkronos.com/internazionale/akieng/ukraine-russia-final-hours-of-the-ceasefiremutual-accusations-of-violations-trump-we-will-send-patriot-missiles-to-kyiv_50rT4OvMD3ZugUH7NASsov",
+      "source": "adnkronos.com",
+      "score": 6,
+      "score_raw": 9,
+      "weight": 3,
+      "status": "new",
+      "ts": "2026-12-25T12:49:37.339337+05:00",
+      "age_min": 13.9,
       "sources_count": 1
     },
     {
@@ -403,6 +418,69 @@
       "sources_count": 1
     },
     {
+      "hash": "9dfcff937dba939477634aeb5d718389",
+      "title": "«Сейчас мы сами и заказчики, и подрядчики». Президент объявил о реформе финансирования науки",
+      "original_title": "«Сейчас мы сами и заказчики, и подрядчики». Президент объявил о реформе финансирования науки",
+      "rss_summary": "В Узбекистане в 2027 году на научные исследования направят 3 трлн сумов. Финансирование научных институтов привяжут к показателям эффективности, а исследования каждые два года будут проходить международный аудит. На открытие филиалов университетов из мирового топ-300 выделят 1,5−2 трлн сумов.",
+      "link": "https://www.gazeta.uz/ru/2026/12/25/science-uzb/",
+      "source": "Газета.uz",
+      "score": 5,
+      "score_raw": 5,
+      "weight": 3,
+      "status": "new",
+      "ts": "2026-12-25T12:49:41.449003+05:00",
+      "age_min": 3.6,
+      "sources_count": 1
+    },
+    {
+      "hash": "cf8b62bafd6ff5e97571a6d4875f0dd8",
+      "title": "Россия продолжала наступления и атаки на фронте, несмотря на объявленное прекращение огня – Генштаб",
+      "original_title": "Russia continued assaults and attacks along the front despite declared ceasefire – General Staff",
+      "rss_summary": "Ukraine's General Staff reports 101 combat clashes, 4,033 kamikaze drones deployed by Russia and 665 attacks on settlements and military positions on 24 December.",
+      "link": "https://www.pravda.com.ua/eng/news/2026/12/25/8069374/",
+      "source": "pravda.com.ua",
+      "score": 5,
+      "score_raw": 5,
+      "weight": 3,
+      "status": "new",
+      "ts": "2026-12-25T12:49:40.920011+05:00",
+      "age_min": 62.6,
+      "sources_count": 1
+    },
+    {
+      "hash": "d60c9b2b2c2f32692748a64deca7b387",
+      "title": "Россия начинает блиц-удар по Украине до прекращения огня и настаивает на своей победе",
+      "original_title": "Russia launches blitz on Ukraine before ceasefire, insists it is winning",
+      "rss_summary": "Russia launches major air attacks on Ukraine before planned Christmas ceasefire, targeting Kyiv and other cities.",
+      "link": "https://www.aljazeera.com/news/2026/12/25/russia-launches-blitz-on-ukraine-before-ceasefire-insists-it-is-winning?traffic_source=rss",
+      "source": "aljazeera.com",
+      "score": 5,
+      "score_raw": 5,
+      "weight": 3,
+      "status": "new",
+      "ts": "2026-12-25T12:49:39.887178+05:00",
+      "age_min": 22.1,
+      "sources_count": 1
+    },
+    {
+      "hash": "7451dd95c8f8fdf5151867ef816c0e33",
+      "title": "Трамп хочет одобрить закон об экспорте чипов искусственного интеллекта – Китай угрожает контрмерами",
+      "original_title": "Trump will Gesetz zu KI-Chipexporten zustimmen - China droht mit Gegenmaßnahmen",
+      "rss_summary": "Mehrfach hat US-Präsident Trump vor negativen Folgen eines geplanten Gesetzes gewarnt, durch das der Export von KI-Chips eingeschränkt werden soll. Unterzeichnen will er es trotzdem. Damit steht die Annäherung an China wieder auf der Kippe.",
+      "link": "https://www.tagesschau.de/ausland/amerika/usa-china-streit-gesetz-ki-chips-100.html",
+      "source": "tagesschau.de",
+      "score": 5,
+      "score_raw": 4,
+      "weight": 3,
+      "status": "new",
+      "ts": "2026-12-25T12:49:35.042124+05:00",
+      "age_min": 7.7,
+      "also": [
+        "spiegel.de"
+      ],
+      "sources_count": 2
+    },
+    {
       "hash": "1de0e6bdfb3eab9f992a1dd76d5bcd9b",
       "title": "Россия совершила 101 нападение и задействовала более 4000 дронов, несмотря на рождественское перемирие",
       "original_title": "Russia Launches 101 Assaults, Over 4,000 Drones Despite Christmas Truce",
@@ -689,81 +767,6 @@
         "Trend"
       ],
       "sources_count": 2
-    },
-    {
-      "hash": "b0f4b4854d857caeaf4bf320ae292bf0",
-      "title": "Курсы обмена валют ЦБ РА (25.12.2026)",
-      "original_title": "CBA currency exchange rates (25.12.2026)",
-      "rss_summary": "According to the official exchange rates of the Central Bank of Azerbaijan for today, the US dollar remained unchanged at 1.7000 manats, the euro increased by 0.17% to 1.8193 manats, while 100 Russian rubles rose by 0.93% to 2.0717 manats.",
-      "link": "https://report.az/en/finance/cba-currency-exchange-rates-25-12-2026",
-      "source": "Report.az",
-      "score": 5,
-      "score_raw": 5,
-      "weight": 3,
-      "status": "new",
-      "ts": "2026-12-25T11:06:54.615275+05:00",
-      "age_min": 46.1,
-      "sources_count": 1
-    },
-    {
-      "hash": "882146b27ad5d983dd9b3e903b7d994f",
-      "title": "«От этого зависит наша жизнь». Узбекистан направит $10 млрд на образование и науку",
-      "original_title": "«От этого зависит наша жизнь». Узбекистан направит $10 млрд на образование и науку",
-      "rss_summary": "Президент Узбекистана объявил о выделении 120 трлн сумов на образование и науку в 2027 году. «Мы выделяем столько денег не потому, что у нас их много, а потому, что от этого зависит наша жизнь», — заявил он, призвав общественность контролировать эффективность расходов.",
-      "link": "https://www.gazeta.uz/ru/2026/12/25/education-budget/",
-      "source": "Газета.uz",
-      "score": 4,
-      "score_raw": 4,
-      "weight": 3,
-      "status": "new",
-      "ts": "2026-12-25T12:36:15.826280+05:00",
-      "age_min": 4.7,
-      "sources_count": 1
-    },
-    {
-      "hash": "7af0f97d1b8c2a0a53c1b2fac79c4177",
-      "title": "Мирзиёев начал ежегодное обращение к парламенту и народу Узбекистана",
-      "original_title": "Mirziyoyev begins annual address to parliament and Uzbek people",
-      "rss_summary": "Uzbekistan’s President Shavkat Mirziyoyev began his annual address to parliament and the public on December 25, highlighting national development priorities and welcoming newly crowned world chess champion Javokhir Sindarov and his family to the event.",
-      "link": "https://daryo.uz/en/2026/12/25/mirziyoyev-begins-annual-address-to-parliament-and-uzbek-people/",
-      "source": "daryo.uz",
-      "score": 4,
-      "score_raw": 6,
-      "weight": 3,
-      "status": "new",
-      "ts": "2026-12-25T12:36:15.813037+05:00",
-      "age_min": 6.5,
-      "sources_count": 1
-    },
-    {
-      "hash": "7586fd7615460d031931c55ea4019267",
-      "title": "Мирзиёев назначил министра энергетики Узбекистана вице-премьером по вопросам ТЭК",
-      "original_title": "Mirziyoyev appoints Uzbekistan's Minister of Energy as Deputy Prime Minister for fuel and energy issues",
-      "rss_summary": "",
-      "link": "https://akipress.com/news:938542",
-      "source": "akipress.com",
-      "score": 4,
-      "score_raw": 6,
-      "weight": 3,
-      "status": "new",
-      "ts": "2026-12-25T12:36:12.351077+05:00",
-      "age_min": 10.2,
-      "sources_count": 1
-    },
-    {
-      "hash": "d3e089561ecba27205e0f4e6558dd025",
-      "title": "Выборы в ЕС: 2027 год — год испытаний для умеренных: семь голосов на горизонте — где голосовать",
-      "original_title": "EU Elections: 2027—A Test Year for Moderates: Seven Votes on the Horizon—Where to Vote",
-      "rss_summary": "(Adnkronos) - Progressive Uptick in Finland; Mitsotakis Loses Ground in Greece; Fico Trails in Slovakia",
-      "link": "https://www.adnkronos.com/internazionale/akieng/eu-elections-2027a-test-year-for-moderates-seven-votes-on-the-horizonwhere-to-vote_36J49Wh8ujeVbpo3JLMGjZ",
-      "source": "adnkronos.com",
-      "score": 4,
-      "score_raw": 4,
-      "weight": 3,
-      "status": "new",
-      "ts": "2026-12-25T12:36:11.704682+05:00",
-      "age_min": 16.1,
-      "sources_count": 1
     }
   ]
 }
