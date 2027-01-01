@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T16:21:35.884964+05:00",
+  "updated": "2027-01-01T16:36:25.630921+05:00",
   "items": [
     {
       "hash": "46da30c8fb5bac64281aaa924626ae73",
@@ -14,6 +14,21 @@
       "status": "new",
       "ts": "2027-01-01T14:06:06.022394+05:00",
       "age_min": 22.0,
+      "sources_count": 1
+    },
+    {
+      "hash": "f9a1ab9517c9c21211eb07c43d328ea2",
+      "title": "Международные отношения Соединенных Штатов, 1961–1963, Том XI, Кубинский ракетный кризис и его последствия",
+      "original_title": "Foreign Relations of the United States, 1961–1963, Volume XI, Cuban Missile Crisis and Aftermath",
+      "rss_summary": "Foreign Relations of the United States, 1961–1963, Volume XI, Cuban Missile Crisis and Aftermath Office of the Historian (.gov)",
+      "link": "https://history.state.gov/historicaldocuments/frus1961-63v11/pg144",
+      "source": "state.gov",
+      "score": 6,
+      "score_raw": 5,
+      "weight": 4,
+      "status": "new",
+      "ts": "2027-01-01T16:36:22.261256+05:00",
+      "age_min": 123.3,
       "sources_count": 1
     },
     {
@@ -122,21 +137,6 @@
       "sources_count": 1
     },
     {
-      "hash": "e91716cde833175da79efbbf55bd665b",
-      "title": "Иран предупреждает о болезненной более широкой войне, пока Трамп обдумывает следующие шаги",
-      "original_title": "Iran warns of  painful  wider war as Trump considers next steps",
-      "link": "https://www.wishtv.com/news/politics/iran-warns-of-painful-wider-war-as-trump-considers-next-steps/",
-      "source": "GDELT/GEOPOLITICS",
-      "score": 6,
-      "score_raw": 10,
-      "weight": 4,
-      "status": "new",
-      "ts": "2027-01-01T12:31:30.737579+05:00",
-      "age_min": 61.5,
-      "also": [],
-      "sources_count": 1
-    },
-    {
       "hash": "43ea73eb70106f68b649eacfa0ff8556",
       "title": "Несмотря на удар США, многие кубинцы сомневаются, что их лидеры уступят Трампу",
       "original_title": "Despite U.S. Strike, Many Cubans Doubt Their Leaders Will Give In to Trump",
@@ -183,6 +183,50 @@
         "thepeninsulaqatar.com"
       ],
       "sources_count": 2
+    },
+    {
+      "hash": "3618db862741da82d9f6cc296f426102",
+      "title": "Тарриэла предупреждает, что Китай может завершить «Железный треугольник» в WPS",
+      "original_title": "Tarriela warns China could complete ‘Iron Triangle’ in WPS",
+      "rss_summary": "Tarriela warns China could complete ‘Iron Triangle’ in WPS&nbsp;&nbsp;Manila Standard",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUmZwUGduaHRNOGQ2bjNLM1lOTmQ4Zy0yV1czOUZTeHF2RnNWcXdKa3NZal9iU2phcGhMbzBmaTBlNXYtN3hzcU5WVi1pbU42Tm9fLXpEOXlQR040aE5nODlNOWwxTUpXd0VBcV8xQ0pKbFI2c0RFTi1KSG0waGtpZ3pwNHIzUE1GcDh4RzV2bjVGZw?oc=5",
+      "source": "Manila Standard",
+      "score": 5,
+      "score_raw": 5,
+      "weight": 4,
+      "status": "new",
+      "ts": "2027-01-01T16:32:34.923935+05:00",
+      "age_min": 88.3,
+      "sources_count": 1
+    },
+    {
+      "hash": "a944de1b1e9cbaf8aaf8d0b5075faf1e",
+      "title": "Карикатуристы страны на неделе в политике",
+      "original_title": "The nation’s cartoonists on the week in politics",
+      "rss_summary": "The nation’s cartoonists on the week in politics&nbsp;&nbsp;PoliticoThe Best Political Cartoons on Congress, Cuba and Artificial Intelligence: The Week in Cartoons Dec. 30-Jan. 4&nbsp;&nbsp;U.S. News & World ReportThe Best Political Cartoons on Congress and Artificial Intelligence: The Week in Cartoons Dec. 30-Jan. 4&nbsp;&nbsp;London School of Business and Research (LSBR)",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbkQ3T1dyNjJOQ2NEODBDOFhMeGIzN0FneVBtb0ZTUzJYSXpXS1R3emV2dDRkT1Iwd05NWURYRExVSmZqSm1BSlZOZVNnZE1xMVE3YndfZXQxYmYyUmVZSmFzU3dKWllCZmZTd0g0aElGNUp2VEV5WHF0ZGVOWFFNRTU2ZExONHVIWWdQaDRuVmZJTjdQUFpibVc4bnhzSGh2ZWc?oc=5",
+      "source": "Politico",
+      "score": 5,
+      "score_raw": 5,
+      "weight": 4,
+      "status": "new",
+      "ts": "2027-01-01T16:32:25.990043+05:00",
+      "age_min": 92.4,
+      "sources_count": 1
+    },
+    {
+      "hash": "8dd73e33cc72e5ca4d35286246312260",
+      "title": "Мобилизация в Украине не может быть прекращена : Буданов сделал заявление",
+      "original_title": "Мобилизация в Украине не может быть прекращена : Буданов сделал заявление",
+      "link": "https://www.unian.net/society/mobilizaciya-v-ukraine-ne-mozhet-byt-prekrashchena-budanov-sdelal-zayavlenie-13608918.html",
+      "source": "GDELT/GEOPOLITICS",
+      "score": 5,
+      "score_raw": 7,
+      "weight": 4,
+      "status": "new",
+      "ts": "2027-01-01T16:31:24.849098+05:00",
+      "age_min": 76.4,
+      "sources_count": 1
     },
     {
       "hash": "8241aa3cc3bac738aa6bb644ea0bfb42",
@@ -287,6 +331,21 @@
       "status": "new",
       "ts": "2027-01-01T13:47:13.872839+05:00",
       "age_min": 106.6,
+      "sources_count": 1
+    },
+    {
+      "hash": "83167a11935629993f19f4848464163e",
+      "title": "Дети среди 14 погибших в секторе Газа в первый день 2027 года на фоне продолжающихся авиаударов Израиля",
+      "original_title": "Children among 14 killed in Gaza on first day of 2027 amid ongoing Israeli air strikes",
+      "rss_summary": "Seven members of one family, including two children, are killed when shelling hits their home in Gaza City.",
+      "link": "https://www.trtworld.com/article/54e487f3a7cb",
+      "source": "trtworld.com",
+      "score": 6,
+      "score_raw": 9,
+      "weight": 3,
+      "status": "new",
+      "ts": "2027-01-01T16:36:20.849323+05:00",
+      "age_min": 18.7,
       "sources_count": 1
     },
     {
@@ -684,6 +743,36 @@
       "sources_count": 2
     },
     {
+      "hash": "53bfc9db2531cad4f6c16196ffa95050",
+      "title": "Публичное право 116-193",
+      "original_title": "Public Law 116-193",
+      "rss_summary": "Public Law 116-193 Congress.gov",
+      "link": "https://www.congress.gov/statute-compilation/COMPS-15823",
+      "source": "congress.gov",
+      "score": 4,
+      "score_raw": 4,
+      "weight": 4,
+      "status": "new",
+      "ts": "2027-01-01T16:36:22.247936+05:00",
+      "age_min": 120.4,
+      "sources_count": 1
+    },
+    {
+      "hash": "8423f559f3ec32d6ea6bd3fad4eec584",
+      "title": "СЛУШАНИЕ ПО ПОЛОЖЕНИЮ ОБОРОННОЙ РАЗВЕДКИ ПРЕДПРИЯТИЙ",
+      "original_title": "DEFENSE INTELLIGENCE ENTERPRISE POSTURE HEARING",
+      "rss_summary": "DEFENSE INTELLIGENCE ENTERPRISE POSTURE HEARING Congress.gov",
+      "link": "https://www.congress.gov/event/119th-congress/house-event/LC75866/text",
+      "source": "congress.gov",
+      "score": 4,
+      "score_raw": 4,
+      "weight": 4,
+      "status": "new",
+      "ts": "2027-01-01T16:36:22.224381+05:00",
+      "age_min": 58.1,
+      "sources_count": 1
+    },
+    {
       "hash": "abde3d42e22b0acc82e60d97362a3941",
       "title": "Закон о предотвращении материнской смертности 2018 года",
       "original_title": "Preventing Maternal Deaths Act of 2018",
@@ -696,94 +785,6 @@
       "status": "new",
       "ts": "2027-01-01T16:06:27.592972+05:00",
       "age_min": 87.8,
-      "sources_count": 1
-    },
-    {
-      "hash": "ea407f1d3cccd1e60cf75ac1f07bfb1d",
-      "title": "Закон о Национальном консорциуме по обеспечению готовности к кибербезопасности 2021 года",
-      "original_title": "National Cybersecurity Preparedness Consortium Act of 2021",
-      "rss_summary": "National Cybersecurity Preparedness Consortium Act of 2021 Congress.gov",
-      "link": "https://www.congress.gov/statute-compilation/COMPS-16894",
-      "source": "congress.gov",
-      "score": 4,
-      "score_raw": 4,
-      "weight": 4,
-      "status": "new",
-      "ts": "2027-01-01T16:06:27.583421+05:00",
-      "age_min": 86.5,
-      "sources_count": 1
-    },
-    {
-      "hash": "908c9e78f699e34ca5f351e3a71b5862",
-      "title": "Делегат Элеонора Холмс Нортон",
-      "original_title": "Delegate Eleanor Holmes Norton",
-      "rss_summary": "Delegate Eleanor Holmes Norton Congress.gov",
-      "link": "https://www.congress.gov/member/eleanor-norton/N000147?page=235",
-      "source": "congress.gov",
-      "score": 4,
-      "score_raw": 4,
-      "weight": 4,
-      "status": "new",
-      "ts": "2027-01-01T16:06:27.556921+05:00",
-      "age_min": 69.1,
-      "sources_count": 1
-    },
-    {
-      "hash": "e469b94e4e205cc3a70a4a062f63fe05",
-      "title": "«100 000 долларов в месяц»: судья говорит, что Трамп, вероятно, нарушил конституцию, позволив Wall Street Pay получать его важные для рынка посты до публичного доступа",
-      "original_title": "‘$100,000 a month’: Judge says Trump likely violated constitution by letting Wall Street Pay to receive his market-moving posts before public",
-      "rss_summary": "‘$100,000 a month’: Judge says Trump likely violated constitution by letting Wall Street Pay to receive his market-moving posts before public&nbsp;&nbsp;NewsBreak: Local News & Alerts",
-      "link": "https://news.google.com/rss/articles/CBMiswJBVV95cUxQaVczdFQzcVdhMWpwSmYxNTZjTVlodG9kSDNLRXR1eTBJb1hhMWlPY1llNnA0MExuS3Utd195VXl4dEtVZjhzMVhoU01TRmh4MDVqdk9fOVptVHZMVGFMSVp5b0oxX0t5R0dkN0x1dnFvTUQtd3dEbXI0b25TV25sY09wdnZSbGZ6MTdwMmxzclVPTG5hd1ZBaEQ0blVYUkFjVHI2UTdiVjA0aFlIQVFRcHdULURhc3hieDdteU43ckUyTTNSRWxvUU9VamhhSmw5QUNuNnFsNEtUbDZ0c1YzVWotM3RxNHR1cmhMUzUyMGxmNW81WXhsX3YxTE5rVHpoaTItWDhoT0p3YktiSmVxel8xSi02b1hocGFqaHVLcXltZEhaeVNSLXEtV2hMSHZMOUxV?oc=5",
-      "source": "NewsBreak: Local News & Alerts",
-      "score": 4,
-      "score_raw": 4,
-      "weight": 4,
-      "status": "new",
-      "ts": "2027-01-01T15:32:55.385435+05:00",
-      "age_min": 112.1,
-      "sources_count": 1
-    },
-    {
-      "hash": "e090871dd0f6d6dbe9a6139478418669",
-      "title": "Главы МИД пяти стран обсудят выход из тупика в переговорах между Ираном и США",
-      "original_title": "Главы МИД пяти стран обсудят выход из тупика в переговорах между Ираном и США",
-      "link": "https://www.vedomosti.ru/politics/news/2027/01/01/1425479-glavi-mid-pyat-stran",
-      "source": "GDELT/GEOPOLITICS",
-      "score": 4,
-      "score_raw": 4,
-      "weight": 4,
-      "status": "new",
-      "ts": "2027-01-01T15:31:52.445011+05:00",
-      "age_min": 61.9,
-      "sources_count": 1
-    },
-    {
-      "hash": "54685f51eeda1486c057cd16ad6de0ac",
-      "title": "Основные вехи в международных отношениях Вьетнама в 2026 году",
-      "original_title": "Major milestones in Viet Nam's international relations in 2026",
-      "rss_summary": "VGP - We sums up major milestones in Viet Nam's international relations in 2026 - the first year Viet Nam implemented the foreign policy adopted at the 14th National Party Congress.",
-      "link": "https://en.baochinhphu.vn/major-milestones-in-viet-nams-international-relations-in-2026-11126121813325083.htm",
-      "source": "en.baochinhphu.vn",
-      "score": 4,
-      "score_raw": 4,
-      "weight": 4,
-      "status": "new",
-      "ts": "2027-01-01T15:19:53.776001+05:00",
-      "age_min": 0.0,
-      "sources_count": 1
-    },
-    {
-      "hash": "5eb18d17df438ccc6cb92695257e879a",
-      "title": "Трамп заявил, что не готовит новых атак на Иран. Тегеран предупреждает, что готов к войне",
-      "original_title": "Trump spune că nu pregătește noi atacuri asupra Iranului . Teheranul avertizează că este pregătit de război",
-      "link": "https://www.mediafax.ro/externe/trump-spune-ca-nu-pregateste-noi-atacuri-asupra-iranului-teheranul-avertizeaza-ca-este-pregatit-de-razboi-23868240",
-      "source": "GDELT/HOTSPOTS",
-      "score": 4,
-      "score_raw": 4,
-      "weight": 4,
-      "status": "new",
-      "ts": "2027-01-01T15:16:53.915331+05:00",
-      "age_min": 106.9,
       "sources_count": 1
     }
   ]
