@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T10:19:40.489567+05:00",
+  "updated": "2027-01-01T10:36:52.993926+05:00",
   "items": [
     {
       "hash": "6f9d25589c9df4f860a749d899b3e73d",
@@ -38,24 +38,6 @@
       "sources_count": 5
     },
     {
-      "hash": "203ab3834a24f33ea04ed5a664926a9b",
-      "title": "Администрация Трампа расследует сторонников кубинского правительства, ссылаясь на спорный антикоммунистический закон",
-      "original_title": "Trump administration probes supporters of Cuban government, citing controversial anti-communist law",
-      "rss_summary": "Trump administration probes supporters of Cuban government, citing controversial anti-communist law AP News",
-      "link": "https://apnews.com/article/communist-control-act-trump-cuba-eisenhower-justice-department-9954894e75342f3194d89728a9243287",
-      "source": "apnews.com",
-      "score": 6,
-      "score_raw": 7,
-      "weight": 5,
-      "status": "new",
-      "ts": "2027-01-01T06:20:22.917785+05:00",
-      "age_min": 53.7,
-      "also": [
-        "washingtontimes.com"
-      ],
-      "sources_count": 2
-    },
-    {
       "hash": "a6a9ee4f547e4280205fdcc07c04ea60",
       "title": "Iran war live: Trump says ‘nothing imminent’ on Iran as US weighs options",
       "original_title": "Iran war live: Trump says ‘nothing imminent’ on Iran as US weighs options",
@@ -73,6 +55,21 @@
         "bdnews24.com"
       ],
       "sources_count": 3
+    },
+    {
+      "hash": "503a6fbe63b0dd7f75c7f05b8a7216d9",
+      "title": "Камбоджа-Таиланд: Заявление пресс-секретаря по случаю первой годовщины соглашения о прекращении огня",
+      "original_title": "Cambodia-Thailand: Statement by the Spokesperson on the first anniversary of the ceasefire agreement",
+      "rss_summary": "Cambodia-Thailand: Statement by the Spokesperson on the first anniversary of the ceasefire agreement EEAS",
+      "link": "https://www.eeas.europa.eu/eeas/cambodia-thailand-statement-spokesperson-first-anniversary-ceasefire-agreement_en",
+      "source": "eeas.europa.eu",
+      "score": 6,
+      "score_raw": 7,
+      "weight": 4,
+      "status": "new",
+      "ts": "2027-01-01T10:36:47.327168+05:00",
+      "age_min": 30.8,
+      "sources_count": 1
     },
     {
       "hash": "8da87fc2d503b2e525f3c6a78a0742f8",
@@ -567,18 +564,33 @@
       "sources_count": 1
     },
     {
-      "hash": "438e571011059d799498498bf4b80a8d",
-      "title": "Трамп сожжен иностранным лидером после «безумной» угрозы в частном разговоре, обнаруженной WSJ",
-      "original_title": "Trump burned by foreign leader after 'unhinged' threat in private call unearthed by WSJ",
-      "rss_summary": "Trump burned by foreign leader after 'unhinged' threat in private call unearthed by WSJ&nbsp;&nbsp;Raw Story",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE83Si05X0tqeXhINTgwdlprbjhZc0V6enJTS3NUQUxWMmQwcWhkejVURkYtamRlZW1EblpFLUlaaHE1T0pObVNXUXp4SWZLWlhwR3ZlSC1hN28xcmVrRWfSAXBBVV95cUxQMnBVZTdSWHRDNnk1VXNuUDdBVVVYSzNnQzhwcklZOVdvaDdJU0ZlYkpNYjk1ZGtfRm5ZNXRteXVkeWlaaWJqb1NsN3lOZW9GcnI0R0U5M1FMMXdKUTJZcDFKVG1ackxMMVE3ZXVNQUhz?oc=5",
-      "source": "Raw Story",
-      "score": 4,
-      "score_raw": 4,
-      "weight": 4,
+      "hash": "34c66d94f5baaf4d157d3b66ffbbdb7c",
+      "title": "Госдепартамент США: Вашингтон привержен полной денуклеаризации Северной Кореи",
+      "original_title": "US State Department: Washington Committed to N. Korea’s Complete Denuclearization",
+      "rss_summary": "[Inter-Korea] : The U.S. State Department has reaffirmed its commitment to the complete denuclearization of North Korea while reiterating its openness to talks with Pyongyang without preconditions. A State Department spokesperson said Thursday that Washington remains committed to the complete denuclearization of North ... [more...]",
+      "link": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206499",
+      "source": "world.kbs.co.kr",
+      "score": 5,
+      "score_raw": 5,
+      "weight": 3,
       "status": "new",
-      "ts": "2027-01-01T06:33:08.042924+05:00",
-      "age_min": 35.1,
+      "ts": "2027-01-01T10:36:47.882591+05:00",
+      "age_min": 50.6,
+      "sources_count": 1
+    },
+    {
+      "hash": "63bd5f2dc3e5ae4614e24e71e430b236",
+      "title": "США и Куба: Трамп призывает провести расследование в отношении подозреваемых сторонников Кубы",
+      "original_title": "USA und Kuba: Trump dringt auf Ermittlungen gegen mutmaßliche Unterstützer Kubas",
+      "rss_summary": "Donald Trump will ein Gesetz aus der Zeit des Kalten Kriegs nutzen, um Kubas Sympathisanten in den USA zu verfolgen. Kritiker fürchten um die Meinungsfreiheit.",
+      "link": "https://www.zeit.de/politik/ausland/2027-01/communist-control-act-usa-donald-trump-kuba-democratic-socialists-of-america",
+      "source": "zeit.de",
+      "score": 5,
+      "score_raw": 5,
+      "weight": 3,
+      "status": "new",
+      "ts": "2027-01-01T10:36:45.731783+05:00",
+      "age_min": 21.6,
       "sources_count": 1
     },
     {
@@ -780,21 +792,6 @@
       "status": "new",
       "ts": "2027-01-01T09:38:20.971753+05:00",
       "age_min": 72.3,
-      "sources_count": 1
-    },
-    {
-      "hash": "a21726343ad547dfb786427685c0b795",
-      "title": "В 2026 году Украина вернула домой из российского плена 3738 человек, заявил Зеленский в новогоднем обращении",
-      "original_title": "Ukraine brought home 3,738 people from Russian captivity in 2026, Zelensky says in New Year's address",
-      "rss_summary": "Zelensky also said Ukraine's domestically developed ballistic missile was already being used against Russian targets, with regular use planned for 2027.",
-      "link": "https://kyivindependent.com/ukraine-brought-home-3-738-people-from-russian-captivity-in-2026-zelensky-says-in-new-years-address/",
-      "source": "kyivindependent.com",
-      "score": 5,
-      "score_raw": 8,
-      "weight": 3,
-      "status": "new",
-      "ts": "2027-01-01T09:38:20.952364+05:00",
-      "age_min": 87.4,
       "sources_count": 1
     }
   ]
